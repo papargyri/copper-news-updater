@@ -7,6 +7,16 @@ The copper market has been characterized by a **"Triple Threat"** of demand coll
 | Theme | Description |
 | :---
 
+## 🔄 Latest Updates (as of 2026-11-30 18:12)
+
+- **[Copper Heads for Worst Monthly Performance Since 2011 - Bloomberg](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFdXUEFrcmxVNUdzampxWmI0VzR0TDRMWXZES2dyajI4Q2dNb2JHOGRwMzRqaGpCTUlEdkw0ZEpPMmp6M1F2a3JCYkNIdmhPbERQQWxuSUhPRGNhNnlXNkFPa3BJdGgtNFgzMGRLSnVkR2Z0RjM2ck90TGY2Y1hWaThaTjdSZ0NFNVNkdzMzNEwwdjdqYlRpSXNDVU5DNG5oTWJuMTJRVDdiM1NTZHp2SHphdw?oc=5)**
+  - *Source: Bloomberg | Date: 2026-11-30 11:21*
+- **[Copper thieves target Japan’s temples and shrines as metal prices surge - The Guardian](https://news.google.com/rss/articles/CBMioAFBVV95cUxONFVUSWlLdS0zWVliX3BSQVRCc1JWSWowQm5DaWRvRWZ2cncwbm9hSFRuS2pERlF2WDZKY2p0Q1ktZUxmWUtQQl8yaWpFOTFzTUwtR29SNk5Fa0JCMXlrMUtFX3dJazZsQ2dNNzRMT014blRETTFoZ0hvNkI5ck10WkFVV3pPek85VVM4Q1RKMnhzTlNCNGxRRTRWck5VN2h0?oc=5)**
+  - *Source: The Guardian | Date: 2026-11-30 04:14*
+
+---
+
+
 ## 🔄 Latest Updates (as of 2026-11-28 14:58)
 
 - **[Copper Rebounds From 11-Month Low on Return of Risk Appetite - Bloomberg.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxPdE1lblpyRTA2Rmk2R09KS202SkM5cmQzS2RpWUJJV05XOXowUGp3MzVRa3haZ3MxNy0zSFdOYU16UE1wRTZDN0QzR092dXN6OFlqMS1wZWdpSWNhNHB2RDUwZS1KNmJySTA0Q3Z6N1E2MndJRFp4d3dZdEF3S0s5Q1BSLUp5bXB1VklYbEtFVUttUW16b3FobTR4cU5vaC1xd1pLNlpYMXlQMHlQTUpNMQ?oc=5)**
