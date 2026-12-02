@@ -33213,5 +33213,150 @@
                 "is_premium": false
             }
         ]
+    },
+    "2026-12-02": {
+        "price_usd": null,
+        "premium_count": 3,
+        "global_count": 23,
+        "articles": [
+            {
+                "title": "Vale trims iron ore outlook as copper ambitions grow - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWktQZlBrazdnN3RhdlVpbHgxY3l6bzc5N2d3eDhlb2R6TktIYzhNWG8wb3lRcER2YUc4R3FEU0J4V0ozcXY3VHlMdk9jaXRDd282RUJkZzU1dkExZ1p3ZEJPRnVWZUpKRGVMc3BOZDU3emotWVRMRGhMVzJ0OWhMVU5B?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "NexGen reports standout uranium assays - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oUm5zRmpKN0w1bENSVjlhUTRCQUZzQUpGbl9vZHRzcVpkcXFOWm9ydXdVcmxwVS1lajRmaVMyb0pqNS1CZ1JGY2tsd0pDLWxrcDBmNDZpak5XY05VNlZnWnlVTmp1bWFmUC15aFpfdw?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Oman weighs return to copper smelting after long absence, officials say - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUDE0RS1TR1dFWE5ZUEpqYlVBOVBhY2tlU0FfSF9CcEVaVHU5MVBQZEJfNnBCbHJZVlRmdVQ3amR5X2ljcjJfOWVlRlgzS1pEU21iV3gyU19LUmprdERKdjNsRG5MT0NLY2lDRkdhSDljZnc5c2lwUlZNVTlnZUlsQWtuR2FhSEVlUk01X0lrb2lWdFdWYVkyb1NPQzg2a00?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Peru\u2019s $96.6 billion mining opportunity draws global interest - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43SWQzR29XOUM2MXVoRi03TUphZGdlSkhGTElWdjR0bFY3WDh6Rk9ZUWllWkNvWkl6b1U4N2MxYTFzSWJtQzlfSFZadGVDTmljQklCTExn?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Copper Rises After Posting Biggest Monthly Decline in 15 Years - Bloomberg.com",
+                "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbHBxWWlBbF9CQWRDektjVW1CQ3RQQ21OczNwanZaekUzNDZKRVBDSFgxdjBQY1pJZWJoUURXQnJlTlE5aEFNVV82MHE2bUlNbVdKdktINEtTdUdFeEptTzEtWGk4cGhwajRJR3E0eUZxbXI0WVltMG5FN3I3dnczYXlUMTFBOGU2b1Rnd0pKQjF1d1MxSWZVVVVBWGZoY0NMOFpFbHVJZ3FyRV9aS01SbWV4WQ?oc=5",
+                "source": "Bloomberg.com",
+                "is_premium": true
+            },
+            {
+                "title": "Dangote Sees $15 Billion Mining Foray With Copper, Bauxite Focus - Bloomberg.com",
+                "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONk5lQW54YllraXhBRkpmN1pveUF6VXk1aG5CV2hkbXp0SGtiTHNzRm9pNzBDY2VkclVTOEVVZ3pldng3VkN5aDlfTjFhYkxGMThUbnZCM3E0dTE1Q0M1aWtoSGZvYmR2NzkyUmxRd3Zfcm9Da18yTkZSVGV2UUpSSE9ISVQxbjNldk9GNFhLN3FGTU9SYzZxNGIzNVBkaHc2V1NxRTVaNExHZy03dUVkQ0tSMA?oc=5",
+                "source": "Bloomberg.com",
+                "is_premium": true
+            },
+            {
+                "title": "Bezant Reports First Commercial Concentrate Ready for Shipment - The Globe and Mail",
+                "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPemJWWUVIbk5nQXNaMkEwZnIyUGFJQy1RLVhscnJRaG9zanZtVWFTMnpEanRWamtlS1p5T2xTQjVRLVBpY1d1WmZVWVBiMmRZQTNYNF85bm42MWkwR0JmTjZKaHphLWhidTFCei1neml2bTkwcUdBdWNwa3RjaGMxdnpmNFRKbFlNQVNpTWp3Z181dUxZZG10WGNscHVDa05tMTBXUHAwUUM4WEhndkFTcFRiWEViUy1NNTFRcl9HQm5FYXBOb20tUTZnTGlMaGV5LWtjbE8xeUs3YzA?oc=5",
+                "source": "The Globe and Mail",
+                "is_premium": false
+            },
+            {
+                "title": "C3 Metals gets permits to expand drilling at Khaleesi copper-gold project in Peru - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOGtnUEhoa0lDeEV3VkFVZW5naXIydVBUZkNKb3RfWDgxcllPYUZkd2pacFhmYnUwMWIyVU43ZUFmcWJrZ0t0bXgtcndDbnd2aHlZSjFUdm80N1lxZ0ZjQUY4SGp5SG9YdWw4UXdZYUk3NnZCSnFSRjhqS3NVUDdpTg?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Markforged Launches Copper Material Capability on the FX10, Expanding Industrial Metal Additive Manufacturing - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVUlYdUx1UUstQ3lwRHZreDFQY1JEdWZHbm9CZm90Q1lUVmVWOU56QVkxZ1MxeEluTEg4bGFPWUFGbHIyNzNNelN2RGJyOWNNMGVTcnlFRHBRZkdCRmFjRVdSNWt3aXZsR21KX0Jaa3lMU2Mwak1HUElpcmFnczF3MGpwOTZPTlkwaVllUE5pWWxmVlBCa3FnVE91SkRfSE0tbFNmNTlHQy1lYk0?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Copper price bounces after suffering worst month in 15 years (CPER:NYSEARCA) - Seeking Alpha",
+                "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUkQ1WU1sMndQX1ZxcDlybnEzTEQ0ZGt6dmp2azRlUVdyU3VId1pZUTdTcXdSZ05CNEhlMW5DUVhpTE9mVExaTnZpR0Z5UGh1bG9ldVh4bzhNV1ZlcHRkLW1tRjFCTE9KX29LQmttakU5OHMyTVNrVGhyWktEelhyWnNiQnQtemdpb1BVaXBGNGpQbHVDNjNHSEdZTFlORHc?oc=5",
+                "source": "Seeking Alpha",
+                "is_premium": false
+            },
+            {
+                "title": "C3 Metals Obtains Regulatory Approvals for a 213% Increase in Permitted Drilling Area at Khaleesi Copper-Gold Project, Peru - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM19jS1ZnSW1NV2lJQ01ReGdqQVhKT19DUTgyQzloMTlleEVFZGxXNlNnWEd3WVN6aTUwdk1NQ296ZEtJekF5X3UydHQzS0FyQi1UTUZKb0laanVaX0VOR3hTMlRRSmRObDlPZDdxT0YzakVtMlB4Q2xZbHRzdHM5S0J5X3A5TzRWM1FMbW41QUR1LVVXejU2dU5HZUxoTl9QRmZ3RFZFb0tJUFhi?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Norway sees no grounds to block ACG\u2019s Nussir copper deal - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSFhnaVd2RmVnLVFDZ2JTcnRWcnV1U1NScmdPN3daZjZpdWhRNHRYZDhVSGYtOENWSEdfVHJfVndBUlA2anl4RXV4RWNQaGRiSDJOajFJZUwtRHZFWUVRN1NRbEhEc1AyaGYxQ0VGa1Zxd2MtZEVBUnBwZ212cURxekV0UW0?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "US exchange copper stocks top 1 million tons - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYkZjb0JLUFFvTlRhU003bFF3NVNILWFVRGVINVBNb29qNTJyU2pCakRtV2V6RDJEb1VaNFBnUXRSVnR4eEJYZnBNX0d2MGstOUNEbkdoZm5DcWdKT3M2YzJXb0thdFNtSEdobFdsamViTjRYenlQTmdkUVEwVnQtSGVSLWo5c09ETlo0QkN2ZVZsd3pFME1iMFdWZ2M?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "Global copper rush sees thieves targeting Japanese shrines - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbHBDLTVHVV9OS1doYktVNjUyZGdBU2d3clkzS1h3ak9XRUVNM21hdGR5Vklmbkpud3N4NXVuMi1LYlZrQnFWYnNoV1U2OV85RHhOZzl3WEJpcGRJVnFNb3dsZXlublAzcVRTZS1ubnA3V1FXS1VvT211NFZZWXE1YlVIa0ktVDd3?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Antofagasta: The Copper Expansion Is Valuable, But It Still Has To Earn Its Price - Seeking Alpha",
+                "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV25lVy1yQXkzNWtRMElwVWQxOW91M2xicnpQeU5Kb1NnaTRRVndDN0EwM3hwQm0tNW1IWTVKSkNRbmgwZU5zUDYyOEFWbTUxOTlNM3pHLUwxZDRQNWdjUHBYQUF0VG5VN2JhdGMzS0cxQThKbVVGV2tkcjZKOXBFcF9EV3JlSDZlQ1FVSlE4OHJiLU1HLTN0a1VoSGh1Z05CM2ptLTVNTk83MUd5dWZtU2VJTDJqQ1JVR1hIYQ?oc=5",
+                "source": "Seeking Alpha",
+                "is_premium": false
+            },
+            {
+                "title": "Cobra Resources hits 111m of copper at Manna Hill - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LSzlOam1lOEFqSk5jTmxnUXczOHY2VTBiOGQ3TzV1amVTZHNMekNVVXZDSzcwaEdXa2JPUTJVOGRFcHF2SWxkU2l4TTRtSWYxekVCeU8xN2I3Yi1abDJQWDNZSVVfRURUZDhsaV9TdDA5S0phenhDZ3h4bVM?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "White Cliff posts first Danvers copper resource - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EamxvRldKZ0NUZzB5OUQ0Q1lfcnVqbHlvSVRqaUpwVW9CSTRqdkMwcEZkclhNM0laZkFqY1dlRThBSWYxMldYODE2R2lFWWJWdTMtdWRld2lQbl9aWU9YS2xqOUl3bm04SmxObURjQ2ZoaWRZWGMyVjh4MA?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Caravel study puts copper project\u2019s cost at $1.8 billion - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EZTBHaXlXX19teF9WcWREYUZWdkc0c3NUV2xDcHdTemNHejVITkhKYWRUMzk5RFN0Z0hFZXc1UFRSdUdNbWNhUU1ZWW5xZ2tuSUp2Y3BidDgyQ2hUX09OUWpqTmpiZDlNRVBoMzZVOWwyZG9rRi1udzFjWQ?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Gunnison, Guardian to jointly target US defence supply chains - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNDJ1T2E1alRfX0JMZU5vWjI0WUlnSkZ6SkYybHlpTHZPYmFsVGNqNm12VWJjbTFZRG1oTjg5RUFpc1pfX3lyaTJsclJWb2FVWGc3UjVkNi14Q2lZVTdVRDZVNTE1d0RkYkdzQmJFeHpSVDc0TnFwcV9LYTRaZWdqbEdiZEJvSlhtTlQ5dA?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Sponsored Q&A video: Glencore Technology targets copper in tailings - The Northern Miner",
+                "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcHBfdDVMb0U0UURnMUxlQ1g3cUtiUy1Yd2pCSmlYM1ZxUU9nbGFoYlVuM05Edm5NanFlbzI4WkUzbm9ham1sT1JEVnNFYm9UcWl4allUbmZxWks0aXhPczZCa3dtSkc3bEcwbS1yTEh1bHd0Z09ZNDREM2Q2dzA5aW1EM1dna29ZaHJQNk0weUVBbWpEX3lpYThCaHV6b2c0dlpmLVJhVFQtcU9QdS14bFduTW15SUZwR3p0Z3h3?oc=5",
+                "source": "The Northern Miner",
+                "is_premium": false
+            },
+            {
+                "title": "Guardian Metal Resources PLC Announces Gunnison Copper Collaboration Framework Agreement - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZkJINzV1Z2RaUGhtcjVzX2xWNXVWaXpZeFpEQnpwYWg5TmlKY240ZE8tZjBRQ3c0Mkc3Zm0zNGhsNDJwZFhYOGVSOW5KWXFSMWpuRW9HSlFhUHNuNWtCSjZRTkVNUTkzdjhmZmhvbG8xMnpRSlpTVndneEp1UkdRdV9wblM2YnlZNjkwNDc5c0FzZENuazh1N3RuSQ?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Copper price bounces after worst monthly loss in 15 years as stocks gain - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeWdWUnNldmFqVTJRNmlBdzdxMm5fR2N2ZlpQY3dVZ2J6djBUc3Y0TmdYdjdhWmRWdzJWaXh5N1l0MzlXenJ0QWZ0Y0JJTUJ3ZnoyT3VjODd0dVM4cUhHTVF0bnFzcHpRS1UweDZkNFB2cnFWb2gtNmU2Qkl1bnpvMGhPb2VoMVoyQm5VcTRSSFBSMlB0SzAtSkRFczVHUkVXN1E?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "LME proposes introducing a producer charge for LME-listed brands - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMUUwVW1HcXg0VUJETGdsVDdpbloyLU5GOF9lQmIzMVlfVUw0MGhfLUJDY0ZYa1A2S0NwRTk2Tzhob2RyM1RfRTJzM2ZEcG1QNEVGRndFTnlMQ2RpbDBPV1pVWF8zRjNTWFgzQ0VXYXB5Y3FIUVFOLU1HcFg3UkV0SmV1aFFjcGJoRXVxY0w0c2pZazlvSXVB?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            }
+        ]
     }
 }
