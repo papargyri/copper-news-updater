@@ -7,6 +7,16 @@ The copper market has been characterized by a **"Triple Threat"** of demand coll
 | Theme | Description |
 | :---
 
+## 🔄 Latest Updates (as of 2026-12-03 06:06)
+
+- **[BHP, Lundin Approve $8.7 Billion Argentina Copper Mine - Bloomberg.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxNTXpZd0hOcDk4Z3JwSHZVTzFsMlQzaEh1WGZHTE4yeEFIYVVxS0hlVmcxVmdiVjRlbkdqQ1RHX2NlZ2t4cDc2Y1ZNbC1ZeS02aXdHdDNpZWVlWmNPal9vZHVZZkUtVUFselJ1ajdrOE9YVFJmUjFtdlR3YWNQUi1VaUQtM2dDVHRFc0hackl5RFhURVVFd1F0TmVfaXQ3OExYSTVfcWZJUXhvNHBMQzJ1b2hjQQ?oc=5)**
+  - *Source: Bloomberg.com | Date: 2026-12-03 03:10*
+- **[Copper Extends Rebound as Analysts Eye Buying Opportunities - Bloomberg.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxNaFN4MVRfVV9RbklCcG9IT0pQOEYxNV9pQ21qc1BNd1V1a2Nvbk12VVNZMDdkUE1Jb1Z2SUdBUFlncGVpRkJ1dFh4R3hQVEExNDhOLXdidlhhWXZwdktTa0o2b3I4MExDRU50bHJSakx6a1pxZTNxTnFHR2FYRERHTUJfSUNMdG5FZk02UVp0UWpSVzhYSjRKeWNMU0FiM2NqVEdfNUJsR3ZCSDNCUUNZ?oc=5)**
+  - *Source: Bloomberg.com | Date: 2026-12-02 11:50*
+
+---
+
+
 ## 🔄 Latest Updates (as of 2026-12-02 01:02)
 
 - **[Copper Rises After Posting Biggest Monthly Decline in 15 Years - Bloomberg.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbHBxWWlBbF9CQWRDektjVW1CQ3RQQ21OczNwanZaekUzNDZKRVBDSFgxdjBQY1pJZWJoUURXQnJlTlE5aEFNVV82MHE2bUlNbVdKdktINEtTdUdFeEptTzEtWGk4cGhwajRJR3E0eUZxbXI0WVltMG5FN3I3dnczYXlUMTFBOGU2b1Rnd0pKQjF1d1MxSWZVVVVBWGZoY0NMOFpFbHVJZ3FyRV9aS01SbWV4WQ?oc=5)**
