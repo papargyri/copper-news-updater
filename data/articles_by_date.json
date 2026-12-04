@@ -33539,5 +33539,234 @@
                 "is_premium": false
             }
         ]
+    },
+    "2026-12-04": {
+        "price_usd": null,
+        "premium_count": 4,
+        "global_count": 37,
+        "articles": [
+            {
+                "title": "Investors slash copper bets by $9.7 billion in eight weeks - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSDI5S19JbEpXd0JXbEFUYU5zT2ptVE5XT0hMcG94aXJlUlkzQ0N2b3gxbTg4eUo4aGItUUpBdnZyOUlHajlBV3ppWVlDeWJsdVNtVkZDRmhJYnBldWlLZXQ2Zmt2R0xENllOYksyQndBZnJxd0lxcmd2UTBzc1h0WVh1Yk44WmRz?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "3 Funds With Metals And Mining Exposure As Copper Rises On AI Momentum - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVWJyNEFXZVB1QzNCN2RJU0VYMVl2Z01OV0xab3h6alZSVGNIRkkwVFNpTWRLYlFRRVlhUWRyMV9sWEY0UklqUFdUUUM5MllVQ2dIb1RrUVpUVEs4NUh2aTA2STE5X3FfWmJydUpHT3JKMlVzLU0ydlUtNEJTUWNHakN2S1VBeWNHbm9nN08zY1hPSUFoUTR6cTNJX3l1SkczdVE?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Great Southern Copper Conditionally Raises Approximately \u00a3850,000 - The Globe and Mail",
+                "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSDlOV19wSUtvWHhsNXBZaENJclJFaHpjNC16aDAwRWdVczZiOVBZOWpFMkdDX2E2NVEzRF83VkpNQm4tb1ptak9LWXNpSGVhYm1Qc2xiS0lHS2c1eDBEbE5xZVZFSURIcDVVRm9WSzB4b1pFSVp4U29DdFF5OE8zLXpuQVlHeWxGSlJiRGk0WG9kR3J5SGwyUDlYU3EzSHFPc0k2emRsMWQxeWg0aEQ2RHdnU3VFS2NFdk1kRWN3QzdUQWVFZmRPLXhQRDcxTzhUWGpyRUZLV2RKcmJ3Y0d6bw?oc=5",
+                "source": "The Globe and Mail",
+                "is_premium": false
+            },
+            {
+                "title": "Marula Mining Begins Preliminary Work at Kinusi Copper Mine as Greenwall Proposes $7.85 Million Financing Package - Yahoo Finance UK",
+                "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX1FLdlp4bHgzc2ZjdTA4VG53R3dyZzhCQ1pxN3JFUGFlNGZUMzFZQnNpV2FrNjJ1QlIyLXN3UGE4MXIyZjRGblZjSEpMUmNHdDk0d3BOSDRUSVlfR3p1WkNaZHlUZF9SZ0JLeTFCY0FKV0JhWXpWbEJYaVVLTE1xd1JHZFMtdmM3WmhNV3JxQ1lCdw?oc=5",
+                "source": "Yahoo Finance UK",
+                "is_premium": false
+            },
+            {
+                "title": "Miner provides update on copper operations - Mining Weekly",
+                "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU1dsdE5BMmpGVndiWFhOS3BmSUVDajBnbjhzNE14eEFmU3JHV0dMSEVDNVFLcDQ0bkh0ZDhhaERtaVhjMWV4QlhwVWVNbUJQWU8td2tsWE9LbWdqUnprbXE5RjNGakhGeTJnTzVVMzM4d0NDdTRnd0Y5aFFnNDNPYkJGYlJJV2lwOGFmRDlFN2phOEpqRVhBbzd6bUNkZw?oc=5",
+                "source": "Mining Weekly",
+                "is_premium": false
+            },
+            {
+                "title": "Alaska judge upholds US Environmental Protection Agency\u2019s Pebble mine veto - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWkxYblNWOTZrR2NsRTJjY192TjhNSk5OWWNSR194dHhHOGhEaDJTdnBQdUhNVzM2dkhPNWFlMks3ZW9nWEtkYl8xYlMtX2RtQm1ybTZKZGktTWxhQkNIbjE0U3FJS1c5UXdVd252OUlWNWRnUW10cTYyOXZrejJWYVE3dmVodTdhSXF0RUhidWk2aUFjSkVoZE9YdHpuQQ?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "BHP, Lundin back Argentina project despite $1.6 billion cost increase - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeTFBaDRKeFdGOWRXdWpORmhON2JNS2g5RkRYSXJuU1FsOHpqWTBQc0hPVzUyUXliMTRNMEV5MUVTTWlDTDA1Znp0eTFtMkxyYW16NXBRZXNRUnVQcDNTcTYweVVRN0dYWUd1NVViOEtiUlJ2VWtvaW5ESXllU3lnWGZOMF9lSjlBRlY2ZExGbU5vZ05WdGc?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Chile\u2019s environmental regulator files five charges against BHP\u2019s Cerro Colorado - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMHhQLVhtWS1pVHlDcUk0cFo5MkpDMVdLcW9VaVhnd2xMUzlCczV3Yzk1SUROZ1ZiVVh0VTQxMmh0U2F0MXc5Y3B6ZFpfRVVZSktIYzhzR0l5V3FEaDN5cXR4a3JTc3FUdEc1ZHF4TDVRUHBvaTBicmdRaG5NS0swWUJtV3lWbEZoc2FHZVMxcFVPOHZERXRNTFdnUnl3emVqYUU0?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Why BHP is investing in copper smelting as the West retreats - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFB6VUxwTFJIMkRjQXl4Y2Z5SDJteF9wUGRZM1NNOGU2bW9GMkxkcGFuWFVNX2w4ckVyMGpoUjBEVGhzcWRQZE1xd0J4WUlFa1NXWUVEbDBGTi1GSjA2cGpzaFFyV0lvWUhKWmZqM0JZOE1BQlRMSGw5eFZ1UWRUSENvVkRXcWtUNy1YOFVzNVo2REJsT2d6U1lrZUdvVU5vMHIzcFlVSDY?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "Is Hudbay Minerals (TSX:HBM) Undervalued Following Copper World Approval And Margin Strength? - Yahoo Finance Singapore",
+                "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdHV1dUdTaFN1ODBITXNYaXNCNkYwNldPUHg0OHNJMFY5WDNPWEZrczFHV3pxU25xVFQ4T2VBdV9rZ25mdnFKWUV6YWpuNlpLM21iNE1zWEtadmhBUFNGd0xseExId1ZWampETjBhejRVMEJIeTNUX2dDZmtlRmMwb2RJYVFKUUFLU2pzOA?oc=5",
+                "source": "Yahoo Finance Singapore",
+                "is_premium": false
+            },
+            {
+                "title": "Southern Copper says Peru\u2019s Los Chancas start hinges on removal of illegal miners - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMlBjWUdWd3haUVNhcloxOWQ3dV90SjM2RTY5YnBtY0VtWTluNWFjUzUzQkR1TDJNaHJGN3kzendOWkpIb0hmaGVVRS1xRlFSRnU5RWlYX2UydVEwSjBTbDRGdmppYWpWLVoyaEliQUkzQnNoR1h3a2owdUlpejEzN0xLV1RQZUtuQkVRRy1lVE0yNnAtZm0wTU91ZE9HZVVhNE13eWtFNW5DcFds?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "BHP and Lundin back $US8.7 billion Vicu\u00f1a copper build - Mining Magazine Australia",
+                "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdXhYM2RfU1JieGNPT3pwTm1jUW5RUjhNTTB2Yy1fMUUyUV9rdG5MMXNlRE9UcFI1VUF6QUUxQ2FxY1pyN2piVFBYNkUzVFFCV05LQ3pXZ3RNcWxWcUZHaGxHczFwWGN4cENOc1JMVkNlOXBBVlFNbnJCR2F3UFF5V3RmR0NlZWR1eW1iag?oc=5",
+                "source": "Mining Magazine Australia",
+                "is_premium": false
+            },
+            {
+                "title": "Why copper funding is surging for a select few developers - Mining Magazine Australia",
+                "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeGlUa1drdUFPaUpBNWJ0RTBqclZzUmQ1S0RHc0ZBalkyTmUwMmhXRGtwU2xfWlRTcmh6VXhyWVdhTUhOOEhuM0pLVVZkNVRvb2d1R250S2xLamlaQkFVMTdWV1V3cXJRZ1lNOUtBS2RMZXI2MXh3ZnFjZVdOcnlSUVdZTk1pMl9LYkhZclQ5VkM1Zw?oc=5",
+                "source": "Mining Magazine Australia",
+                "is_premium": false
+            },
+            {
+                "title": "Cleveland-Cliffs CEO hands reins to son - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4ZUtISG9HekRqZ1BsYmZjaHpWbkZKaG10R0QwT1pCNGdXVkkyaEVOeHYxQXJwMVVmNjMySlhlU0g5UTk4S3hJcW9tU3JPb29xa0dfWGVpUnVLWmdmeDdxM3JmTUZyd0t1OFBUdVBMZUw?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "South Africa\u2019s Rietberg copper mine revival reaches main ore zone - Mining Weekly",
+                "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeUNXb1pwSFo5Y3laYVp5ellmZ3dIUTVQbk5aZDNtZU45LW1NaHlISWVqc2pOSmQwMlkxUk9XcGlvTzFrRnY4c0pYLTVhdk9mTGJDX1JrcS1ULUpHSG45dDNudHpOMzFqRHhJcHJvWFowc0ZVbGNlNTdldi1GbHpMMEtCMTROSE5BZXlLaUNqcTNqODRLcFdsREdLNGFpd2JMRXNEVVQtbFdWU2VtOUVlZkxB?oc=5",
+                "source": "Mining Weekly",
+                "is_premium": false
+            },
+            {
+                "title": "Bell Copper Drilling Leached Cap, Copper-Moly Mineralization in Strongly Altered Porphyry at Perseverance Joint Venture, Arizona - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSVhUQ0V5dEZCRERyS01FRkRpWmRSVFNvSTlQdkdFNmJWOHhocW5jWlBRcjJnUHBoQjQ0SHE5eDlPbnFiOTFwOTFNdlBPa19RaG1mZ21xVC1MZTNUQW0xVU90U0hLM3ZScllOVjBPQlNKU25ja2FUdzEtaEROT29YRzQzeWZoN0hxTVctNThrendoMmRTZDQybUV1MzQtdjdyVHp0bg?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Gravita India\u2019s copper push expected to drive revenue jump - S&P Global",
+                "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQY0thaHY1TWU4QnhwTkdJa1djYjRLWVdrSVFWUUtweE4yd3gxR1VrTDZ2ZkFGSktnS19kREw4cWJmZ3BlS0E1MFByaXd4UEhLa1NiV2VlR3hGX2N0cHppZVdEWFpFaG9lZlByMkNOYzU2Z2VXOE95bGExREwxVE9NTWIyaVR2bU00WWpyMDVqMXhsMnl4S3pCUEx5UjZYdk5EQU1hemR5UExMbk5wNU5hcjcxS2ZGbDBZcmRfVmljMTVmSURUM2ktSVpTS1FwX0lzeXFr?oc=5",
+                "source": "S&P Global",
+                "is_premium": false
+            },
+            {
+                "title": "What Dr. Copper is telling us now - Axios",
+                "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zXzdOYlVHcXd6VGJ6LUsweC1hQVRlNl9XdHBxdmdDdXRHZjBqYmEyZ3ZfZXVXUlRyUG5kTDJTOEJUY25yNERlbkhQZGpFQ0FYR3c4czNVMGZCUUZiSDBjV0dvbzdSbGM?oc=5",
+                "source": "Axios",
+                "is_premium": false
+            },
+            {
+                "title": "EXCLUSIVE: Copper smelters encouraged to deal directly with miners at rare meeting - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOckNNdVo4eXZmdERPUUhSNGZBV01DRTFjQk03cG1KRUx6R1hKMy1MMm5Fbm5wQ0lvT1JoTDVmcDU2TTJzTVV0VHFqdi15Rlpsel9jbVlDdTEzSVhPVnNBejE0ZUU0R0pLaXlXeXJzdnRsMkxESnZrOGl4Y0hHQ0dUemRLbndpUTh3UExwTVk4bUI5WXJVZ0Z4ZTk1NDNtemlHZlJqME90SVJBMzVYT21vSHdoY1VSNHctY1dvZFJ3?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "Troilus lines up $455M fleet for gold-copper mine - Canadian Mining Journal",
+                "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX0UwZEg4NjlOaVdwWTJCZ0pRWEY0SGZOY2djRXRxUm5SMks2Rm10OXRZY1haeHl3ajVxbHFwQUZJbjl4WDVycGNyUU5peGhEcDlJcnN3NHNsUGxWNVB1aUJWb2FDX1NkWFd0dnNYUmhtV0V6cW83QWRNbGhjLWk4aGNLc3BKS3MyUXBxM21RQ1FHOEc4TlBr?oc=5",
+                "source": "Canadian Mining Journal",
+                "is_premium": false
+            },
+            {
+                "title": "BHP, Lundin greenlight costlier $8.7 billion investment in Argentina copper project - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3lqSklHQWlRS3JfVnhyUXltSHBjYU9DVmRwR2hieUx5Ym5leE9TVm1pc1lhV3dKZENxNXNCZnVab3BtUXA0TFNrNmlZcjZ4ZEhXUzRTYkFINkN5Rkx1UXJBUkJMQTRWejc0cFBGV0FtbjFjeG44TWF4alhwdWNlTnF2ekRQSklyYkdfUTJlN25zVzlwakM5cGVOSWdfOHI4UjkxeXROYURlcG1CYmRiaXhtQnp1NVVYa2d0MFNiWFFLVTkybllvbQ?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "Morocco Strategic Minerals Reports 8.57% Copper over 3.10 Metres at Ijoukak and Advances Preparations for Underground Drilling - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZzNwV0d1RzFuT1hxQU84d2xWTnptWG9QSDlnLWZsRjRTVUh0SzhZczZNYndHX3dGTlFwLWxwaWh5VUFGdFJXRlFRVEUzUVVUNkRMZlVzbzQxNmlnaGhUaWhNc0d6T1Z4d2c3QUlNNU1uSzRmbUZRaS10WWZWb1JlZHVud3p2V0FVLU1kYWZET2gyd2pINEFPc2N3alJkeFFOWFdndlFLVDlXZw?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Vale Targets Up to $23 Billion in EBITDA by 2032 as Copper Expansion Takes Priority - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa1o5V2o0QTFDTHlwZ0hQQXZPek5jRDktTGJoZTBLbVBYR2lIaUR0UUUzRXR6dEY3TGJocnBYc0h5WDVCX01IRDRzTHRSWG1XVExDMWQ1ZTZkMDZOUWZ1dHdLZ2dseXY3MWIyMklMU3pudGRqbWZ2ZFQ2UkE1ZS1vVUpCMVRrQ3gwNE81dHJMcDB2YmUydF9zNFNWT29VX3JldHc?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "BHP, Lundin approve $8.7bn for Stage 1 of Vicu\u00f1a copper project - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbjE3aDFDY0YzRGJ0MVhFeDN1dTFrUEtia2VydW5mUHZsNksxLU9LUHV6RUZhN0V1SUhIc3lOWjFFd0xRRExmWjNYcGo4cnFpb3F5NHhFTUI4YVpabDNwVHh3bmJPWDZ3bUZwZVRkMldxQVQzUFFFNHA4cEFHSUN2OUFfZkpHLUZWS0NRUk42Mkl5c25laWpWSmp3?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "How much will AI drive future copper demand? - BNN Bloomberg",
+                "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUTk2YTBKWm5jdmxRN3BVWVpCaDVBcWhkeTRlejlkYm0wcmtoQlM3cHhQYklIaGxVY3ZRcXVBWElHSXZwb2ZNTENnajEzM1RJMUZMY1NpU1lURi1uRXZtWEcwVkpldUpZdi1PLXc0MmVGM2dTbkZtZGJTUlFQc0dFWTNhWFhVMXVOLWVnVGluNDhUSG90d3hLWUVjaC1VeEI0U1RMZ1pnWmdhQQ?oc=5",
+                "source": "BNN Bloomberg",
+                "is_premium": true
+            },
+            {
+                "title": "The Smartest Copper Stocks to Buy With $2,000 Right Now - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVzJMb1hXU2J4alNVczJnT1MtX3R3Y2E0QUNEajEyQ1R6cVAyUXlKZXd6TVVrY3dTcHBsNm5aSlVOUElhcGpFSmluVk8tdGhtUE5xdXdqSUQxV1ZuYVZFbmdVdmFOX2NRLW9aeWFOcllLaTRBc1B2TVBjUUVLMUtvRXNwb3VMcVR4T3BQcDVWcFZDVFh4MEhiTUQ2bGgtS0k?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "3 Copper Stocks With Net Margins Over 21% - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUS1vWkpIV2JiRFJhQUpoSWFlZmhGSnplVk5RYTdiYnA5aHpPaWM0S1R3V1VNQjdTNDEtc01UZE1md3FvdG8xdXJSVFltWkE3ZDJmZmhYVzhONFA2NFVEU2R6RVdOeW1jVmp2TDRmNktSNnBVd1JtbWgxT0F3MmV5TFNMQnFxakhKS1JfY3hDVnpQTXM3bW5SX295VXVrQQ?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "The Smartest Copper Stocks to Buy With $2,000 Right Now - The Motley Fool",
+                "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQV9YdjhMNlg5OF9ySzZINmxyckNJMDFJcS02cWN2MFY0NXJfcmNETENZa3V3UHNDMXg5SHI3MENqa2ZveFZJZUNvdk5MWjlBTjZEdUp5S0QxOXNMTUpWRnowSEptUUVSMGlhcnE1N09jckJkWnNzdndQOEtncnZQM2xiOXBGLWlRbW5ab0NkQ2M0ME9HdUVtcEtEUEc?oc=5",
+                "source": "The Motley Fool",
+                "is_premium": false
+            },
+            {
+                "title": "Amarc and Freeport Continue to Identify Important Porphyry Copper-Gold Potential Along the AuRORA Trend in the Joy Copper-Gold District - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbTVzNnJHR20tWmdtSmxKb1ItZmlKSzB5TTBmZFlWS0FwS2RXWjg0RUxPeWVRM0NVWHFKRE5lT0NvZjBQOC11UTkxTHozR2JNZkxwUU4zYVE5ZWlXRUs3Yk9YMWViYmhLMVdpZVktVzNwT0R1aXRJYlJLckV0VElBQWh1S2hxT3B4bnFiZGpuOVFxN2RJdi1fN0xuLXlmbVlNWDE1Ql9yR2M4TXJiRzhwTXBn?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Kapa Gold Announces Option Agreement on the TelBear Copper-Silver-Gold Project, Northern California - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeGQ1LTJrU0xNUXBDaDNlVjczb0JqeG9xbWhYR0hlZHJvSGIwZ3Jla0pfdm53aEM2VzNiNEIxZS1UMXdMYnFtajBlQjZ0UXMyaUFEdElNdm1wRllFUV9QWld5X1VkZXVpekR6SHo2MEZTNlI1SDdBdlVSRkE0QkJPazloajRfRWFhcjN0UzU1aFBoOWJ0UjZfY2xQakNVdFZhd0Ntck10b3JBdw?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Mink Ventures Uncovers High-Grade Copper at Warren\u2019s New BK2 Occurrence\u2014Just in Time for Winter Drilling - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdms1ZnQ0VXZtM0hNR3BOZ0dYLTdPSE50bVRmNjNfdHRTR2hiUDhRNzU2bzhwVVFDMDRvUUhPOHdXZGVORTJoQlFFbkV5WWV2cF9OVlF5dHFsQmpOSTZvYVRyaE12SXNKZWZ0VzFveDN5eEhadmUyakQ0Mk9UWWpwUmJwNE8wRnk1ZTFvTTd3N05CMEdHX281ZXhaeVY4SG1id21paUtR?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Gold price gains as soft jobs data eases higher-for-longer rates outlook - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWmtMaTdQWG1kLURLNXFiUGNwSmRlaEJNS3RTRjFnYlM2ZGFYdUpyeXpsRll5SVVPSWlZQTliMThFc09oUGlIVGR3SzZOb05rd1EwWDVnRjBWLU5hTnhDTTIyT29lUlRIRzFweDB3WXFfVFZ5VmQ0aDMtaU5VYy1jRWF6LWdiWk1DUTNkbUdsV1A4dE5MV0FwRzltLXJRZTVydkE?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "BHP and Lundin Greenlight $8.7 Billion Argentine Copper Mine - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNXpTS1N0YW4yOHRTcTZUV1BMOXFYMGVDMmdPLURQZ1NFSDVuZ1RrOHhFc25wVk92QWFJdlBFcmFPeWJodWN4Q3lKcV83QlU2VUFXenhPYzc1M3pxcjJGTG1LOHlYbkpDWG1CS2IxenM0Rkc3ZE50ejBDc005dVltTVdoQTQyamV3ZHc?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Aurubis' Hamburg copper smelter to shut for 50-day maintenance in mid-2027 - Mining Weekly",
+                "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVlBwajgyTXgyRGx2OFRSMlBadS12cWE1SlFZTVJ3YUt0MjlUTlV2enVWcEVYN0g3cU5tWF80UThiVTlTcURnbEtUTXA4eGtqMFpmaEx6Z0tZTVNpOGpFMTBsQTQzQlllVl9JblpQZnd4WEpfcHp2OFNvTlVTWGlEczVDejJRTXpPWFdlYWVwM2tDRlBqRV9laHlRTTVWNjRpQnp3WTNuTXhMa0lzSjR2V0tiSklGaUZ2aXpHT1RR?oc=5",
+                "source": "Mining Weekly",
+                "is_premium": false
+            },
+            {
+                "title": "BHP and Lundin approve US$8.7-billion copper mine in Argentina - Buenos Aires Times",
+                "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV1JxV0I5VVNMMUg3bUpjTk8zeEFLY3dlM29tNFJ2RnFGX0N0b3Brd0c2dUZPZUtzbVR4R1RKdVgxRHdwY0tyeVNjM2NWaXhjWmJlRUxodFBPWmtLdWh3TmhCODI4dnJCWHpLczY2YXh0ZVlVQldIRnk2ZlN5cGhGYUxrM3Q0a3JFWFdFZjNweTdyZzNOalhlcUZ1Q1RSaFZSdGUtZtIBqgFBVV95cUxOSzRVMXhJRmpQdDZzX3lWUkpWUl8yRGZzS1hJdzFvMGUwVWx1U2tDMWxPV01GSER6QUhiMUE3RUVaLWc0WThJTGM5SFVhQ2RMa0F4VkZHbHR4N3RiMHJ3dDdiNUtET0QzZDNWVm84NFRwRVMtUFFKQklpZHVSazg4amxVTW5QWFBVTWVCR0hZdTJwRlJCN0wzLWUyUXp6blJiZTZiTDVyX0w1dw?oc=5",
+                "source": "Buenos Aires Times",
+                "is_premium": false
+            },
+            {
+                "title": "Japanese copper smelters eyeing 2027 TC/RCs without being tied to China\u2019s benchmark - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWFRxWnJwUy1UOGwtS1U5ekZxSVV1RjdWdXRZZTkyakhGM3lZOWlKaDFPVjdZQlNSb0EtR3FzOTV3Y2psQVNGRm1jbG9oR0IwR00zek1hVDJJTU5HZmhHdHZsRE85V1NPQVNsUy1PWXEwZlF5dHVidHN6NlNDV2xFQkFxc3cyUlBlb0hkU05pc213emNla3dMcHZEbzJCdThDY0NwTXFTQW91Wll4dlRj?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Dangote sees $15 billion mining foray with copper, bauxite focus - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWlA1VnlVTTV0NURSQ3paVU1yZWlpQzNqQ1BKMXhIN0pGbFZFblB0N3ZVSHBIMzVkNmt1LXZPcjdCZU8zUURhM1lIM3dZQnk1bnRqR2RKSk1TcWJnaHEydGx6YkpjZ2RPSVJTTXJFdVA0OGtySnJ0TWI5RzdQMXJycTJXNG02WHNPa19mZkZuRm5oYV96?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            }
+        ]
     }
 }

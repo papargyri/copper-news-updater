@@ -7,6 +7,20 @@ The copper market has been characterized by a **"Triple Threat"** of demand coll
 | Theme | Description |
 | :---
 
+## 🔄 Latest Updates (as of 2026-12-04 14:15)
+
+- **[Why BHP is investing in copper smelting as the West retreats - Reuters](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFB6VUxwTFJIMkRjQXl4Y2Z5SDJteF9wUGRZM1NNOGU2bW9GMkxkcGFuWFVNX2w4ckVyMGpoUjBEVGhzcWRQZE1xd0J4WUlFa1NXWUVEbDBGTi1GSjA2cGpzaFFyV0lvWUhKWmZqM0JZOE1BQlRMSGw5eFZ1UWRUSENvVkRXcWtUNy1YOFVzNVo2REJsT2d6U1lrZUdvVU5vMHIzcFlVSDY?oc=5)**
+  - *Source: Reuters | Date: 2026-12-03 23:43*
+- **[EXCLUSIVE: Copper smelters encouraged to deal directly with miners at rare meeting - Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxOckNNdVo4eXZmdERPUUhSNGZBV01DRTFjQk03cG1KRUx6R1hKMy1MMm5Fbm5wQ0lvT1JoTDVmcDU2TTJzTVV0VHFqdi15Rlpsel9jbVlDdTEzSVhPVnNBejE0ZUU0R0pLaXlXeXJzdnRsMkxESnZrOGl4Y0hHQ0dUemRLbndpUTh3UExwTVk4bUI5WXJVZ0Z4ZTk1NDNtemlHZlJqME90SVJBMzVYT21vSHdoY1VSNHctY1dvZFJ3?oc=5)**
+  - *Source: Reuters | Date: 2026-12-03 19:02*
+- **[BHP, Lundin greenlight costlier $8.7 billion investment in Argentina copper project - Reuters](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3lqSklHQWlRS3JfVnhyUXltSHBjYU9DVmRwR2hieUx5Ym5leE9TVm1pc1lhV3dKZENxNXNCZnVab3BtUXA0TFNrNmlZcjZ4ZEhXUzRTYkFINkN5Rkx1UXJBUkJMQTRWejc0cFBGV0FtbjFjeG44TWF4alhwdWNlTnF2ekRQSklyYkdfUTJlN25zVzlwakM5cGVOSWdfOHI4UjkxeXROYURlcG1CYmRiaXhtQnp1NVVYa2d0MFNiWFFLVTkybllvbQ?oc=5)**
+  - *Source: Reuters | Date: 2026-12-03 17:21*
+- **[How much will AI drive future copper demand? - BNN Bloomberg](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUTk2YTBKWm5jdmxRN3BVWVpCaDVBcWhkeTRlejlkYm0wcmtoQlM3cHhQYklIaGxVY3ZRcXVBWElHSXZwb2ZNTENnajEzM1RJMUZMY1NpU1lURi1uRXZtWEcwVkpldUpZdi1PLXc0MmVGM2dTbkZtZGJTUlFQc0dFWTNhWFhVMXVOLWVnVGluNDhUSG90d3hLWUVjaC1VeEI0U1RMZ1pnWmdhQQ?oc=5)**
+  - *Source: BNN Bloomberg | Date: 2026-12-03 14:36*
+
+---
+
+
 ## 🔄 Latest Updates (as of 2026-12-03 06:06)
 
 - **[BHP, Lundin Approve $8.7 Billion Argentina Copper Mine - Bloomberg.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxNTXpZd0hOcDk4Z3JwSHZVTzFsMlQzaEh1WGZHTE4yeEFIYVVxS0hlVmcxVmdiVjRlbkdqQ1RHX2NlZ2t4cDc2Y1ZNbC1ZeS02aXdHdDNpZWVlWmNPal9vZHVZZkUtVUFselJ1ajdrOE9YVFJmUjFtdlR3YWNQUi1VaUQtM2dDVHRFc0hackl5RFhURVVFd1F0TmVfaXQ3OExYSTVfcWZJUXhvNHBMQzJ1b2hjQQ?oc=5)**
