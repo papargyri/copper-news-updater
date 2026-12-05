@@ -7,6 +7,20 @@ The copper market has been characterized by a **"Triple Threat"** of demand coll
 | Theme | Description |
 | :---
 
+## 🔄 Latest Updates (as of 2026-12-05 15:07)
+
+- **[Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued - Reuters](https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5)**
+  - *Source: Reuters | Date: 2026-12-05 11:48*
+- **[Barrick (B) Reports Attack at Pakistan’s Reko Diq Copper Mine - Bloomberg.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxOM01kbTZfQlhRU05icWhyV3FCSl9fRl9uZkxZYjNVSWQ0WFN4ekZhSy1pYzdPSE1kRzBqNDBHNGRJN0p2ay1QRGRMM2ZKeVByZS0zSU05MmNLNFZ2aFJvQW9SRkxhc0RqVlNMRkxyMXpwYzFLeldKNFJkUlZuZVF6eVk5Vnp0N25SVzAxLVZRX29mWUFFZVNLdHBJZ2Z0aC1QUUw3cTVuMEhmRUdVZDZJ?oc=5)**
+  - *Source: Bloomberg.com | Date: 2026-12-05 05:06*
+- **[At least two Australians among miners taken hostage in Pakistan - The Guardian](https://news.google.com/rss/articles/CBMizgFBVV95cUxNVl9FRTl1ZGNVbmUybGNDQ0x2V2JDMHJESWxmRUpXeUQwN05nRWNrVEp1ai1uRzczMjV4VHpseTJMRkRRbFBodGlhczA2T1FzOHpfOXYzVFVNSHk3NlZpX0ZNSDd5UDlMeWNxY3ZCSmN4dGpWcVR1ZDRfdmVXa25DMWp4d0NWTm1rNGFFZDVoNDBIcGpFUmZTajduR1BaUGhlbTB4V0VZMmtta3VrUDE1Nnpkcjd5T0hRUTBsQVMtT2s2UDF6SmFaQVgtQ2s4QQ?oc=5)**
+  - *Source: The Guardian | Date: 2026-12-05 04:28*
+- **[US Copper Imports Plunge as Trade Flows Shift Toward China - Bloomberg.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxQX1pTYzNHRE9EdGtsTi1LU3NZTGJtWW5ES1hodWNWQXZMWmxNYXJSSWx0bzJyUnAzRVlMb19nRWxaVFlTbm04aDI0MmtVMzBSbTNIUmpvRktVaGo4aHhlLU1TNFQ2bkVRS2drWHZySm5YMzFfSXpER0JfQ1dUZ1FBZXVvQXZDMU9vTVlOM0NwUTltY2Z3ZEtrNVR0dWMwYU5hTmFtWVREeTh5akRZNl9F?oc=5)**
+  - *Source: Bloomberg.com | Date: 2026-12-02 18:39*
+
+---
+
+
 ## 🔄 Latest Updates (as of 2026-12-04 14:15)
 
 - **[Why BHP is investing in copper smelting as the West retreats - Reuters](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFB6VUxwTFJIMkRjQXl4Y2Z5SDJteF9wUGRZM1NNOGU2bW9GMkxkcGFuWFVNX2w4ckVyMGpoUjBEVGhzcWRQZE1xd0J4WUlFa1NXWUVEbDBGTi1GSjA2cGpzaFFyV0lvWUhKWmZqM0JZOE1BQlRMSGw5eFZ1UWRUSENvVkRXcWtUNy1YOFVzNVo2REJsT2d6U1lrZUdvVU5vMHIzcFlVSDY?oc=5)**
