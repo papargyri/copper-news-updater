@@ -34004,5 +34004,150 @@
                 "is_premium": false
             }
         ]
+    },
+    "2026-12-07": {
+        "price_usd": null,
+        "premium_count": 7,
+        "global_count": 23,
+        "articles": [
+            {
+                "title": "Video - CEO Clips: Copper Giant Advances One of Colombia's Largest Copper Development Opportunities - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOckw1cW1nRjRCZmZzUlNfWVVNSzlfRnNrSEdhaUkybkJxUGtlamhiVG9FaC1mVnZxb0xNajJaRVREYXRYRFBncmdWTWN2VWd4OXdtRnN2SHpSRFJJQ2dKNzVSbWR4TlFZUFBqNjh6WS14NTY4TzZjTmRrRzB6ME9lVGVrRkI2QmQ1NnlWcWk4cEVCUTVkc2sySkVYcTJzX00?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Who are the militants behind the attack on Barrick\u2019s copper mine in Pakistan? - The Globe and Mail",
+                "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdGdfTjBHdk1vWkNfeG4zQUlQNm1ISUhYTWp0MllSQ1VlWHhmQ3N0emZRRERvZVQ5bHpCaF90cVJkTkhJMy1IY0JOMEMwOGZNNEI4S21ZcmdscjFIbVM2VDBWbnY5UWlXZ3hid0FST1FFTy0zMDg3cFFVSW5WWTlOcXEwRmt1TE9pRERIcHJKX2JuUURtbVhwWDlRSkFJZXhTUnVhcEhmRQ?oc=5",
+                "source": "The Globe and Mail",
+                "is_premium": false
+            },
+            {
+                "title": "Glencore Raises Trading Outlook, Accelerates Copper Projects as Spending Climbs - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVExZaGwxWXJvWDhGMFR3UE1fd2tLdVJFc21Gcm90UDh0Qkh3bXkxYmFULVRLMlJUeUZ1bTgzOWgxRjJYTmVucTFPckliOE12WC1ydC1vNnVxZnhtaXE3QU5Lak92NkJ5a2dXMzlENVllemxBYjNqSGphVXN1NmZNdy1VY3RvaG9BemQyWExsMGlHQXM1NzFCOU4tRDJicFZPc1BvV0lHQ09jTXdnOVRMM3RrMA?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "AI makes copper a national security issue, Hudbay executive says - Fastmarkets",
+                "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUzdaU1RENmZBNEdiNWlZNDJGSWY0ZjQtYy1xZ0ZaNUdOZF9fUFQ0N01HOUVCQU9KR0ZQVGtRMkRlQUpxcXhwRWdLa0NFMHRZZ1ZIVjFpZlJCRy1zZUN3OG1TLUh5bW4tMzdKZlVMTFpfOTNqSm85ajU4Rk01bmZmUV9ibFktRDVaS3FUcksyVzVNaEJWSXdKSjN3S3RWeFNMcTJn?oc=5",
+                "source": "Fastmarkets",
+                "is_premium": false
+            },
+            {
+                "title": "COMMENTARY: Congo juggles cobalt prices and politics with renewed export ban - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRWdXM1BvSVg4eVFHY1pWSDJpRFZ0VEJzMnZuUWJqcXJJR1VnYkJjMG1qcnJMRGFrRFNGQWxPOW5LYmNIc18wSXNzN0U2VUlwdGFlcUJCMkFmMFNOMXdqWGVQZ1dQNVpaNVVPMnhKUG1OQ1hrWnVnUEZwR2R5a2dQWWlVTmYzOGxuQUVONk5zWDhoWUpQLVl4eEllOFFpQTRYc3psMTdyTFU0aUNyWm5FLWtuXzZOd1NuUXYxa01ZZ2JGYm52ZWNtZQ?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "Latin Metals lands $42.6 million Peru copper deal with Minsur - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdFd6UGV6S2VYbUd2cHJqX2dkSmpTT1hldzdkU19yTDZLSTh0RGprY2ZlRFdxTXhOaFNwU19uZUtHc1VaYXM5WGJ4QS1CZ0xRMU5PYi1Gb002XzF1cHZRUWZQbGJiQkQ2bmVUbHVadFRwUUZLSFIyT3VtbnkyUmRWQXNqTmZZdmRtbVUtdg?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Glencore trims copper outlook but eyes output rebound - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2p2alM5d3RlVUdpSTk4Y1hZbWJRZkF4eS0tZy03MDhISlJtN05rZkpVNjVZaVVZel9vekx1TVZIRmtfM1FJMi04ZHJCX1VrYWQyNnpwVVN1NnYxd25iM2FocmYxZU9qaFZXVzQ3X2dqdW5TazVvakdBSjlETFhkeUp1QQ?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Bodies of foreigners killed in Barrick mine attack in Pakistan flown to Karachi - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbXdjMk5uai12bVBOTGVTbnZWNXdzS2ZUTUZ1Rk4zRlIwMGVOT3VmRjBRZ1JaVGE2TG1FQ01KOWRUeklTcS05ZDVpbzBKZGJqSXNmWU54RVBlcUdZTi02cEFvV0N6d09LRnJXSHRLYWlPSFhsQTNsNHlSNU9KejdDZGtsVXlFRHhXZWpEdVNkWTRwZFk4TVZaeXlZSE5NSVFVX2ZIcjEwSlIxLXpZS3BCTWhHZEl3ZVNPanlWRA?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "Rosor SAEM Model and Quantec Geophysics MT Converge on a Large Gold-Copper Porphyry Target at Passiflora: Rosor SAEM Highlights Three Shallow Conductive Bodies Above a 1.4-Kilometre-Long MT Conductor - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVDllMW5hckFMMXo1NEl1Y3VOTERnM2VfX01CSzdRSlAwQmJpNnJxeDdTeUtJNGNLdWdZRlBZTm5odUNSUWhWOXVmLW82YTBkZGhtQjhMdjZDMHUzQzdocUJ0WDNWcmhxVmlRUXJkcXE4TW1OMXBhS3lISGVmQXp6THdfRnllYjd1UVZXeFZuUjlobXUxNXFoeTJkOGc0WVdqeW1KejljdVg?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "China Copper Spread Flares Again in Warning of Tight Market - Bloomberg",
+                "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS1JOcWxyWlF1X1dMOFBfWkxZeEZFSWtrNUJCSVVJZHk4MkF3QThPUjctbGF1WmhtazZsaFd0aDRiRl9CUlh3ZDJGZFMyaTR0Mm56TDE3ZWFRb0puQU9KYVFaYmg4TzFRZ1BrbHJRdDc4aGczSUlkTWxIZkRTa2RpcTdzbW9ldEVGNVBEZUlVRF9Td3dwN1g2QW5IUnl6Yjg1S3c5MWJRZHlFMTlfQ1FyOE53?oc=5",
+                "source": "Bloomberg",
+                "is_premium": true
+            },
+            {
+                "title": "Who are the militants behind the attack on Barrick's copper mine in Pakistan? - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRDJKVmswQWZHMEM5bFVMdlpPc0Z6T19PbTRaY3QxZE5lRDNSaUliSDY0M20yM3cwYm9OXy1oVEFKNE5PbnM3X1ExZUJBcWFPdTZ3WWM0MnlxTVNxdlpITGFoYTZwT3VDa1pNUHhQbzVwT2RuVGd4Y1ZCZDZOelA0T1d0QXMzQ3EyQmVkS2dKLXIxZlRyanRpZ0VuSnh3Zzl2VjNJcEVIT0ZmdFJXZ3NROWRaaDc?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "Pakistan accuses India's spy agency of masterminding copper mine attack - BBC",
+                "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKLXp4Z1NkR2hWZ0t5TzdQNjJoZ1VmUmNCQlRrTXdWT0N0WEZKa3BHNm9pR0wyZ0YzaXQxTnlMd0p3T3hlZjhZV015NGhsbnBBaDdRZUx1YlZSOTg?oc=5",
+                "source": "BBC",
+                "is_premium": false
+            },
+            {
+                "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "Philippines\u2019 Balatoc community seeks direct copper-gold partnership - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORzVBTV9Bb3hUelAtS0lOZkY0bDIzTDRsNS0yclFfdEdlcHFmR243dmkxQUZOUzFBTU9zZWdJNzd5Y01Cd2tteXBYZVppc3Vod0tITjhfN0FqNXYtQjM3X2xMdUstZ0wxSmtWN1pDMHFpR3FVX0YweXR3QkFvSWNaQ1lVT1RKYU9LaVZtMDhRR29xd0E?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Asset manager WisdomTree launches new copper-focused ETF - Mining Weekly",
+                "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQazNJMGxHYXNtTFJnT2dxME1KMzFNRVJQd3AwSXdPU0tYSVJlcUpTVURFZnRGSUc1R3lCZG5qQ0NSLTVBa2NiME1xT1Q1MjZqamVheHk1OXZZaVpuRmpwalBNZ1BBVGlUV3hjME12TnRUSXR3UkFBSTYyV0MxZ0dGdlZ0OUhXZWcxMUtEbUZUdmhhblNTLXJMS3JLdE5nc1duSmFBbjhSdw?oc=5",
+                "source": "Mining Weekly",
+                "is_premium": false
+            },
+            {
+                "title": "Attack on Reko Diq copper project leaves four dead - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UQXZSRUdIb0l6Tm43aV9xNTRhUVRYSS0xVWZjV2lENmdRdWtzODU0eTRqd2Y3VlVFUUVzd3RBOHgtVlk1d2VZRUVhSmswUUtfR09oS3dCNWZ6dlVtU0FuQXNJT1dhLVJmbksycFFocERFYTY3OUNIY0VERFhudw?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Pakistan says huge car bomb used in mine attack, blames India - Al Jazeera",
+                "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU3JaanRlY1FHSGNraWFtZnoyTktjNl9LWlZCWmRjTXA5c1JsekV0bEljSlhTdWNxUFlzcTRkOERaRlp6V1JCZEdyZ29yc1hiVDlQRnRDc1BSd0hVbkRhVFFPczJJQ0V2WFBiMzJ0SWxETWw3RzVjdHpKak0zWWp6eGlSM3QxQnV5MW8zUHFpWGZmMW1hSmFzazdadjJyM1JZX1BZ0gGoAUFVX3lxTE9UVWdLX1Z2bDlYMU5kTkpLSWxKcXFwaWhqUEJoZnpsbW04cjVPSmljMnpIeE8tQnZENU5rWnRXSFB3dC1pUEpEbHNHLWpBRXk0REtFdUxCcjZ4OHdMWG1JaXJrckFWNUpjeG5acXN0VzZCajVTb0lxT0hxS3Q0X08wYzBaYVhYVXZmMTgzeWcwWG1YVWZSeWJySFo1U1dOY3lBc2RSLU0wVA?oc=5",
+                "source": "Al Jazeera",
+                "is_premium": false
+            },
+            {
+                "title": "An AI Hedge Fund Bet on Copper. Is Freeport-McMoRan (FCX) a Hidden AI Play? - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTW9rclZGRksyR2JhaUJyNERuWUFTR2FvYVBpMTAxMERETG5rYXBYcDlKcnR0dW51b3JZUl9PRDhsN1AxejRBOFhuanhRalBidk5ja1VTb2dDN3dzWkJZSG04SkU4NkR6SnUyT1Z6azI2cHJyNFRidmpjSUJiTjMwclNzZFBDM1hnT0N0RkZ5TG40Tm8?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Copper Mines Aren\u2019t Just for Copper Anymore - Bloomberg",
+                "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUUd4aS05R21nT0h6a19zREtBc29ZS0dDU1hmdnJHZDhDREZUX1VXTGx6b1lTWDVkcjFVaTl2U0dDOG1kU2d0bU9aSGdfOVJpMkNkNU84cEgzUTB4RDlyR09YZTFab0RUQlRZNFJpTzR0bi1ldWNGQkFvaUZ6eW9jamRHT2cwTVBJd05jRkVLeDhWcXVRbUpHTWljcmhXTGRlMWJPVmhHNms1ejNydDM3aA?oc=5",
+                "source": "Bloomberg",
+                "is_premium": true
+            },
+            {
+                "title": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack - NPR",
+                "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWVd2QWZHUWEyTjFGUG9hM3NONXdGdXI5WFlNQ2kxS1UzSk0ySnVzLVZ0M0lQTVYwd0YxUER3cmhvUHdUbElocnFDVWxqek51UnpySGRfWGt4Unh2N0xYUE5NZ3dMN1pxY2JUaW04Q3hnZzEtUGl5WlE5Q0ppQXprelc3cDNiU0hFNlpOMFlvTDdtRE14M0RVUzgxNlVkczdaUS1mV2Z0aTlyTEVvclJVckNCQQ?oc=5",
+                "source": "NPR",
+                "is_premium": false
+            },
+            {
+                "title": "Gunmen attack copper and gold mine in Pakistan, kill 5 and take foreign hostages - NBC News",
+                "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON0JyVUM4RG9YMHVYWHg1TzhsT2swQ013XzBpRUdLT0ZVUzRRTFU4a3pXTzM5dVhiM3BGTDFNUGo5WnlmbFVTeWhxQVA5UkNDZTJ6Yk1OeWlXS1JXc0dnOURLT2hhSU9qdXZiMWk3c1M5YnIwUVk1VFl4UWcyaTlYSnI4U011YkluYzFFSVlYcl9MYUh2V3I2SmktNl9DSEkzejZBRUdZbHhfTzFLdzJnTVY0N3RZRXdfaUE?oc=5",
+                "source": "NBC News",
+                "is_premium": false
+            },
+            {
+                "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan - The New York Times",
+                "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXppRnBoMzlzYUMxWXVmM1puNEJ0VnNlTm9vVWlhUmRMNkU4dDNreV8wZDhFenUxbDJYNWNsc2N0d2xYR3M3ZFo5OUtQOGdvdWFpSHB5Zl9fRVRqQV9Qc3ZDblR2WWlDUkpJaV85QnR0MWZWaU1MUk5XWXJzNm5jczViSUZkYjFqWFFwZFBNZlh2UjBOT29MMEpn?oc=5",
+                "source": "The New York Times",
+                "is_premium": true
+            },
+            {
+                "title": "Canadian firm halts Pakistani mine project after foreign hostages killed in militant attack - CNN",
+                "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONjNUTFpSODVLTFlmak4xVk84T1hQR3cxQTJBS0tpc2dkdXZENko1aV9tcDh1WlBVdW1HNkpyTWxqZTNyeUlsLW9WZldmbi1VNlB4WnRQcXlPRk9Ianc1R2xDNWdfdGFKR3k5eHZNLUVpWG45VGZnTU1qSnBSeXpWQg?oc=5",
+                "source": "CNN",
+                "is_premium": false
+            }
+        ]
     }
 }

@@ -7,6 +7,26 @@ The copper market has been characterized by a **"Triple Threat"** of demand coll
 | Theme | Description |
 | :---
 
+## 🔄 Latest Updates (as of 2026-12-07 18:19)
+
+- **[COMMENTARY: Congo juggles cobalt prices and politics with renewed export ban - Reuters](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRWdXM1BvSVg4eVFHY1pWSDJpRFZ0VEJzMnZuUWJqcXJJR1VnYkJjMG1qcnJMRGFrRFNGQWxPOW5LYmNIc18wSXNzN0U2VUlwdGFlcUJCMkFmMFNOMXdqWGVQZ1dQNVpaNVVPMnhKUG1OQ1hrWnVnUEZwR2R5a2dQWWlVTmYzOGxuQUVONk5zWDhoWUpQLVl4eEllOFFpQTRYc3psMTdyTFU0aUNyWm5FLWtuXzZOd1NuUXYxa01ZZ2JGYm52ZWNtZQ?oc=5)**
+  - *Source: Reuters | Date: 2026-12-07 14:30*
+- **[Bodies of foreigners killed in Barrick mine attack in Pakistan flown to Karachi - Reuters](https://news.google.com/rss/articles/CBMivAFBVV95cUxQbXdjMk5uai12bVBOTGVTbnZWNXdzS2ZUTUZ1Rk4zRlIwMGVOT3VmRjBRZ1JaVGE2TG1FQ01KOWRUeklTcS05ZDVpbzBKZGJqSXNmWU54RVBlcUdZTi02cEFvV0N6d09LRnJXSHRLYWlPSFhsQTNsNHlSNU9KejdDZGtsVXlFRHhXZWpEdVNkWTRwZFk4TVZaeXlZSE5NSVFVX2ZIcjEwSlIxLXpZS3BCTWhHZEl3ZVNPanlWRA?oc=5)**
+  - *Source: Reuters | Date: 2026-12-07 13:17*
+- **[China Copper Spread Flares Again in Warning of Tight Market - Bloomberg](https://news.google.com/rss/articles/CBMisgFBVV95cUxPS1JOcWxyWlF1X1dMOFBfWkxZeEZFSWtrNUJCSVVJZHk4MkF3QThPUjctbGF1WmhtazZsaFd0aDRiRl9CUlh3ZDJGZFMyaTR0Mm56TDE3ZWFRb0puQU9KYVFaYmg4TzFRZ1BrbHJRdDc4aGczSUlkTWxIZkRTa2RpcTdzbW9ldEVGNVBEZUlVRF9Td3dwN1g2QW5IUnl6Yjg1S3c5MWJRZHlFMTlfQ1FyOE53?oc=5)**
+  - *Source: Bloomberg | Date: 2026-12-07 12:41*
+- **[Who are the militants behind the attack on Barrick's copper mine in Pakistan? - Reuters](https://news.google.com/rss/articles/CBMitAFBVV95cUxPRDJKVmswQWZHMEM5bFVMdlpPc0Z6T19PbTRaY3QxZE5lRDNSaUliSDY0M20yM3cwYm9OXy1oVEFKNE5PbnM3X1ExZUJBcWFPdTZ3WWM0MnlxTVNxdlpITGFoYTZwT3VDa1pNUHhQbzVwT2RuVGd4Y1ZCZDZOelA0T1d0QXMzQ3EyQmVkS2dKLXIxZlRyanRpZ0VuSnh3Zzl2VjNJcEVIT0ZmdFJXZ3NROWRaaDc?oc=5)**
+  - *Source: Reuters | Date: 2026-12-07 11:57*
+- **[Huge car bomb was used in Pakistan gold mine attack, regional minister says - Reuters](https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM?oc=5)**
+  - *Source: Reuters | Date: 2026-12-07 09:46*
+- **[Copper Mines Aren’t Just for Copper Anymore - Bloomberg](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUUd4aS05R21nT0h6a19zREtBc29ZS0dDU1hmdnJHZDhDREZUX1VXTGx6b1lTWDVkcjFVaTl2U0dDOG1kU2d0bU9aSGdfOVJpMkNkNU84cEgzUTB4RDlyR09YZTFab0RUQlRZNFJpTzR0bi1ldWNGQkFvaUZ6eW9jamRHT2cwTVBJd05jRkVLeDhWcXVRbUpHTWljcmhXTGRlMWJPVmhHNms1ejNydDM3aA?oc=5)**
+  - *Source: Bloomberg | Date: 2026-12-06 19:01*
+- **[Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan - The New York Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXppRnBoMzlzYUMxWXVmM1puNEJ0VnNlTm9vVWlhUmRMNkU4dDNreV8wZDhFenUxbDJYNWNsc2N0d2xYR3M3ZFo5OUtQOGdvdWFpSHB5Zl9fRVRqQV9Qc3ZDblR2WWlDUkpJaV85QnR0MWZWaU1MUk5XWXJzNm5jczViSUZkYjFqWFFwZFBNZlh2UjBOT29MMEpn?oc=5)**
+  - *Source: The New York Times | Date: 2026-12-05 00:28*
+
+---
+
+
 ## 🔄 Latest Updates (as of 2026-12-06 15:08)
 
 - **[Former soldier named as Australian hostage killed by militants in Pakistan mine - The Guardian](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMmtwU2pvUVNhdDhweV9aTzh0RjN6YmZpNFByNFNTd0t2OXMxWXBmUGdfU0U3WDlqY2F5a2pDVEtpdkhEVUFEdlFvcEFNR1ZqRjR2QXNUYWpuaVZZSFBoeFJ2WjE1djY5YndHamRLeTB1ZGxtZGw0TFM5S1dZQmpFbE9fLVFqUng3X25ON3hqb3UzQTU3bURMZm9Ec2g0MDJGSXJUWGVyTmZTTlNCNHN4Um1SWW04RXNId2VsemxEWTVNMndyb254c1FEX3RrNVlYVGtqbQ?oc=5)**
