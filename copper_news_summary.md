@@ -7,6 +7,20 @@ The copper market has been characterized by a **"Triple Threat"** of demand coll
 | Theme | Description |
 | :---
 
+## 🔄 Latest Updates (as of 2026-12-08 17:35)
+
+- **[Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry? - The New York Times](https://news.google.com/rss/articles/CBMihwFBVV95cUxNeEp5ME8yZlhZS3JlVDNyNzN0cE5XaTBPeUk5OWtZRHFMU3EyVzNQcUk2TWYwX1BuejY4Zkdwb0ZrRlo4SkVaanZUU3F5dmRsX0J6VXUyOFJJLUlUdFhGZEFUZHNiOGppWWswX2Z3UnQ1WUNBNzktWFlRbTNqZlVZRjVHdWpiZ3M?oc=5)**
+  - *Source: The New York Times | Date: 2026-12-08 11:24*
+- **[Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates - Bloomberg](https://news.google.com/rss/articles/CBMitAFBVV95cUxNc3MyS3FNb2V4VWtWMk9nWm1WaElDR0lfSllZRWx4WHdEcWpQbFNfR1J4NnBnMF9TMFpMN2ItNW01YndqREFGNVgyRmhqVWc3RGotX1pfTUpMNk81ZllwZjFnYmxSSkxsRzFLSFdVYVpCYUFPcjNnN0hkWDhhZTlEWjdmb1BLSlR3dHZueGktUnZPNEN4XzZYYzc3SS0yLTY4bm5scDdSQTlBNlVfRERmYXEwS2I?oc=5)**
+  - *Source: Bloomberg | Date: 2026-12-08 10:29*
+- **[China’s Copper Imports Surge as Traders Rush to Ease Squeeze - Bloomberg](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXaXR2dVo3SGRaeUpnQWtjLWFrWXZ6Q29mT1ZzWk5UTGRXbGtOZVVONWw0cUNvYzVNcE1vX3Y4elBHeHNnUVZKZTNrU0xNdWNzTG1YOTg0QmFkZV9aR1F4a3RzVzdXZ1E5U0IydVM1anpOdFVUMVJ3LTZxQUt5Ty1McEpTRlZNdGUtZEE4RGtMOHZDOEp5ekFUR25zd2tPdVc3Z3B4WXN5S1JkTllXcF9VNzVPZw?oc=5)**
+  - *Source: Bloomberg | Date: 2026-12-08 07:12*
+- **[Glencore flags faster copper project progress, lifts trading earnings outlook - Reuters](https://news.google.com/rss/articles/CBMi0wFBVV95cUxONGJCNnFLRlUxRks0R1ZSN2FhQzU4d0I3SE5YYXdmeEwyN2Q3Wm5Yb0dqbzNTMV83SU1QM1F5RUh2MTljbUtWSnc2VUFhZldrTDVHMF9lb292U2o3UFVidEpIT0tPUXNqaHFxSHFTem1xbW4wLXBiYTU3d3d6UXQtcmpIN01VQ1lRRHd1SWVEb0JUY1pqQ2NFXy0wUm16d0ZfSjBXcUkya3ZqN3MtaGlOTlJrNk9XUUlWc1VaekdXOU9GU3ZMd3lGXzhoZDhoYlQ1OHhR?oc=5)**
+  - *Source: Reuters | Date: 2026-12-07 14:36*
+
+---
+
+
 ## 🔄 Latest Updates (as of 2026-12-07 18:19)
 
 - **[COMMENTARY: Congo juggles cobalt prices and politics with renewed export ban - Reuters](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRWdXM1BvSVg4eVFHY1pWSDJpRFZ0VEJzMnZuUWJqcXJJR1VnYkJjMG1qcnJMRGFrRFNGQWxPOW5LYmNIc18wSXNzN0U2VUlwdGFlcUJCMkFmMFNOMXdqWGVQZ1dQNVpaNVVPMnhKUG1OQ1hrWnVnUEZwR2R5a2dQWWlVTmYzOGxuQUVONk5zWDhoWUpQLVl4eEllOFFpQTRYc3psMTdyTFU0aUNyWm5FLWtuXzZOd1NuUXYxa01ZZ2JGYm52ZWNtZQ?oc=5)**

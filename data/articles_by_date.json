@@ -34149,5 +34149,180 @@
                 "is_premium": false
             }
         ]
+    },
+    "2026-12-08": {
+        "price_usd": null,
+        "premium_count": 4,
+        "global_count": 28,
+        "articles": [
+            {
+                "title": "Eldorado ships first Skouries copper-gold concentrate to Bulgaria - Canadian Mining Journal",
+                "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU1RVQXJhUXNVcFd1REg4U3FZb3B5MC01VW9RUlhxUE5xZExPY0o3ZEh4R0hDV3FMTFFiVUZiY05tMHZfY3NVbk5fY25JVThBaERsLW4ybnJKckxIYlc2YUtzTzFZWFNKRU01OEZkSjExSUJGYWJRR0JKNWlQaDlyY1kxelE2a2NyajFld0F0MkJFS0xoeHZDTXVsNnZJUUFkc1pDamZBVTk5U3ZKY3c?oc=5",
+                "source": "Canadian Mining Journal",
+                "is_premium": false
+            },
+            {
+                "title": "Glencore anchors copper growth in $13.5 billion Argentina bet - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTVB0aWNnVktXLVlPNFRCSEttdlNzRmlGU0M3UVRSakZUdHVxSjBnUkpacHFzVGc0dEJ6VGtqb2kyWHpVaUFDTjdXdlg5M1hrSW5NY2x2RFBBR1hQNVpsaGl2TWMzcEdiaU9qNUI3XzB4ZURMYVRseVNydTdyNzRNdG5TNE1aTV9hVGtTNg?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "US courts Glencore, First Quantum for new copper smelter - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeDRrcjV2OXNJR21fQXNaZk5JVVJ1ckJyTU9ERW1FQlVRcEpLSURyVnVWUndWREM1aExJYzRmaGF3NXhhbjBaRFZwNTQ2YVRVcnR6U3czd05HVW1IV05feDlfYmxNdzZpT09MV3B6RUZmU19iZlZURVA1R2JZSjktMVVQeXM5dw?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Greece\u2019s Skouries Mine Begins Copper-Gold Shipments to Bulgaria - GreekReporter.com",
+                "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcDVYNTBtQUVsSFBGTUR2RmtNUTUyY3c0b1dMa3c5SVIyUGtzSktMeVU0YlJjTVJIYWxUcTBMd1BzdFVlLURCdHhBSk1MeTBQTm9RbU5WWUg2MmttU181bEExVnlKUUxIS2pTWUJCV0YxVnBMN09QRmRwTzZzZHdMUHY5cmhISlNqMUE?oc=5",
+                "source": "GreekReporter.com",
+                "is_premium": false
+            },
+            {
+                "title": "The U.S. government has aggressively sought rare earths for AI and defense. It\u2019s reportedly now seeking copper. - MarketWatch",
+                "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN3dkMUJoS3RNU3pqQ04xdEZJbFU4bGxvUGVHd3NfRmJwT2NXa2lEc3l2M182N0dmbUsyUnp2aGJWZzJYczgySnpjUkg1Q2tMQzQyOEJfRmZScHBrYTB6ZXhXb1IwakxjRDNMU1VTZHRfX1FqSEFtX1JJdWhJR1g4bWZfMDhSUnVmMnBpbFhwWUltTVJPcHdQV2dFYVM0TzM1Zm02NGdUcWVuNVJyRzhYQU9qVG42dGx1WV91c0g0V1U0Ymd1MTFySlh3T3FjczY2dGFoYVVlNHMtRkFZQ05JR2JnR2E?oc=5",
+                "source": "MarketWatch",
+                "is_premium": false
+            },
+            {
+                "title": "MDO signs two long-term copper concentrate offtake agreements for Mazoon Copper Project - Times of Oman",
+                "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb1pZZFJxMHR3a3Y4dmUtNUR1VVdMbjNZY1BFb1FsQnczYnRWTUVKaHR3R21UTlBSSUk3MlV2UFNwYVpTYkY2Q1NtUlpxYzdaQzVmQkZIbXhKbFN4YmlZLVAtb1JPekxlOEZLT3RpeU5jVGl5cTVTRWx4VmFVbHY5QUc3QW9LbmlkRGx5cTUxUEdNNXFUVTVkcFdEVGMxSlpQZ2lXUXVveGVUelY0UE1KeHNvWUx5YkNKMFRyR2I4WXNvczQt?oc=5",
+                "source": "Times of Oman",
+                "is_premium": false
+            },
+            {
+                "title": "Capstone Copper Returns to Normal Operations at Pinto Valley - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX19HcGpOcmFzTGtyTE40ajk3d3FmeFRJMjhxOXhWZzFHX243MjJ1Qml6YncyQTFGYUhEa3lCZk5FMEQ3YkhaRFZaeTlPODBFWUR2TVQ1SzdwUzVRMTFnM0d2WkJoLU5Fb3dFMnhaSDNJNmZYaWhwY0hxbkg3THdGQlZOTDVhSlJRZkVPSC1HOURLVV9hT3A0SUVkQmJYbEV1elhoZzVOQ2Z4M1JaVHNmQw?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Aldebaran Reports a Significant Increase in the Mineral Resource Estimate for the Altar Copper-Gold Project in San Juan, Argentina - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdXYxcEZOOGNqTVFyUXlGLXVfUzZKNnVldFdudFJZdXFHY1JORWg3MzZsd3VoUzdUby1pLVFDaUltc0tGYkdZeVlNdWtCM295angtUDdTN25KNjNzVTlVMmlPaUp4UVBmOHdnMWRlR19XQmR0bVN2bm5tVlBpWmhyOG81SjJtS19ENHk0bDhpQ3FTejVtMWFIM2NlUzJ1b0ZTV084dGRMbWoweUd3eng3ejhkQ3hXQ3c?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry? - The New York Times",
+                "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeEp5ME8yZlhZS3JlVDNyNzN0cE5XaTBPeUk5OWtZRHFMU3EyVzNQcUk2TWYwX1BuejY4Zkdwb0ZrRlo4SkVaanZUU3F5dmRsX0J6VXUyOFJJLUlUdFhGZEFUZHNiOGppWWswX2Z3UnQ1WUNBNzktWFlRbTNqZlVZRjVHdWpiZ3M?oc=5",
+                "source": "The New York Times",
+                "is_premium": true
+            },
+            {
+                "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates - Bloomberg",
+                "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc3MyS3FNb2V4VWtWMk9nWm1WaElDR0lfSllZRWx4WHdEcWpQbFNfR1J4NnBnMF9TMFpMN2ItNW01YndqREFGNVgyRmhqVWc3RGotX1pfTUpMNk81ZllwZjFnYmxSSkxsRzFLSFdVYVpCYUFPcjNnN0hkWDhhZTlEWjdmb1BLSlR3dHZueGktUnZPNEN4XzZYYzc3SS0yLTY4bm5scDdSQTlBNlVfRERmYXEwS2I?oc=5",
+                "source": "Bloomberg",
+                "is_premium": true
+            },
+            {
+                "title": "Gujarat Victory Forging IPO Day 2: Rs 281-cr issue booked 95% so far, NII portion fully booked - The Economic Times",
+                "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ1JGdE81RUZ5b1NLUm5TZ2daVi1YUUZtUkpxZ0YwT2FwTkVfQk91UHdiRzBlSVdhbVRpdENWd0Y2ZEh6MTNDNG50VWR3MWhpV1VsSk9CSk82cHd2YWphLXU3ZjM2S0Q0VHQzc3RGUUp4RHkxVGUtXzExZV9RMGpCZG5uRllld0cwNEVhUlk0MjZxWUZrUXhHQ0NzcVY0OWxGSV83UEtXa29NZVg3Y1hYbDdQRTJNQjRIcjZUZnNQUllNOVJJclR5N1JJcFJMOXpmZjg3T2cxUE15SzBHNHJWbGpFbGN3UVVLRHZZeGJDamNyVExmY2fSAfsBQVVfeXFMTkNqbFV2WjJwNzU1ZUFhOHJibms1d1hWU0R0YVo5MU9uMU1ERjBpcHVfV1ZKTFpJcHp3QWktZmx5M0ZNVTRGWS1JVjlmNDhud0NGSG1DUGhsTmx3c3JKVDIzUktGNm1PNmkxc3Z0WmxUTzE1cXJVOGllTHh4UDQ5TDI0dlMweE1OdXVqMkFFVThQTm9BaXpqNzQyVUpoQ21RQmdHYmRiY0VjU3ZuUW5tNnZkS0ZSMjc0VW9oZkdyOFQzcklNeW4zTG96bWxCb1NyZW5rVU1rTzV1aHFFcTF5UVdJSnpnX0I1b1ZPcFlMMktGY3prNUd0N1Ztckk?oc=5",
+                "source": "The Economic Times",
+                "is_premium": false
+            },
+            {
+                "title": "China\u2019s Copper Imports Surge as Traders Rush to Ease Squeeze - Bloomberg",
+                "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXaXR2dVo3SGRaeUpnQWtjLWFrWXZ6Q29mT1ZzWk5UTGRXbGtOZVVONWw0cUNvYzVNcE1vX3Y4elBHeHNnUVZKZTNrU0xNdWNzTG1YOTg0QmFkZV9aR1F4a3RzVzdXZ1E5U0IydVM1anpOdFVUMVJ3LTZxQUt5Ty1McEpTRlZNdGUtZEE4RGtMOHZDOEp5ekFUR25zd2tPdVc3Z3B4WXN5S1JkTllXcF9VNzVPZw?oc=5",
+                "source": "Bloomberg",
+                "is_premium": true
+            },
+            {
+                "title": "Southern Hemisphere Mining hits visual copper at Hermosa - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZkU2aGNVby0yWDZ3cW13bHotbTRmVEdPWmJob2JST1FZbVdlYjI5clJGT1FoSEpEdlA5ZS1lV2szS29PSDVxR19WUE5FNXZ0NURSX2MxSzhuRC1oZllNQVFBRU0zQUJLYWQ5aXluSDJIZVNVYmFPMlZVZWRMdlNYekZn?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "US-backed Congo copper miner Chemaf is finalizing Gemcorp loan - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMGNXci1XQS1uNUNCY3ZYRU81M0M1cFY0VlBYZHZkUVQ2R21mcVNfYWIwVDhqNkx3OU9WdnJjU1JweGo4UlVJSld5bU9uOHkxU2JWWWNiYVFveHlMYTFSOVF2X280OEw4dHB1U09ieEdWMXNCUk9hV2cybVVqcjI3bHpLZEVqT0R4ZUxnNU9JLWZqWFBI?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Glencore eyes opportunity for earlier copper growth - Mining Magazine Australia",
+                "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdDRkVnRWNHNmdVV2VUxQekZid3VjbzI5eVpYd3Rkc2Z3ZXd2WXZIWXpUVUFsbjJ1Zk9ITm8zdVdHajRHa003T2ZvWDNsU2FCMmN2MEVBZ2R6ak5vc3k4bXdoWWxVRFdJVWtUMDVibmw4ZzZhRkh2VTdBZU5faFFvZXRCLWFQR2FhWEE?oc=5",
+                "source": "Mining Magazine Australia",
+                "is_premium": false
+            },
+            {
+                "title": "Revolver advances Dianne copper mine with new crushing gear - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50VlRQOE5ydDdwaERwSHo4Y1Q0M2FTSm16bnFncFpuaGV1a0R1dmZ2REt4RFVnZkNBZWZMenQ3RDNkLUdzV1B6MVkwUl9aX0dwSTBiUENGaWNibFQzRlhVT2xNdWVsZ09jcWVtU1pJQXREekRtSHNhMzNCZWY?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "First Quantum eyes Panama restart by mid-2027: report - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYjQ5Q3NjeTRGb2pIa3N0ajBZNEFETFFvNXo4VVdCZnlpelUtR3BRYU5RUlBzRFE3dVcxc1dqWUxfcmdibWZWWm9kZkFCU2gtbUR6RXAxMktmdE9GZmpOVXJQUWZsZUtwQXpqeEpXdm0xbVJsUWttN1pUb3dMWDJmUEdB?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Sponsored London Symposium video: Perseverance drills nickel-copper discovery in Michigan - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUFFxRUhybzZIaFNNOUJHc3pBb2MtOE9fMGZCX2xkMldNR3Y4ckEwckplWlY1QWxDVEZGRWpUUGl2d3l4dG9PcFc4RDhvSVVKTllCZF9TanNxYmFnV2FzeXpaU2MtbjBNTUNrWXo4R3dvUUhmbHBBNV9pWXZ2akYyb1hNdktZbktNVjdOWDdkUXpTbXJTR3c2dWc3cjBuTWJvQjFiVjc0RVRQVmFTUElUbHNmdE5seUFPZ3VMXzZTWWFIOHVt?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Sponsored London Symposium video: FireFly eyes 2029 copper restart at Green Bay - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaXFaYzgtai13eDBtbVd6ZUJjMUp5OEFGeEtUdTdYZEY5dnJyQkNCUlVTSEVPRWlSRDJHWHFsWWpBbUF6OU9IUWFtTkJZZGxqdjdaVGVaSnRWSUExcFdMd3J2cXhGTnJIc1JYb21ZdTFWai1XcFc4d2xCSmFfNjJMVFhfclZKN2F3a0RrOGltbUlmd1k0X3N4UkQycHNIeG9wYVBHa0dmTkFpRERzMHBZbWhSRXdOZVU?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Eldorado Gold starts copper concentrate shipments from Skouries mine to Aurubis smelter - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVmFvNHpBMzRWNkhaV3ZUY0NQSUJXR04xeW8yajNRUV9zR1NlRE92VVA4U2RTSWxvT0pobWpFV1c5UmlSTEhyTjZxa2dTdUQwNFNPOGhXMk4ySDM3N183LWQxcVJtekViNXVBU1pQSUJLNXpXQ18tYm9jeUVEQ254dE5MM1phczJSWkVnUklmT2k0YXNZUEhfcl9YX2NwSkZsWFR4RUpsN2tkbUE1cllxXw?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Spring Air to Expand Sleep Copper Program & Introduce New Copper IQ Gel-Grid Technology at Winter Las Vegas Market - BedTimes Magazine",
+                "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdEY3RzZCelk1aTlMdmdTYTNpUllnUVZmdDlvd0huck9KRGdSc29YZkdwckVmVWR6VVZUY2tYVmpaZHBlNUNrZFFUSVkycUJrMEhValhmTC1CV2dpLVRNb3FETHdmT1F5X09Pa01Pd2pnYkxkRnJkc1RPWGw1Q1BOdjZPRkRDcUhRdkEwck1ObmVFMktPa2ZZdzZ6YVNqeUZCUWE1V2lxM0VlWjhiWUNTSVZpQnNiZWV0RzZnaW9ic3ViRnNSTzBKQVlJaUN3QVlrc05YQ1dSNF9RblUzd3p6c3VnWHQ?oc=5",
+                "source": "BedTimes Magazine",
+                "is_premium": false
+            },
+            {
+                "title": "Industrial metals decline, with silver and copper leading the way - MarketWatch",
+                "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPbldtQi1uX205VWp6OWZ2QjNld1JSQWlreVdaVzdDNFFKTkRJZWJlbl9saHJYM21jdF9ibEk3bkFfdlpFTGg1SDdhZFM3OVdzeE1IX0F1YmMyZ3hBOEtRdUtiN1JVTjBJLXlhWkFGeVNubC13ZmQ2VE5TWTJrSklIVnRjNGVjUHRXVzI5MUdhaVl2bV9QMnJlcEZURzJHeHdfQXNqY2ROVnl0TUp1TXp4OFlYTmx5OWJoVEYwZF9EaUYxUmh3dzRrQjNBODRqZnkwQVJuQ0hzNVBsc1FTYW9BRXZfWHk4X1R4S0thcW9IMUp3dkxuQnFkalNMUVR4UHFMSzF0NlhLZm1jNWY3LVBicVdaMWk2bzkybFFSVXlOb2RUYlJtRkhaRm9UVElWaGZXaF92eVFhNFV5REZTLXlLa2lCZGhOdUpnbmhMUmhR?oc=5",
+                "source": "MarketWatch",
+                "is_premium": false
+            },
+            {
+                "title": "Sponsored London Symposium video: Coyote plans first drilling at Copper Springs since 2009 - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUkwxTlNfOUxkWlJiRUFHVUxwUWRIa0UyOWlreVUybE5PZnNTQ2ZFNXpDQ2ZMQW9laDBfbXJGVVpCWlp4QnByakdjSE9SYmREV2hTZ0ZGajd4eFk3WHhEclFMNm94eXRrLWtQWkw5bHp6RHVBU1ZXQXNpZ1VfSGxPRnFVbVNXRG5LMUtHWDRCTWNJM0EtdlI4YWpPdmZzYl9HYmVGRGM0V1J1S09uMklwYUFKVVFRTjRaMm1fdkE4M1MzU2sxcFE?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Barrick mine attack victims flown to Karachi amid fresh threats - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaGxTN1k3bFAxOF81eTlXZi1KMkpvRmFzNU1Gc01xV3lwNFhoeVVSSklfWTZRYUNJeW04ekJGbm5vcklEQUo2dm83QlhRSlNBRlZoWUMybEhXRk4tYkY3NU1ORUJhYktZbWlVcnNXSkpMR1FaVFkxcWRoSGNpR1VUcHI4V0tYaG90azB4bk9Ocmk?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Glencore flags faster copper project progress, lifts trading earnings outlook - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONGJCNnFLRlUxRks0R1ZSN2FhQzU4d0I3SE5YYXdmeEwyN2Q3Wm5Yb0dqbzNTMV83SU1QM1F5RUh2MTljbUtWSnc2VUFhZldrTDVHMF9lb292U2o3UFVidEpIT0tPUXNqaHFxSHFTem1xbW4wLXBiYTU3d3d6UXQtcmpIN01VQ1lRRHd1SWVEb0JUY1pqQ2NFXy0wUm16d0ZfSjBXcUkya3ZqN3MtaGlOTlJrNk9XUUlWc1VaekdXOU9GU3ZMd3lGXzhoZDhoYlQ1OHhR?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "Glencore flags faster copper project progress, lifts trading earnings outlook - Euronext Markets: Real-time Stock Market Data | live",
+                "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONGJ0RWROcGp2U1RfamtUeDI4N2NzS3JwNTdOVk5SZEV0S2JpMUlYQ3F2MDBJS2ZkMzFGRGt3SktWWm5mZ1dZMWNPakJIQzIwcGphVG9Odk1zSTVycHZtNEVNOXA4OFprWlQzYzZmZ0RrdENLZFpRQWNRWERfZEZiWXVUOUZ4NHBJZ2g4cnpDRThlQUdaY2ZHdXpkUHl0Ny1BSHVwNC00SWF2WThHSG1FWkFRWmpxOGhwNENEQw?oc=5",
+                "source": "Euronext Markets: Real-time Stock Market Data | live",
+                "is_premium": false
+            },
+            {
+                "title": "Xtract progressing Morocco antimony, Zambia copper/silver projects - Mining Weekly",
+                "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb2hRd2UyOUYwSERTZ3VuajY3S1Fya0h4a01zdGJJQ1V0a0ZMckJaUTJocVUzMEJzdDRDa05UWkJmMnMtUEc5YjB2QjgyN1hIeWJSOWo4TDZDeE9Qd2gzMEJxd3JhUUo1ODBua2l4RndZUmV6bHR3Q2VpTjJMOF8zNlItZy1lbGhvMGFjVi1EVjBiMXlaQXd5VHpucFRqNi10YnlxbDNhUWgwVEthV2Q3dkJR?oc=5",
+                "source": "Mining Weekly",
+                "is_premium": false
+            },
+            {
+                "title": "Core Critical Metals Identifies Three Copper-Molybdenum Porphyry Centres Along a 6-Kilometre Corridor at Lucky Mike, British Columbia - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYVBmdm9rZmEwRHFhVzZPcFlYbzhfZmVIMFVpdmZIeE41cW5lUGhWZ0FiNzBpTUk3ZGZUZXZIejFqMEpUenZXYm9LRDhzOGt6VDdjUVo2N19iUVhZcDJhT1dCeUhyMDJYXzdqOTZlZ3B2T1c5TkFQYWNnZmtqa1BvQ041MmtmR2J3ejF6dmtyWmtWcDFyOFVQbkVKNzlaMUdmdTJ0dlJUZ2lDLVk?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            }
+        ]
     }
 }
