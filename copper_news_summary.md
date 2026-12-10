@@ -7,6 +7,20 @@ The copper market has been characterized by a **"Triple Threat"** of demand coll
 | Theme | Description |
 | :---
 
+## 🔄 Latest Updates (as of 2026-12-10 21:54)
+
+- **[AI Can’t Escape Copper’s Ancient Curse - Bloomberg](https://news.google.com/rss/articles/CBMilwFBVV95cUxPSEhCQ2JnZGlqamFEOVJrelBZbFNKdXdqLVFBcVZrMTlnT1hiMXdBb0N5TjlsODF1UVhEdnJZZ1AwMnN2NV8wMnZDMXlLMVZJeE94Y09CYUI4cWlCNDNKQVBqOWs2dGtWRkdrMzhpLTNXMTRsT08zaWRzbWxVZ2tOcjhlbmdNNkpEWUlxVld5ZC1qaE5kRVpR?oc=5)**
+  - *Source: Bloomberg | Date: 2026-12-10 19:00*
+- **[EXCLUSIVE: Chile regulator charges Codelco over mine accident, document shows - Reuters](https://news.google.com/rss/articles/CBMitwFBVV95cUxQTkZDVzhsOWJueXpmQzB6N2Jmc3hSaTJrUUozdTlPaDJOSXBOclVxNldVbHRCWU56VzM3MWxVZUhQcVU4eEhpcmJKT2ppcjZkM04ySFlqa2I1bEZubTVWTGhlVDk0ZmYwZXp4TTFKd1NrSUR6TjViTEVfU2xpQU1KVW53MjFsU0tDOEVuTWhlNmxXaHc0d2FuUlBwSFdzNm9vOFBPZ0Z4a3dybkxCODRGSVJLQm55Y3M?oc=5)**
+  - *Source: Reuters | Date: 2026-12-10 17:57*
+- **[Copper Declines as Fed Tightening Pressures Demand Outlook - Bloomberg.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxQbUV3VGEtU1ZwbTZzYkItZURVZzVrYzVPMnZjVmRXaDdGRTJoQ2VjWnJTM2JYV3dVTm4zV2ZSUnlETFQ4aVY0cndlR3Joc0ZvRFhtdjhud21MVUdvLXBWblNGdm5PRkM3OFE1djBienEzaVRZUUhpUG9HaWxxSzhicTd6WWd1N2dfNmJTdTc4UDY5TWhpdG1VcEhlU3VWVHR0aGhzSjFMRExabkw4ZlE?oc=5)**
+  - *Source: Bloomberg.com | Date: 2026-12-10 04:21*
+- **[Brother of South African killed in Pakistan mine assault says militants sent hostage video - Reuters](https://news.google.com/rss/articles/CBMizgFBVV95cUxQUlE0MXFaWlRGRW1UN3pWY003YTI4SHV0NnBzTkxabXo4VUJuTmNCTWpRM0pqUUMzZVdpZ1BsVWN2N0tjd0ZKOXBRYTdJQm9PXzBmSXNBVG9jVWFaSGZrNWp6aFhzUVVFUzk3TmZBdWNvbVpYSEE5M2w1MkN2cVJRa3FDbjVDai1BYUxZRTlFS1FrVExUVnQ1Nmo4U3lPS2R0d2xYc1hzd21waFlEVldrMVBJMnN3dHpadk13TWJrRTh0N0RqbElRQlBaZXllQQ?oc=5)**
+  - *Source: Reuters | Date: 2026-12-08 12:22*
+
+---
+
+
 ## 🔄 Latest Updates (as of 2026-12-09 19:53)
 
 - **[Copper Rises as Market Eyes Demand Signals From Fed Meeting - Bloomberg](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVVGNXJ5ajZTU2tRLXNHczJCUGpTVW5mazVtYUxETFluTk01N2x1Q0JIVFhISlp6ak8wRFRiN1M3TGtuRjdUczhvWjZfaGdBTUFHRDVGVmFCMDdaMFBvN0xZQTBHZ2JEeHFHYVdpZXdNOTdpcGIyUk8wSFp3LWhneWV1SkxnWk00dFNTYndINUdHLWNKWE1GYV9aUTdEU3VuUzB3UW9xaHlWdEtZWE5B?oc=5)**
