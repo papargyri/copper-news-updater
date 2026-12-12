@@ -34903,5 +34903,54 @@
                 "is_premium": false
             }
         ]
+    },
+    "2026-12-12": {
+        "price_usd": null,
+        "premium_count": 2,
+        "global_count": 7,
+        "articles": [
+            {
+                "title": "Security fears, then hostage-taking: Barrick\u2019s dashed dream of mining riches in Pakistan - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVURuNjkzZkZ1RGpnZHZuMm5ZMnM2WTFWSU5QanB5RTIyMEljWE9fVFRSanJwQWFTaVZXY0VQd1JKdXE2Rzg4eEZCM0dJdmluOGFlZGllU2s3YzBYLWNRSE55bE44bjFwRGdnQXp3REJPVk9rdTlvdnZVdE1TUHZmR3lNbmZyMU1SdDdNVzBMZzI2SWlLckZRR3RBMmIxOTlva2NlMkxuRGkzSlFmNjBZQnFUa0pYdXNKdWtNNjF2bGxvT3FhWTFpNXRpVHVrWjQ?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "Former Quebec Mine Yields High-Grade Zinc Gold Silver & Copper - Streetwise Reports",
+                "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMndleFRPUkdaLV9wSHE0NG1lMERkcFVHenJzUVNyMjlCV045MHJ5ZnhuUnBPQUNzTVNNQURydVlvNmNMbkUyamN6S1VBcjJaOEZEMFNNMmU5ek9HZmpwTkhzcy1SU0dMZkYxTWt3RWpNTVhSRHh1Q19FZDNCNTNNcjZVaW44ME9WbkVnUElBTWtnZ0g2NGRMZmRfVk9NOERNeXljUmY1MElFNnZ4eWRBZTROMUd1Mlh2cEpTbGlrTQ?oc=5",
+                "source": "Streetwise Reports",
+                "is_premium": false
+            },
+            {
+                "title": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZXR0WFVVMG80b2JBNkJod2FhQjMyYzdzMEpBcGM1VGg4ZXNvVHNCWUo2VWwxRlM5OXV3UXd2WE1yVVNCVGZzVkw0aDRtZUtkUlJPWTY3NmFILV9Vc21kd0ctSEduWlZIY0FmSDJPdnZBektrNmNzQm80RmVaR21QT0dsSkdpMnN5eExocEtoNldrMnNTbTZCcE5lTWd5dHZxM21WWnJNTmJPMUVIcS15QmFEd0xPd0lvVlpsNDd6SC1xLTFvY0dr?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "LME aluminum market not functioning, execs say, after latest squeeze intervention - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLXQ3MkJJTzJBSld1eHladXNncnJfNVBodHFmV0dQNDJJSUE2QzhDcTRmQm1sRmFtS3NFdmtZTVRxWFBKRnl2dzItNEpqTGJEWjBLaE9mSDZBR3I2Ym51Q1JEYVZJQ2hmT1dZa2tkOTA3dFRIb1hkX0ZiN05PWlRlbXlrQXhBRldEWktYYzFFcldEZ0FRa2l1dURHUlRUaEMtbmFzR0xOMkgwT0k?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Codelco chair sees up to $800m smelter cash loss in 2026, La Tercera reports - Mining Weekly",
+                "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRllyZmZGSWxxYk0tSWFXNXBEdndoRHpOY2xWaFlBeGRhVjhEZUkyRGs2UlJCOGlUekNvUmExbzRXc0E5bU1DZmdZS2pNOXRuRDk5S3dNSUtvR0hFSERudXc4ZXpIbHdCdndudUFseDA0YVllVlQwOVlJX2VlWXM2ZkdidVMtT2NNZi16SVRnejloNTFlQUU4RkQzSDdlUV9pTmxUT0hVWE5FTFJCWnNBOTJpdndISWJXMmd5RkxnTQ?oc=5",
+                "source": "Mining Weekly",
+                "is_premium": false
+            },
+            {
+                "title": "Gold price set for biggest intraday drop in over one month as Fed outlook weighs - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbXpKRWhvQi1oUzdUWF9uUl94R1dQMzhHbU5xd2NoNFBaRXN1VVI5WEpzOGdPOEhPdWxjZ0FuSXVGQWVNR284ODFSYmh0bFQzTV9ZbHhXWE5UcTBnbjJmTEd0dF8yaW1NS3l2ZElNd1hDS2c4R1FzSUw1Q3BiTzNfRDk0dzFZVUtqNm94TFAzcWg2QXdJSHB4SEZPWTh3NEtQb09vbXpHcjFnUW1l?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "COMMODITIES 2027: Europe\u2019s copper recycling boom faces scrap bottleneck - S&P Global",
+                "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNzJKZi1NaTFESTBLSFBlMHNvcWJ0Nk9UTWN6Q0p6TUhSemtlRFd5OUZNZHRWbmNGS1BQTGcwU18tV01OUWxOdDVfakRUaWN5MXB3V1JISWxQdHBucEp1ZFRBWU84aE1IaGZVRXpNTUpqYkhMMnZFWDBEUHBrZ0NxVzM3cUcxZTNmV1hxN3h4azVCMUR0WTlNNVhLeXlpTllGWTh3d0FPYlV6V0p2RTJTSjR4RHlNUWQ0aDlNY3pyY1MzMXJEQWtuNjNkZkp1ei1Nby01M3BRMXg5c2FR?oc=5",
+                "source": "S&P Global",
+                "is_premium": false
+            }
+        ]
     }
 }
