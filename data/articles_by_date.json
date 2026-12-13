@@ -34952,5 +34952,66 @@
                 "is_premium": false
             }
         ]
+    },
+    "2026-12-13": {
+        "price_usd": null,
+        "premium_count": 0,
+        "global_count": 9,
+        "articles": [
+            {
+                "title": "EPU: Copper Hits Twice, Directly And Through The Sol (NYSEARCA:EPU) - Seeking Alpha",
+                "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY0ZBN3ZYZU9ibWgwOTRmRk5fM0VVV25YZU5jd0tfckZsUThUX1FzUWdzSXJId2hLUkp5X3locWVHdGVRTGxBZ1ZPOGpoNGVRMVljb3gtZGZ5TFp3YjBCV3VSYmk5NnJWRmFrZ1dKTHdScDhVWXdVUWFMbkF4R1E4S195WVk1MWl3Y3JLOXlKX1A5MGpKbXc?oc=5",
+                "source": "Seeking Alpha",
+                "is_premium": false
+            },
+            {
+                "title": "Culico Metals and Kharrouba Copper expand Moroccan mine property package by 43% - PropNewsTime",
+                "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTkRxZTk0SG5QQUJEVHYtRUswZ1hka2ZSTktzV19IQXFmSDdEZUJYbWctUnFGZlhRdWc5RFA4a0tDUXZxemliUVVCeTkzak9NNTFSdkRKcE1oOTlveDZ4d0E1OS1BZTM0MXBSNTVzdmhrRkZMb1dfN3pTRWJsTHZVUWxFZGFOXzZMa2NKZUlfMjFMVWpINGtsQzVURkQ2cWNoWkFBWWhEbm83Q1NZSXAzMEJHcjdrSnA5M1U2UzZvbFRTaVF1OWxFZ1Y5MA?oc=5",
+                "source": "PropNewsTime",
+                "is_premium": false
+            },
+            {
+                "title": "Copper Just Had Its Worst Month Since 2011. Here's What Freeport-McMoRan Stock Is Assuming Copper Does Next. - The Globe and Mail",
+                "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOcVdwSXdibmJZbktmYy1kMjRXd3I1WnB1cHNsd3JvYkxheGZCeE1NSUZ3NWU1RUdna2pvTUF1RUI2YVZEQ3pCbVE4Smo2Mk1IZTh0aDd3QnJZNFZOUDVHUDU2MFkxdU9FOW52STVrX1NTWC1vTl9UMlR5aWZ5UXQ4SFJ6aTZVNkt5YVFWWkJIQjhvOUhGUnU1dUxzeW90NzNXemo2RGdCNDZJTFRWOUw5ckd3bmJ5c2M2RWwtb3BJaEdUaVJxNHRqbHY3OHZiemRvTmpWQjBOUmZVN1cwNHIyNFJfa2FRTGw3dTdJVDZpZVB1azJXUTVRWG52OTNLZDhycGpWY0JBV2hvRThJanI2NjN0dw?oc=5",
+                "source": "The Globe and Mail",
+                "is_premium": false
+            },
+            {
+                "title": "Copper Just Had Its Worst Month Since 2011. Here's What Freeport-McMoRan Stock Is Assuming Copper Does Next. - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZC00NlFhS19KMUxXXy14MEpseXpXdkl6MGFKRlZPeFp5dE9xSll6VWFxSzdMdm1DdExNX0tiWTlWWHozdHBmRVRiMF9UN0RTS3YzSDUzWG9JWXJfYWh1U2NSYlZsRnd5ZXZFX1ljdHVESGNHMVZIYUd2cnRZdkFCLWVCUWJ5UGkxdHJNaUxSU2pwZHJ0U3VTNHFKOWVLdw?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Copper Just Had Its Worst Month Since 2011. Here's What Freeport-McMoRan Stock Is Assuming Copper Does Next. - The Motley Fool",
+                "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaFJ1U2FNbVJIaUx0ajRHWnNtWEtHQUYydnA4WkxsUi1tWk80MDJTYWhjM096QURBcG9UczVJMk1qQmVITk54R0pjSEhDMkt6Y09ENW1wQTRJcHUwMzNsRWZyVEFJb0diMmZvMmppc0RadXp6bzNESFdrUTZwSlVVSnhLelBSdUxiQmlHZTVLY19QOFZORjJSLWR4RF80aElyS3RJSVZwaHZfUHJlMFFFYTVBSXVVQWVYdXZjMm1veDdkUDdkZzN3ZE1sczdfS1REVnlUbXF5aWFZcURhcXJ4R2tR?oc=5",
+                "source": "The Motley Fool",
+                "is_premium": false
+            },
+            {
+                "title": "America\u2019s Copper Future Leans Heavily On The Mines That Already Exist - Forbes",
+                "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTUdaS1dGX1UyOUV1amFzeTFuazJMTTJxNHI3VVEtVEhiYUF5Z0E2MHVLTGpPSEszTzR3aERuekJwXzFobHpVREhwcEhfMDhmOEQxcGZabXFZaXZ0dWhSVVpfN25uOFhDXzRfcFZLdEFZLUhjU2NTU09TZ0QwNE9JSlh2aVFLSVg5VzQ2andoaEEzeGxlU3pjeDFlU19XY3RRcnA0SXotT21jNXNtd2hrRFR6TDFWTFQ1Mmc1UU9YbzI?oc=5",
+                "source": "Forbes",
+                "is_premium": false
+            },
+            {
+                "title": "Sky Gold to Acquire Switchback Silver-Copper Property in British Columbia - The Globe and Mail",
+                "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYS1YTmNON3R5WnZ3S3ZjMEszZHJxOThJRGwwUWo0TVJSVlcxVlN4UGctbGxnNk56VGhNSEJxOTAxTmo5a19NVEM5UGlFWXBjSVpGNWI1bVMyeWRPMmdMQ3ppRnRxUjNQN3hoRjVQU1kzVlhsbjY0SU0tQkk1bmRmS05xNXFOaDVfWW9BSkttUDEtbFdUTllxSnJ0ZGRnMGJDM1BQRHd3amVxazVEZVRFWWVSRDBQbGZDa1h5VThkenVjVGtkZlV0THU3MVlNU2h4SlJJd2dFQWNfdm02MzBDUXpOQkdwcnNOeGc?oc=5",
+                "source": "The Globe and Mail",
+                "is_premium": false
+            },
+            {
+                "title": "Copper slides toward $11,900 as the Nscale pause revives the AI data center scare - Startup Fortune",
+                "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNnpldGd2ZG83UzZGM3ZnU1h3RE8zc3ZReVhsLUlNZmY4TWt6Rjh2aFl3NkRwXzk4Y0xFQkJTSm1vN0hxRUxpT2ctaFZQaXh3VXVzWUVwR28tVF9FLUtwMXJXQmpnSTRwMzA0UzBnQ0xGNEZDTUhXSDFkMGpYQ21rLVg1dUdWZGN4ZmFqVTNySlRPX203WFhDV2k5ZDVybzFIZnNBelJDRnFSV3M?oc=5",
+                "source": "Startup Fortune",
+                "is_premium": false
+            },
+            {
+                "title": "HUB Cyber Security eyes $350M deal with Brazilian Transition Metals - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVUliX0ZKQVlINWVjQkxJMTYzdFFXSktBWExzRnNjRTRlcDBIX1FrQ3VNdmo3OElYVlB5cGNhNGN6OE9ma2pqS2RNRmE0Sy1TTGVKOVhOWHpMNWRxbHI3VjVBN1BmcEU0QUo1czJYbEdYTDN3YVJxbGFaNjRFMjhnVnNvM1pYMTV2WXc2WGJEMUxTSnpt?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            }
+        ]
     }
 }
