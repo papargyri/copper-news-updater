@@ -7,6 +7,14 @@ The copper market has been characterized by a **"Triple Threat"** of demand coll
 | Theme | Description |
 | :---
 
+## 🔄 Latest Updates (as of 2026-12-15 00:20)
+
+- **[China Copper Smelters Plan Output Cuts as Processing Costs Bite - Bloomberg.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxPd3lYeGJSZDlkVFRyM2J6NzAzUXJnblFobFVjT0s5MVRSTmdCOS1LeW1COFAzLVotUFBGdUgtMkgzLWE0YTFiSEMyUHdXMzRMOU9ocVRpeGRzd1NwcktUeE1IZ3J6WFE4U05ZVW1Vd3VsQlRJSk9XajA5ZnNhTkNfNVRycVpDNWlldW9DczcySmNrNU9qWFJ3dDI5WU1RMnc5SmVuUTFqTDR2ZGw3OE5BUTBTdUM?oc=5)**
+  - *Source: Bloomberg.com | Date: 2026-12-14 10:38*
+
+---
+
+
 ## 🔄 Latest Updates (as of 2026-12-12 21:29)
 
 - **[Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan - Reuters](https://news.google.com/rss/articles/CBMizwFBVV95cUxPVURuNjkzZkZ1RGpnZHZuMm5ZMnM2WTFWSU5QanB5RTIyMEljWE9fVFRSanJwQWFTaVZXY0VQd1JKdXE2Rzg4eEZCM0dJdmluOGFlZGllU2s3YzBYLWNRSE55bE44bjFwRGdnQXp3REJPVk9rdTlvdnZVdE1TUHZmR3lNbmZyMU1SdDdNVzBMZzI2SWlLckZRR3RBMmIxOTlva2NlMkxuRGkzSlFmNjBZQnFUa0pYdXNKdWtNNjF2bGxvT3FhWTFpNXRpVHVrWjQ?oc=5)**

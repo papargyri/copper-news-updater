@@ -35013,5 +35013,162 @@
                 "is_premium": false
             }
         ]
+    },
+    "2026-12-15": {
+        "price_usd": null,
+        "premium_count": 1,
+        "global_count": 25,
+        "articles": [
+            {
+                "title": "Op-Ed: Aluminum market has sleepwalked into current LME crisis - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnVnbzJMa29aenJFTmlGSjZpOW1UcWN6aWVBX0lMRXNoRjhxa2N1TTBlZVN3ZDJ3WTR1Zm9PU29kQ0JiQmw5YUxPSTUxUHpYNlJkTzdYdWpMRGJ3M2hfNUFtSG5hcTUtVHBFUFV4SWJvOWRCd01qUDRlNWRJa0E5cUk4TW9BMW9oN216SmIwQnhUNkU?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Copper Price News: A $4 Billion Reason to Watch Rio Tinto Stock Closely Today - Barchart.com",
+                "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX1FqeHRYNFlEM25VUEZkRDFXbUpMdzJfcm5RUmJKakVucXd1WGtqemFFbG84TU9Ocnlvb3UtQ0lUcm1Xd29mYkc4ZVRZMFVBVEJmdEdzUVhWSGVQbjR1VzVSbjlUNUpPRTB2TFd2U0VNbkdpc1AtZGNfVnhrak5YZ2VSckNvLTBOT1ViNEwxV2g4dlNkcW92QXFCanpCOWVlNnNabXhMRGc5dWtxdDdMLTJiS3ZvVWtwLWlN?oc=5",
+                "source": "Barchart.com",
+                "is_premium": false
+            },
+            {
+                "title": "LME widens action to calm squeezed aluminum market - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU2RLMFVVNWxOTFI2VkhlU004T2RPSGVJcGVwVjNUNTk5V2kzTW1IOEpXVkhwOGpTSG9feGxtV1VCM3l1dVZaZzdtd25Kb3drMndkRDdQbE9oRHp4ZDZRdXR0cENoN1B5c3g2WjNxbFNJZ3M4cFdsVTRyc05WSzJiTlNSVUk?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Copper miners on course for worst quarter since 2022 as price touches year low - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcDZ3Zmh4ODA5dy1QZkpmWUpJMXY0cHgzYUQ1RFdnQVN6eE4yODl5VGJUVGMzNHJfNHRCSU1FU0E3Sk56dTFEZFFEVG1udGl4TXRuekdlZlNjZVZPNUh2U1BVVVptNTc4cTNRUW1Wd3FQWFJLZU1FZE1vdXVtVklreEtmTzF2aTdWZktybTRBbjY5YzN1NHgwT3AtWWl1RFlYRmV1OA?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "China\u2019s GEM to cut Indonesian nickel output by 70% for maintenance - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc1duSmVpM0NzUjhMWlFxRmJ0bnpLTTdLN0dBcU56UjJHR05xSGZ0RzZ0SzVpdFhnSVNmQkYwVHBoTk9LeWZvR3lFeHlTVjM2Y0tUZ2xVSld4el9HV3lhdGQ3V3NnOFh3MTFuN0QzdHdvUVBfcW9ESUs5UV9KVi12Wnh6QS05NHdTYWVOTXZRcHQ5Tlk0Y2lR?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Freeport, Southern Copper, Alcoa all cut at Wells Fargo as 'days of lean commodity supply over' - Seeking Alpha",
+                "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNW9hR3NTVWhWMHZ1X08yeUcxeWZNbW40Zjhob18wdFN0dUJabE9XQUpRM01NQ0QzX0pUSlBHdE1PZE9fMWtNYVpqTmNheW5maV9LRnBObGRfcDdRVW9mS0FyWW56aTJXRzRfRlowX05SaEJTLU1Oek9KaGZ5MG02MUxQbFVTU2FfU2xPdmxNMUQtcWZKZWlHbG9ZbXZRUTVJMVlnMWZhZmJTVlVNakFNSDdvaGhsX040bVNhY1JORjZ3MHhsN3lzXw?oc=5",
+                "source": "Seeking Alpha",
+                "is_premium": false
+            },
+            {
+                "title": "Rio Tinto bets $4 billion on copper growth in $12 billion shake-up - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcUNNZW0yQ3d0M0dVNXUyelZmZWxZcFBFcW9Ib182c1BwWDZqU29wNllnUkxlMUFJZnN4Y3FjSDNVWDZNUmtLQzJCcG10a1hFQnNSUjJfWUVMRHMwT2VhRlM4bHNvZlhOUEtTekJRSFluRVNwNlFwRkxKWnExRGVVLTB0VTYtV1ZTSjVCSEFneHJsQQ?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "China smelters propose 10% copper output cuts - The Northern Miner",
+                "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQWhjUV9nSzRZYzVvMU5HR2h3LTVCTWdKUzZVV3VVVFY1d0JrcnRDd2hXVFVJeUYxbF9ja2c5X1FoZlNrS1pxZmVBWXFvcHhWSWxHODRwVVNiNHg0SkVhVFhsNG5ZMC1BTllqOUlBNUVMUTdETXp2ZFVHQW90cmVtREVOUTRFYkE1VG40OG5EZFYwUmVEd0E?oc=5",
+                "source": "The Northern Miner",
+                "is_premium": false
+            },
+            {
+                "title": "Montero Mining adds former Freeport copper ground next to Avispa project in Chile - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeXRiSlNleUw4UE5KT0p3YjJoc05aclMyYTZlcnFTMUUyRWZlcTJiQ1U2aHFGQkFQcnA2WTllenYyS1BrRVJvbFpZVTI5OEstTkFBNldzQ0RHOW1mV3hMRC1XUm5IN2pxV3B1WmxaNWFjU1I5bVZhVUtTa0xZS09wTW93cHJyclh3UW5ULUN1VWpMQzVRMzh4TW10Uy03NGNUSmRITUtWR08?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Montero Expands Avispa Copper-Molybdenum Project to 263 km2 in Northern Chile - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQURNRFBLQWdSQU1Hb0ltbkJGU3RMQmNvZHBmMG00UUpGOHZNR2xRc2RDT19NUzlRQlllUlZTc3NLYk81cmY0XzZLeS1XOXRCN05FcEU3TWNqWFlpM002VWd6MWR2R19DNTNfT2JNcUxMNzkyN2p5S0J1aHFaeHV1R0IyenVkM2tQSHgtdm0ySFZWZVV3RzhVRzF6LWVock0xM1RIQzNKcjRaY1JnQXhn?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Can Royal Gold's Recent Acquisition Expand Its Copper-Gold Exposure? - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTU5EX1FCSm1Fb196dU9oTVBXSXRsMHh1aFJiTDZEbjNJdm1RYWd6RnRFU0hiVFZwSFVfLVg3NmNKY0s0QUhSTzFfbzI5SW9ZY09CM01zMnY3U1h4aldTem04bzFIUnU2bW9OTDRKVm9XRGZYWTQ5UGlTSVRXTGpOUlV5cVdYN0lKWnFraGVZLVlEc2ZjV1Y3NFRMVGowNHgxd3YtWDZRck1JYTA?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Kore Potash sale gets lifeline from Congo government - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR2txS3BzQmR6SDd2NEo3TGVHTjhRekNBNHlwemF1V3hHeXQ5NlhxS2RtQzFDd3h6SU5CODNJYzhUeldaSHA2cnZoNUlaZ24weU5aVlRleTlfcXpyenlNZmtHenBxdVByNjRfLXRjYl9wTTF0VTF6TlA3WjVwNE1adFNn?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Idaho Copper Announces $10.0 Million Stock Repurchase Program - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM01TRmZsTDUtQzJEcThYNzhndjZ4VWJleG1PVEozV3AwcmNURUZKcGxGSVV2WU9kYWZuRHBJSXlNZWd2S3M3Qy1vZDcwTnh1V3RvRUkxNUJySm1LMzJETUk1RnZTMGdQNzRhN2xYaThzeHJJTjJBQWo0M2ZXWi1Ob3VVM2xCWlQ3N1pHNmNBMVVndXIxNG00?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Intrepid Metals Completes Acquisition of Entire Corral Copper Land Package and Provides Drilling Update - The Globe and Mail",
+                "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOdlN5eVYwajZzenozVHpndlpDdFZlQVlCNTVIS29rRWhFcW1rVWFXT0xlUV96QTR6akN1aHJrS2hyc0ZvaUdFUmRPOFB2X3F2MThmMTFZOUtLaUxDNDdEcHF3OGlocUJXN3k1ckxzSW5zbnkyZjZ4NjBQT2NzYXBCTU9fbkU2Q1dCVW91Z3lRMzRQdEtfSnhuNVhyUFlTX2d2X21IUDJXT0FsMXh1MFhyQTZoeG13c2Rwb2lMVHl4bVVOQ3FNUDVzaVJIUVRGYURtMHRlaU1DSzN4NVN5OEVjanZPNHo1bWItODhmN1MzZEZybEhYYTBfN1pkLXJPckNVZXdWbXhzcXJVOFZZemVCbHNn?oc=5",
+                "source": "The Globe and Mail",
+                "is_premium": false
+            },
+            {
+                "title": "Lara Exploration Ltd. Announces Planalto Copper-Gold Project Drilling Update - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbWJ1RGdNTk1KNW1hQ2xBbHVXZGxheV9rZFFJWHdOc0JFcW10N3BxUngzZ0drVHlrTjlwTWNZdnZlMldHR0x2WG5xUHdVNzhHNFFTWHFrREpCSXRaWXRSRGk5LUpsMEd0Z21DR1lraUhSakxWeUNvYnJoT3lqaG13Z3o3X0hjTWEyNU9qcTV5djdVQmt3TkNNVk5sTVJoTk9WWGxTWXg2dVhGZHhfYXc?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Rio Tinto Targets $4 Billion Copper Push as Portfolio Deals Free Up $12 Billion - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWnZXYW1YNVBZU1hsZ0JscmlPQ2VpRGJwQ3VSbDZBVTFPc1VzcmxoNkVucC1TM0xoVDVPeUVsd1JNckNBZXJXT0JYSXdad0dxSG02bklrOEl6WEdKY0xpY19oelZOWXl3dnpid1FDUktuN195ZGZSSi1ZYTl1Zk9ORkU3dU5nZUdaREkwcUVyT0RfdnEzNklMOFdCTkxlZw?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "China Copper Smelters Plan Output Cuts as Processing Costs Bite - Bloomberg.com",
+                "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd3lYeGJSZDlkVFRyM2J6NzAzUXJnblFobFVjT0s5MVRSTmdCOS1LeW1COFAzLVotUFBGdUgtMkgzLWE0YTFiSEMyUHdXMzRMOU9ocVRpeGRzd1NwcktUeE1IZ3J6WFE4U05ZVW1Vd3VsQlRJSk9XajA5ZnNhTkNfNVRycVpDNWlldW9DczcySmNrNU9qWFJ3dDI5WU1RMnc5SmVuUTFqTDR2ZGw3OE5BUTBTdUM?oc=5",
+                "source": "Bloomberg.com",
+                "is_premium": true
+            },
+            {
+                "title": "FTSE 100 miners tumble as gold, silver and copper prices retreat - Yahoo Finance UK",
+                "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT25HaWQ3aHdSR3FucEM4YUZ0YUZveWFEaWhRMlZEMUlhVUV3NXg4NzE1Mk10ZnFKVDNzbmRhRHZ0cTVEVWpUQVZHQk9nRHZSeExDVG1mZFZwcG5icG1rNkpteGZ5VVdoQ2hUQmRvOEhOQW5tQzFac1VZbC1HRjg0ZXRn?oc=5",
+                "source": "Yahoo Finance UK",
+                "is_premium": false
+            },
+            {
+                "title": "Rio Tinto unveils $12bn capital release plan to accelerate copper growth - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNazJIN0JYSDhwbGNjbTJvX3ZHdVkzaVU0cWx2UWtDTjN6YlFZbExCcnB1TVpzdWd4bjc0a1JjZl8tdGZxSVoxSXVsTnp5SnJTODJyeVhPUDZVM0xHM2xCa29FbHUzbndVVmg4STR3WEE1WDZweWNFWDkzY1BseHllOXVoY2YtWTZoN3BsMW9fQUpSQUpfTERHcWFFWlkwcDdwQkE?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Rio Tinto earmarks $6.1 billion for copper mining expansion - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnpCLVltcjZFRVRBY2JzOUZHcTY1MFhpOWNJelhiWURVU2RmZGhET3FubnQtZ3JIdUVaRHRCdllmUGtSc3QtVnlvZmRUYmhkbXRIVHlNcUEyUVp1RFdJNm9fRi1zOU1XNTNPNTNfZHc0dG0xbjA5anVFMU5lczhzWjFBb0Y4bVZG?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Chinese copper smelters propose trimming output by 10%, SMM says - Mining Weekly",
+                "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMFZseEtBelg2SDNFc2puOWw1bGE3bEVQenMxQmlfVXVBck1xLWJIaXpLbWpMT1pGNFJDY0g2cXBaRTBXekdCMmV2bG9JWHhZR0NvR1F0XzJGT0RUdWN6TUNoSUR3amJPNGJMTXlvZEZxZ3BMQUwwXy00TmVrRzI3bUxmcVp1M2ZDaklBY18tYVZEcUp3Z2FLSFFuTHNuTlppazdhQ0VnUTBqcW5DV0hJ?oc=5",
+                "source": "Mining Weekly",
+                "is_premium": false
+            },
+            {
+                "title": "What Is Rio Tinto Group (LSE:RIO) Doing With $2.75 Billion And Kennecott? - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeDR4Ml9sUXRNd3ZpRk13TDFBRHliU19YcWRyUnFlX2J3Rko3QWdzQnBLckNOd1hyR192Yzh3andtTDhqUnBKRFpvemJvdnFBSG9qbTM0dE1QZ1pPVTNVYi1GQkhHc2JlcGtOT1JDR0I1ek9TR2xlX09CTzRidzRnQ1lmc0ZJNzlSa2psb1lnT1h3QUNaRjhYMQ?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Cyprium expands debt facility for Nifty Copper Complex - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtSjM1am9HaGVHWHFzWU5hRUVyYkFidF9tRzZBVDBDYUJQUDgzT1YtUDY3VExyNFQ2VHdRU19SRzloRkxaZ0lEZkNkdUREdFBhS184MHRRRUR3U2pjV2Q5ek5ERTJUT3NJa2s0c2VWX201N3hv?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "European copper producers expand recycling capacity - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fUENRZmNPYVhBUkJXS0dFV080QXdQbGdIbFE1X19sOGJUOGppckN6NzhfMG0ycGREaER4QzRFeXppNmVtejFjYXJGODhOWklISTgtMl9TMk9QdndNYU5kOVFlSHlSWVplRWpYLUFYYUxRSDNIVU9RMFNiejlxYjQ?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Copper Just Had Its Worst Month Since 2011. Here's What Freeport-McMoRan Stock Is Assuming Copper Does Next. - The Globe and Mail",
+                "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPc2J3SDF3ZC11SmFGaXZsUldtaG50OGRkN3d1czZmLXlSTk9CazNUUFRlT3JZWTQwTkNKU1U1cm1qNl9DQkwwZG51am9zVzYwWG5jVTBNT1ZSSEZRd1ktbmtvdC1xVVc3dFZJLXlFc0RlUmRFYjNNdVo1UUhFaW9vTWhQb25EUEdCcDlENWY5UkdMTjBERURGYmV5N0dMN09OeE9xdzItZ0o1UE5hYjFkeG8wUE5SV1FQUVlMWnUybkczQUxRMjlKYUFtV0djX1BaTHhqLXp3R1l3emFPN3RYSnNpWjZqUmlBU0cxZHhJQ3NETmE1cEZFVDBoT3ZVcUJQTXpqVVpzaXVIOXhmaU1pWW1LeWV6aWhaa3c?oc=5",
+                "source": "The Globe and Mail",
+                "is_premium": false
+            }
+        ]
     }
 }
