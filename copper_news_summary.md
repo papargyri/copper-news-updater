@@ -7,6 +7,18 @@ The copper market has been characterized by a **"Triple Threat"** of demand coll
 | Theme | Description |
 | :---
 
+## 🔄 Latest Updates (as of 2026-12-16 01:51)
+
+- **[Copper Falls to One-Year Low on AI Spending Doubts and Fed Hikes - Bloomberg](https://news.google.com/rss/articles/CBMisAFBVV95cUxNVVJUOHBlZ0QzTi1IVXVfaktod05WUjdSRng2ZEtvek8waUNQUi1lQzl5bHg0OTlNMlRZdDJfODJvZWtERHl5Q0J4Y3R0ck9sR09Gcy1WdWNGQUFxWTlBTVJRWjNsSFJOQmVoRmlNRGhGb1pfeXJWSnlCMEJWaTZDYkJ1S0llT29wTEpHczA3LTNIUEpuVzdoTlgyMnVXWmdqc0ZkTGhZQmI2S0JPd3BnUw?oc=5)**
+  - *Source: Bloomberg | Date: 2026-12-15 07:47*
+- **[Rio Tinto raises $7bn to turbocharge copper investment - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSmhkWUpTOTNiZFRyb3lFbGpSR0tmYTQ0bmpwS1RjWGc3OXo3NEpvYnFYanNrMDBJR2g3Ymdod2VhbzhIcnMzU05ZbjVSY2RXQTJPa2MxZVRTMDE5dmxxVnRsRXBnRmkxVnloZkFMYkRiZWh3RlpDcnlIZjg0U2ptalpPNGI?oc=5)**
+  - *Source: Financial Times | Date: 2026-12-14 08:01*
+- **[Rio Tinto plans $4 billion copper push as it unlocks $12 billion of capital - Reuters](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPck5sUS1OZnhKazFpWFlpVjB5R2FUZTBNYjB6ZTRWekIyZ2p2cWdldjVnLWk0UklETzRnM0UyMUFzQ0dTTDFBdVRvU3B6QTJQWld2R0ZnQUlzN3lWX0xmbzYxQTkwMElOcVZNc2k1SG5WeHFfMWF3V2QtaEwtNGJEaVhLTDJTYU9NSmhzSmRnY3Jra3ZvTGxjcVhiVm1WQ3RwRVIxc1BHT1R0VDA?oc=5)**
+  - *Source: Reuters | Date: 2026-12-14 06:14*
+
+---
+
+
 ## 🔄 Latest Updates (as of 2026-12-15 00:20)
 
 - **[China Copper Smelters Plan Output Cuts as Processing Costs Bite - Bloomberg.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxPd3lYeGJSZDlkVFRyM2J6NzAzUXJnblFobFVjT0s5MVRSTmdCOS1LeW1COFAzLVotUFBGdUgtMkgzLWE0YTFiSEMyUHdXMzRMOU9ocVRpeGRzd1NwcktUeE1IZ3J6WFE4U05ZVW1Vd3VsQlRJSk9XajA5ZnNhTkNfNVRycVpDNWlldW9DczcySmNrNU9qWFJ3dDI5WU1RMnc5SmVuUTFqTDR2ZGw3OE5BUTBTdUM?oc=5)**
