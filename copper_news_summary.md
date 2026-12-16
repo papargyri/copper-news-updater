@@ -7,6 +7,20 @@ The copper market has been characterized by a **"Triple Threat"** of demand coll
 | Theme | Description |
 | :---
 
+## 🔄 Latest Updates (as of 2026-12-16 16:38)
+
+- **[TSX futures slip as losses in precious metals outweigh copper, oil gains - Reuters](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRmpva2RqTDFxVzNpYlhjT1g0OVVWRkJlcVJacjViM18yVDJUa2d6SExad3phMGQ4UWFwd000RXNVM3huMUVfVnp6ZzZ1aFhYcTROQWhyUGVmTFZDMG43SzZGOUk1SHA1dkFtMnRUSE15LTBabldWLTR5WDNBQk1ldFBVR1FJel9wU214T0hWNGtBVGVMTGdmRTFJbTNFVjhYSjM0SE9rakRxMVEtbHhiRG5rY3Q0SzA?oc=5)**
+  - *Source: Reuters | Date: 2026-12-16 12:08*
+- **[Copper Rebounds From One-Year Low on Risks to Chinese Imports - Bloomberg.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTFVIeVQxU2kzbDdZOWhWcVdiRmJmVWdSYTJhR25CSWIxeFduRjFuUzBuSE9aWFVVcXk5OTNHV3ViTFN0djVXYWpDdFJxOFc4MzBfMUpMZkJWbnROczE2d0dUNUkwaGU2QXdJT252NFdQMnFTRHhHaktGbUhmb3FURWcyd1Y1cFFNVHVlTFdtLUlSc0Z5amI2VnRkaHBRSG40eVVrTlFKRFp4Qzg0aTRjenZ3?oc=5)**
+  - *Source: Bloomberg.com | Date: 2026-12-16 11:50*
+- **[Barrick evacuates all remaining people from Reko Diq mine after militant attack, memo says - Reuters](https://news.google.com/rss/articles/CBMizwFBVV95cUxOUG1rTEpDejFRUGdUM3FSclhZODY4X3RCTmdqbkhjbnd1MXB5S1Vld3Z4QmgyXzZrVXJqNkFIbDBNOFhzT1FaNjJoNTNTYklaMDNyUWdVNWJqZ0xWcHZTeERaOWNONmYzOGF2aUtOYTcwREFMS3N1MERCREVWQVhXOWF6T2pvX1hkcGpVZ1lXY3BKcm44aEFERVQ1OTV6UzRGRTJYS3ZYQUI2ZFNfWEJIM0VBNEVvSmdHR1BlemwtSmhpc0RqVXBWUk0zajkzYWM?oc=5)**
+  - *Source: Reuters | Date: 2026-12-16 10:07*
+- **[SHFE Intervenes in Copper Again as Shanghai Fog Disrupts Imports - Bloomberg.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxQX2RTam45elc5Yk5VNDZlbnU5YU5lYXhLYjJqcld0dVNjaDY3dXMxWHp2OTU1emtyM1p1M2RMNmRGclZOQlVWMzctbWxWQlBDRkJTbW5ra3lKakFjam5mbXd6RzNKOUVPd2pyRzFyNXpVUFlPTFNTbVFMbWFPd0JFd0lvZURyT0N3X3NEdldVV2NEalBPOFY5NUxkVmx4UEd1WnpQZF85SUR6OC1EX0lBTVpFMTZ2QQ?oc=5)**
+  - *Source: Bloomberg.com | Date: 2026-12-16 01:50*
+
+---
+
+
 ## 🔄 Latest Updates (as of 2026-12-16 01:51)
 
 - **[Copper Falls to One-Year Low on AI Spending Doubts and Fed Hikes - Bloomberg](https://news.google.com/rss/articles/CBMisAFBVV95cUxNVVJUOHBlZ0QzTi1IVXVfaktod05WUjdSRng2ZEtvek8waUNQUi1lQzl5bHg0OTlNMlRZdDJfODJvZWtERHl5Q0J4Y3R0ck9sR09Gcy1WdWNGQUFxWTlBTVJRWjNsSFJOQmVoRmlNRGhGb1pfeXJWSnlCMEJWaTZDYkJ1S0llT29wTEpHczA3LTNIUEpuVzdoTlgyMnVXWmdqc0ZkTGhZQmI2S0JPd3BnUw?oc=5)**

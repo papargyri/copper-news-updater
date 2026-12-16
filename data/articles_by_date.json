@@ -35173,8 +35173,8 @@
     },
     "2026-12-16": {
         "price_usd": null,
-        "premium_count": 3,
-        "global_count": 34,
+        "premium_count": 7,
+        "global_count": 56,
         "articles": [
             {
                 "title": "BMO slashes 2027 gold, copper forecasts - Mining.com",
@@ -35378,6 +35378,138 @@
                 "title": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal - Mining.com",
                 "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMk0xelhZamhXLVlZVktBRVhvQkdGbUw0TXB6SmZTbkV0TlVlalgxR1l5WGZwS2F0VHN4b3hCLTcxNjJNMksyWlFXOVBUYXpacU5WNWRwR2hZaDlnMHVNNzhLbVowekZORkp5a285Uzc3My1CTU5ITFR0Y3lBakRab3RQRHgxdGtJZGlXQmV1WTlFNmlQOTQzVE1sQ2xlUk5oRWVsSkFtYl95RVU?oc=5",
                 "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Copper price rises from one-year low as supply worries offset demand concerns - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUTc4ZzZoM04yU2wzSEdhTUNaSXg5azNJX2FOMlJyc0dxWng0VzY0TWJEMVF5ZWlBdm45bXRQVzMyRmJweVR3VVVMQm11bzhFT2E2VFFsVHlWalNTMVR3aFc3N3pKaGFnSnFweUU3MWJpT2dFUXY0aDVOd01Kb0FZYVJoR0NyZHo0MjFKVHAzNXdDQnZlcVk2S0NsbC0yLV8wN3RIT0g5X0Y?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Great Plains Metals hits copper sulfides in all four Goodrich holes - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZlBoU2VYVVVJTnp0Y3FXV1pfWUxPSTFFOG5sM3ZnRW5EcWNmaTRoUE9JQ0FlZmxiV1RxLUdDMHhGcklQVWV5QlU2UGttM29yWDNSUThfZW1tc0c1a3N6V19jVWF3dl9CU3Y3MGlJcTViOHBQQVZTbFlKYzMteUYtaUtiRQ?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "CEO.CA's Inside the Boardroom: Euro Sun Advances Romania Copper-Gold Project Toward Permitting & Financing - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYWcxcDJ4amtyWHNrUEJ1Z01fLUhQemNtYUFWOFRaRm1BeEJQUW42UzhYdHFmeVEycU1QRE5LeVNHQ09IbGxJbGtKRkQ5U1NGQnY2MGVpNFNfTkR0QTNzV3ZGZFJEeGkxUGFoSGtITTQ2Tl93SVp3MkVaX0JxazI4dkVTS2VtYTB6ZUxQbE5qY2cxRTlfTTFKbDUteVBpSU1H?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "London Symposium: McEwen\u2019s $4.5B copper quest highlights missing piece of mining boom - The Northern Miner",
+                "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNXzBzaG1vVXh6bEhWUURPc0laMTRtLVZXYUtodW1OZDRMbmhDNXFDRTBpblRwV0RPd0ExZEtjaU9kdTI2cGduMzBwcFJnX29NTk9hZnh0dWstRHAxU1E5VXQwOWxaY2dEVEFGbW9xZE1TUGgyeDJ3c1VwOG1STE5XcGx5STFCRkd3UTFxcWdPcVhSQ1dscGx2SVZPMmpxYTZMSlJ0R3plZHlFbnl3eVNZU0RNV0dPa0dPZkltMkVJRjVvYUVWbEhIQg?oc=5",
+                "source": "The Northern Miner",
+                "is_premium": false
+            },
+            {
+                "title": "Sumitomo backs Appian\u2019s $400 million Namibia copper project - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORGR4NGRxUHZ2dVBCd2sxTm9QLXBWRFhhUHptdDZRSXNtcEFiUmIwZVZLSTg0ck0yc2JYYjJ5TW9VcTFyREFZXzJCbkNia2pqTUVfdTdCYnRmLWFQZGhRZmY3SGcwd25jeldoYm1Ec2xTV0NrYjNQRWpWS3lNZzU4eUdTT2p3Qzd6?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Copper Intelligence Continues to Demonstrate Strong Continuity at Butembo - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUUVjblpoOHp3YlJwck1vT3FFY1dXaDRNbGVXM2NiRDlOcUMyalFlczE1eEdidUFSdXV0cWZ2T1psZnp3Skhmcm1zSFJHbmpTX3FBQ2E3b0xTcFh5bEl4SVF3WVpUaHE0WDc5djM0ZHJGX1V4RUFfM3dxUktGMjFEb2NNZUdrOVRUSzItbk04ajRIY05YdkZ2bTRqSDFxUkNBMGxqQnN4QmI5OWM1V1I3eGFXVGQxVGl2Smc?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Podcast: Vicu\u00f1a set to reshape Argentina copper, ft ex-mining undersecretary Juan Biset - The Northern Miner",
+                "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdGxMRURCUHV3V3RkWGZkMVpEc0MtRzhfSEJVREVTY3luemZhQ2FUaHVza1RxcGN0cGZSSkY4c1czbko5NTZ6S3BrLWpJZHB6ckpZSWc4SC1tYmJOMkpoemlRU0xhbFlJMGFDZzlwbzIxT1JUQjBqTEFKenR0QXhVaWZPWm8td2laeU1IZHF4RWY1Z1cwOHFwYXJBSFhQS1ByZmJ5R3BZUE5VN3R5LUxZbjdIY3ZFSHV5S0EyY1ZENllSZXBHeGh1MFVlZ24?oc=5",
+                "source": "The Northern Miner",
+                "is_premium": false
+            },
+            {
+                "title": "TSX futures slip as losses in precious metals outweigh copper, oil gains - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRmpva2RqTDFxVzNpYlhjT1g0OVVWRkJlcVJacjViM18yVDJUa2d6SExad3phMGQ4UWFwd000RXNVM3huMUVfVnp6ZzZ1aFhYcTROQWhyUGVmTFZDMG43SzZGOUk1SHA1dkFtMnRUSE15LTBabldWLTR5WDNBQk1ldFBVR1FJel9wU214T0hWNGtBVGVMTGdmRTFJbTNFVjhYSjM0SE9rakRxMVEtbHhiRG5rY3Q0SzA?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "La Verde Continues to Deliver Broad Copper-Gold Intercepts - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLWdHMTR4X2lTOC03cUdfYmhmYkJoV1d5YUtOSzRENjItUXVWWllnSWt5d01VLTFHTEVsOXVuOTZuSDk2OXA2T3Ytb0UwQzJxaW9WaHRDRzRsX0JPdDg0WHJuQmpHV29hRXR4SFNqU091MjZHcXRaTV85dWJ4THV5WEtzaDFRX2FSTU1iZ3NRZTdZcHdhMnEtM3JfRHl3WmZWMkdETw?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Enduro Metals Reports 2026 Andrei Drill Results at Newmont Lake - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSmV4dzFYT3RrUGZTakN0Z0VmU0ZvME9Yemp0OGp4TEZhUXBzQ3BqYWpjdXo5aXhmbk1GaGl0RWNHNzIzSnptbmNscE8xc25qUElxQ19fbFFwYlB6MlZseDRIaW4xWDMxTE5laC1nRXFNMlJOOUh1YzQ3eUpnaW43aXNqbklqLThkYWtPcE54SU1YLXVqU1g3Wm9xYWFyVnVTWkJEX0dR?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Copper Rebounds From One-Year Low on Risks to Chinese Imports - Bloomberg.com",
+                "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTFVIeVQxU2kzbDdZOWhWcVdiRmJmVWdSYTJhR25CSWIxeFduRjFuUzBuSE9aWFVVcXk5OTNHV3ViTFN0djVXYWpDdFJxOFc4MzBfMUpMZkJWbnROczE2d0dUNUkwaGU2QXdJT252NFdQMnFTRHhHaktGbUhmb3FURWcyd1Y1cFFNVHVlTFdtLUlSc0Z5amI2VnRkaHBRSG40eVVrTlFKRFp4Qzg0aTRjenZ3?oc=5",
+                "source": "Bloomberg.com",
+                "is_premium": true
+            },
+            {
+                "title": "Barrick evacuates all remaining people from Reko Diq mine after militant attack, memo says - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUG1rTEpDejFRUGdUM3FSclhZODY4X3RCTmdqbkhjbnd1MXB5S1Vld3Z4QmgyXzZrVXJqNkFIbDBNOFhzT1FaNjJoNTNTYklaMDNyUWdVNWJqZ0xWcHZTeERaOWNONmYzOGF2aUtOYTcwREFMS3N1MERCREVWQVhXOWF6T2pvX1hkcGpVZ1lXY3BKcm44aEFERVQ1OTV6UzRGRTJYS3ZYQUI2ZFNfWEJIM0VBNEVvSmdHR1BlemwtSmhpc0RqVXBWUk0zajkzYWM?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "AI supply chain noise sends copper prices swinging; suppliers build hedges - digitimes",
+                "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLVN6WjJVa1JjRVZ3T0EzRWVqa0lyNmJTNEhxeEc1bnhOWHkzcWFfSmZOMnNhZmxObzU2SjZuVmdxNko1eGpIQjNwRGFyTFpFRmRKa2RNaUFoNmt6M2hDRlZybzRXc2lmV0pIM0RyVndlUndIVTdWZHFoMzNqZ2NoSnNBSWNHeDFnVHpVc2JTZ0xzTGpuZ1ZSNXlmQmI0bEYzRFZzcXpIcldnbEhMaldz?oc=5",
+                "source": "digitimes",
+                "is_premium": false
+            },
+            {
+                "title": "Narryer adds Chilean copper project to portfolio - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzRHlFOGU3bVdUY19xU0FKOUIxZVpDMEs5VDFhbFdiT3RGeHhwbDZXVzFuSldqZHdnaUFwaXNyT0gyT0RabDJveHpfLTlZTlI0VThIaFhUWF9QRHBvckZUM3V3TE4yYlp4dDRDQkVHRll5aXc5eXdWUG9NZw?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Australian Critical Minerals raises funds for Peru copper project - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeUZ6cGl0ZWhPbnhWM1VPU25UeUQ1T0NvWTFOSTVzS29PRkVZaFljQlYzN0xlNDl0Zk94QmUwdS05YmhOeElEdmRmWTNmdmhVODJrdHVHYVFEc1U2U1pzTzljc05YSENjZ25SdEV0Z0dIYnBMcmFXcm81LWFCQUc3R1ZmWQ?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Australian Gold and Copper triples South Cobar MRE - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16aDFNMmNrMFpQZlhmNHg0RVg0NWU3dEtGVE50eDRvVzNuMVFxdnFZV0pMOTVsd2g4ODBiQXU5dlh1bWRDV2xWZDhNRzdfaU0xZmN6bU1UUWhCdnB3SXJnZXV0VWFvVlBlVElxTTBQNjdUMDNEX3hQYzFBcGZPZw?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "SHFE Intervenes in Copper Again as Shanghai Fog Disrupts Imports - Bloomberg.com",
+                "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX2RTam45elc5Yk5VNDZlbnU5YU5lYXhLYjJqcld0dVNjaDY3dXMxWHp2OTU1emtyM1p1M2RMNmRGclZOQlVWMzctbWxWQlBDRkJTbW5ra3lKakFjam5mbXd6RzNKOUVPd2pyRzFyNXpVUFlPTFNTbVFMbWFPd0JFd0lvZURyT0N3X3NEdldVV2NEalBPOFY5NUxkVmx4UEd1WnpQZF85SUR6OC1EX0lBTVpFMTZ2QQ?oc=5",
+                "source": "Bloomberg.com",
+                "is_premium": true
+            },
+            {
+                "title": "Casino copper/gold/molybdenum project, Canada \u2013 update - Mining Weekly",
+                "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR2ZTMjU5VUZaQ1FUVmgtLTZ6TGF5cndGdVUyQzQyWHphb1RpVEI3bGxITmYyNzVmVm0xbzVCSVNtMmphd2M1eVFrTzVjQzI5NVZEcjlhWWxkcVRRQlRCZFBMV25VZllETTAyX3V3cFFNRmhFYkFvbjA5QVkwd01ubjlzQWFYeks2STNVV3pST3BTOXhs?oc=5",
+                "source": "Mining Weekly",
+                "is_premium": false
+            },
+            {
+                "title": "Caravel copper project, Australia - Mining Weekly",
+                "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUUF6SEJpZi1GMWdRaUtGM05MY09yMHVUWjlBbXJTSDBoVm40SVNmemR6QnRkbHpLYXlWVW9qb2Z4bWZhejFLTXFlMjA2R3dQcmdLbE51NzM5U255T0c5RzJDLWlUWGNvaE1JMDBWZW82b3RkT1F5ZlV2c1pOeDZGcU9mT0RHRlU?oc=5",
+                "source": "Mining Weekly",
+                "is_premium": false
+            },
+            {
+                "title": "Omico copper project. - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbGthaC01dkRrT0tEZDFsNWFTY1VORFRCZEQzQlhUU1ViaGEydkN6Zk9USzl3ZkVGYTVlRFA1TDNLNHRWWGxIdnJXZ2xxM2JrRUhXbmxYQWNCMUszVmpfUmhSVDJtb1hCS21CTWpsOVNwNDhtT2ZQbGQ3cTMwa2Rkd2ExcXdhYzRkNThxS0JBWXZTamhFTGxmTDJZN01Ndy1PZkdqRTVVOEpjd0JUcVRr?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Montero Mining adds former Freeport copper ground next to Avispa project in Chile - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZGt2N1VObk54Tk5EZDVKWUxOdmR1VnVJT1pIdzctSHJpQ0VYdWRsQnlPd0dnZVhpV2VNSnZIZllHa3lGbWJJWV9obTJRX01ZUGcxRFF6SnZ0LWxPQkY0T1RhN0ZlUFZGaE1UX2RldmNycWFmeHR6dlY5clppMjI3b3FBSUxjSHBw?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Algo Grande Copper Commences Trading on the OTCQB Venture Market and Launches Updated Corporate Website - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLVZ1YmZYYkc1MWkyZWllTE5xZjl0WEpqbzg1RTllS0dySFY5anNlMHdHY3ZnRngtVGxOajRBSXRJX0QxVjBablk3d2pZZEJ3cVlwQkRHb3N0S2FsZUE4UjJ5XzNkTUdzSWZ5ZXhYWW5ILWN4TF8wUGYzanJUQ0prMXczLXZDUXRBN3l2VnVKLU5NOF9Ia3BJQUJPc3dkNk1vWmRv?oc=5",
+                "source": "Yahoo Finance",
                 "is_premium": false
             }
         ]
