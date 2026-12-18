@@ -35580,5 +35580,162 @@
                 "is_premium": false
             }
         ]
+    },
+    "2026-12-18": {
+        "price_usd": null,
+        "premium_count": 1,
+        "global_count": 25,
+        "articles": [
+            {
+                "title": "Copper Heads for Weekly Advance as AI Trade Spurs Profit-Taking - Bloomberg",
+                "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSnZkdjhlZ1lFZXoyLWVLNDhjaW9acF85d2JnOGVQRGVqTG1fdHdyM3JnT2lCUVh6TWVidUJCdVo0TGJlUHZ2dWJoNzNIYmRyOUJkcEJCR0tCTXNrX2tiRkpZNkdiaTB3dndFWVVrSC0zTklMU1dyZjlmQUF0ZktpN0tEdWJnX0JPaGVoZk5RV0ZVZUJpQ2pEaEQ4dFB1cDVuYklrVjZVTnRCelRKSUJQYV9MUm8?oc=5",
+                "source": "Bloomberg",
+                "is_premium": true
+            },
+            {
+                "title": "Australian Gold and Copper maps out resource growth and 2027 drilling - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONnlpS0g5Tk9yS1VUZEViQVpJdklzVmllNm5kelJFd3lVcW1jYkVjUTRqYTBqTTA0NFJZaE4tVWY5ZUZyV01NVG02N1pzd19GMDY5RTVuQy1jTHh6R1BZTWw5NkN0cWFDV2pMNHo5WEkydnloZ05FSFcwQ0JqLVkyY3hHbndzd1V1cXV6eDhNXzBBV09LR2g0?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Positive US market sentiment drives ASX mining stocks higher - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE01bTF6S1diWHdpTS1EU0M2eFBZNG5aTTQtUHphYTJEUFdqbm50czdPSU9jMmtJbFJlVkphLTlZcnVmVl9YbjNuU0p2eVBreVZpNWhfOGNOd2w3MVl3X0VVc0I4bmNyLTlxaWRHVTJvT3Y2dw?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "From copper to cosmic mining: AIMEX 2027 announces conference program - Mining Magazine Australia",
+                "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZmd4TEV6ZldwbUhEd29raE9MZlhrWGhDaW94VnRuYWVGY1puVlN1aXlQSmMzOWhXb3NMSmJ1X1U2OHk1aGdjcWdJU1RwT1FLbks1Z1dWcUYyMWstVTF4MWdhRjFDUlRfYldCUFRXQ013VGF0SWlzRHNLVkFPQ2hqbkV1UXc5akpxVW9sbXAwNGVMTnVFNlpGY3BSTlZKdHpQ?oc=5",
+                "source": "Mining Magazine Australia",
+                "is_premium": false
+            },
+            {
+                "title": "Copper rallies hard as the Nasdaq surges - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wWnc1a0gtT09DWTZyNlVHbEdvQkEtTzdPelNybm44cXozU1JWeXVnbDFjRzVHZmlUWExQVXNfd1BLUEpNTXRtcGRQNDJ0X3NWODZNUXgzMXVBRm1ZQnhDUTJBd0F6X0FSLXR6RkdzYXI?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Copper price surges back above $12,000 as short sellers retreat - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTFdaTl9RTGFXZnpkUHpiVmpjcEFnakFON3BQVHhLU1FsLUktemhrV1YyUE1FV0VkQ29laVZ0a296YXZycVdISk1DQml3TUVqWmVNM2hkSDRMU1I0RFFoLVRZZTlKLVk2ckVtSVhQZ0tmc3NLRlFRc2dibFYwY2pqaEQxVFpNcXJIeUU0LWp3?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Thailand's scrap export duty raises supply concerns for China's copper, aluminum buyers - S&P Global",
+                "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSXhBNmxQN2syVE9xZ2EwREJTQ2xKRnpCcFNaVVFBNC1aTk81SXRSOHlyOGk0Q1JJWl9yQnhVTXVuT29WQjNrNmUwell0el9pUHgydmVsa3BXUWl1M2JtRTdCdk1uR2ZaUG52bFlUWHZ0aDFXeFZZX1RGRXcwUjlxUVdYajRKUW4zMmU1dkVBenh1YnlCc3ROVkhudXBsN1VEVGowTGlmaW9WbVdUb3JEeEozX2NJaUpMb1pvNmFlTFFxTXJETGxaVFYyamlqbEFKRXFjcW92UEs0Wm1ubFl3SGVfVmpHd3JwTnpVSVc0bjg?oc=5",
+                "source": "S&P Global",
+                "is_premium": false
+            },
+            {
+                "title": "Europe\u2019s aluminum industry urges LME to investigate whether traders are behind squeeze - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZEtSV3dFclBROUx3Z0FDckVBQjNrZGZ1dWt2SzYyUFRsWmlfelVBZVhUT25XNjBvblF4VE4xSTlnR2NhZUYxcHRiLTNCanBCOVNqSlBXaFFMVkhLZ3hTcHBybXo3QXJEOUZjaG1qVkp5Q3BXUkJGQTRuSnp5S2ZWSU40cGJSNTFrUzB0LU5vd0NaUVoyXzZTMlNJclROeGxHS3FkeHByTGtPekFGaloxNFVoYw?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Talon makes second Boulderdash nickel-copper discovery - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd1JTT0poNlF3TDRsZVotc1lrVXBzUk90X2dTRGw5M0dUOVhDeHJ3V09hMjAzWHZqcDdicXFKTVBIS0R2djVyUkNIWG5tdDhPUmNxVEZKZmx3T3F6VzNyVXpXTi1sY1NmQUYwUUFXc0JnUnUxcXNCT2JFYjJ3RXRTal91N1E?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Codelco rules out closing Chuquicamata copper complex - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ25VcHpOUmQ0bU1mM3dhU2IyNF9qVXktY1pjcVJGOHYxaXc2UUltRGxrTFJFMlRCd1VmS1NkbjNBQk45UmpBVVNpaDE1RTdlMU5IeDRqQ0ZqX2swalhaRGpMWUJGRERtVWtQdTB0VGt6Rml0V2U0RkFoaVhxa1FfOS1kbw?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Kodiak Copper eyes \u2018catalyst-rich\u2019 start to 2027 at MPD - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMGJSZXhSaFJ3cXhFZG1zeC1kVlI3Y3c4dHFCc2JOMWhoVFNMY2VoZS0yNHdMYnpRb3ZsOV9UMTdCUzdNQngwR0VTN3FSNWVfODJTcGhZUVJCcU5uSmxMRl9MVlB2a2trSEd3Z2FtZWFfbnhVdGZkMGYtNk4yY2NVd0hR?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Ivanhoe shares rebound with copper price despite Congo order to scrap Kamoa-Kakula tender - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOek9HbjZacjN1MkcyZHdvTkFSamtLVFp0anZTX2V0QjRKTEZrMWFqOFQ3blZyWVJybEoyQnU1b1FQNkZSVFUxLTU1Ry1xRWdwT1pmR2x4WE1Md0xNQkRaQWZhZ05zeTk5Zng4YVczcnBjUzlNQ2s1a0lYYmNURFdSVzZGbDdna3BJRWs1QjJoYmIwY3ZORDk4NlpLNkRnUUxLaGhRdUM3aDBuXzROLXQ1SVhBWQ?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Chile charges Anglo American over Los Bronces discharges - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUXppSGlfbWxnQ0FjTm1tSy1ZY0ZmYVlnM09MalpRdTBMZUFvVkIzX1RaeURhYUlONmdXTWUyN0t3OTJ4ZV9ZLVZJWmtIMktRTnMtYXhFRGJ3bEIzQVUtM09SellLT1FQdTF5b1JXV2NRT2RKdEhEZ2I0SUR6RjBLWFp4akdtLWM?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "US receives first direct bulk copper shipment from Angola - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWVBUV09VTjNaYWRyMUJjcTgwQUNmdVR3SzFDQzktUlhFYVZUQ3JiY2JjRnVLQTBQUmMzSkNSeU1oZlV1eThKcVVTRURoNFh3MXV2LVNYZThUTUFwREV2VjN5Nl9HdjhVSC05STdKSTZ3bHl2M3NiUkMxR0lKTkNNTENDc2FQSy1PTFRvSC1B?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "From resource to production: Better decisions for faster copper delivery - Canadian Mining Journal",
+                "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWkZ3TnY5Wk40OWVwcnJxTHlaSEFDUXhTbHY4S0JxUXI0cHM1ai02aXFjN0Vka1poSWE3cFZCYVJ3SUlmbm5rYmg2MmF5d2RaWlk4cFc4NDR4WFdfZTRwa3Q2NHZuTUtYb1c5WnFrZGdDa3V0akNybUNxeUlWUmYxM2R3ZGh0U05neGlXazRTTzN6c1FOTUVhdFdmUVZaTk1uc2ZSZDJoNDlUWGdabEhvQnNYbmlFUkRPVmgza2w4RGJOcXoyalE?oc=5",
+                "source": "Canadian Mining Journal",
+                "is_premium": false
+            },
+            {
+                "title": "Antofagasta nears start-up at $4.4 billion Centinela expansion - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWjJqYnMyX0NEaGhNQWxHQjlYdU9ObF95TGZzOVY2UVI2Z0loT0ljWXZXT3cwRGhQR2lUNF9Sd25qZXpsUW00anYyUWdGM3IzVWJMZXVsUU96S3J3bXNYSWhMM2I5bUpRZ1pERk1lb3kzVEhPMG9hM05JcGVzY192QTBZUVk5NW1qcjh4VE9B?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Colombia\u2019s El Alacr\u00e1n copper mine prompts sacrifice zone fears - Dialogue Earth",
+                "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORUlUdnZJOWNUVDhwTnRnWjhGc0xJMmZzS3dzVTZDUnBWNkdCQ0RxbC1wbmZjS3YyeDJuV05kYUxOZnhPdGdYV3ZPMndvT19yTjZFRUE0NnBraEV4SWtGaVh1VEY3bmxvREMzYzFITGlVZzBULTdWRWRiQUdPbUNoQ05Ud2lSUEJ5THRrRHh1WmN1aE5uSnNLSm90WQ?oc=5",
+                "source": "Dialogue Earth",
+                "is_premium": false
+            },
+            {
+                "title": "FCX vs. SCCO: Which Copper Mining Giant Is a Better Pick Now? - The Globe and Mail",
+                "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdGtYdVMxSGpZY1FWWEpTaS1Xc1lnYS1NdWdESzZWTDk5ZTItOE5zTTNzUnNQNnBrZmJ3bGtFbmx3eXc1bDNYT1ZvbC1vNEVvdHV4akNjeVdwSmNncmRuZWJfMzNNaE1ublJ0Y1Z3Q0s1UVQwNXpBTzhTZUcxcGs4Q2tpOFdrRVJzaVFweVhoaVRuRjFlNmlNaFRUazdjMEY1SVRCNjZxVTB4R0JRMWptMXc4VEI4VXZ5MEdjN21kc3VxWTBmMTlDNlVVUE1OQ0tBMHFkYVBqeERxS1E?oc=5",
+                "source": "The Globe and Mail",
+                "is_premium": false
+            },
+            {
+                "title": "Copper Quest expands Alpine Gold Project with mine acquisition - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU1VGRldhcGlsMnU3QXFCU3BKZUJsd203YmdaV2VoMjlZdkNTLUw1OWx6WGljaTBxWUhoQ1AzSWdXeEd2S0tVX3c0cnd4NlQzRl9XSUNIaF9UdGJzN0dtOEhselpkNy1hOWRiaXZtdUdGZlVPZnRrRjBfazd1cTAyS3hEZ0k?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Southern Copper (NYSE:SCCO): A GARP Case Study in Growth at a Reasonable Price - ChartMill",
+                "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdDl6YUYtdDMxNS11VWtFZWtKX3JQVDliNndjYWVDMHNDeVlhaWs3cGRHT0RVcXVTX0FGcDRNRU55Z0VJUnpuZjU0Z1dHUmxjZk1ST3gyZ0ZzZTlTdDJzRTdTSDJlOGR4TE43RGVRNDkxZ1ZMdkx6cV8wZkNZTGlyd2FSQVpTYXlhYnZ1dExSQU9FYjVOd1F5OGVLTGNaWlJEOGNqWFU3azQzdy04MlZnU1RmSG5mRDRPMEFMcWk2djBKeUFt?oc=5",
+                "source": "ChartMill",
+                "is_premium": false
+            },
+            {
+                "title": "U.S. GoldMining Reports Initial Mammoth Drilling Results at Whistler Gold-Copper Project in Alaska - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMnU0dXZrd01fUkcybEtwOUtjRmpXdkhaenItckZQblpNeDRpQ2g4ZnpxemNkdlB6dVdOMlJvemNlMmlNLUo3V1hTZENPZVNzLWMxemlPdEliUUZJV09IOUpZLXlFZkVFOExlVFN5RW1qOGY2X3RNRmxPWGE4ajUzS1VFRWJDa2hOaHRPNXhrUEMzNTJJckE0dzIyNjJNSkdVZ0lDbkhHMjlvdw?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "FCX vs. SCCO: Which Copper Mining Giant Is a Better Pick Now? - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT2JLTC1DY0ZrYS1CX2FQZ05ZeTY5MmRtenNZcTQ2X0djdmRPbHBMX2t6Q0NFOFR3VkZXUjNKSlZLZGxqRDdGRGZmRk9QY0VHRkxVSzY0U3MwMlJWYlRUM0RneW5TLTlQTlRvODd2cHluMUhkOGJmYjZmSU1IVFBhbmpaVmQwZUhaTUlEeHlDLXlpYXZoZXNhSFNXcw?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Talon Metals Reports Nickel-Copper Assays and Discovers a Second Mineralized Conduit at Boulderdash in Michigan - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWlFjbk5QbzJfUFI2VWhaWlBKNVhVeVpEcTN0ZFJEYkFScjN1VkVzcmxPYTh5Z1NXZ3RiMHd2bFEwbFBsS0xUYUNFVzJqdXZ1OTdZX09QMmIyNjdIV1IwQUJfZmJSejJyT1BiNnNLcXhuYVFYWUR0TGNPWmMyU3hHSjJLRUtNSDlBdGZMRi0tcEZ6cHBYNWlXWHhFTVpXMjlzbldRNnNERQ?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "DRC copper export restrictions raise China shipment concerns; immediate impact seen limited - S&P Global",
+                "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQME95TnhOWk5ESXpzcG9mQ0Y0Y1l4bXVYZ0NWUlBTYkdESDMzcDJFVmRrUWo5ODNwWk9PeXRQSlNZWFdRN1Jhb0dHQ2lFSlVYM0VWX2c4NTNLVmpGYS1yMjAyeW9GeFlFcjczUHFDb3Ewb1lKZC1jMGNHelFiVDVjNk9obkpTblNkLWVFYU01SFlBNjN1VndpWXRiYnJqVnBsMGxzMHhwYXNvMFNtdUVKMGtrVXBqUGlrQWlnVGwwUHRFS1FBdGZOcTBjRGladGQ5OHBHQVlYcE40SlVTOE5YS2hyb2Nvc1FVaVdQSURZeHo3VFhjWG1vSA?oc=5",
+                "source": "S&P Global",
+                "is_premium": false
+            },
+            {
+                "title": "Japan's JX Advanced Metals wants to escape copper price trap with chip investment - Nikkei Asia",
+                "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMmZKTkpTVGI5MU5FLXdkNzlUZmlJMlpTRTFKU0ktd1FhUWJYaHBHYmNfYjdTMEowM1d6eVFGRl9uLWZCdC0zRU10RXFIeVBlQS1GcENWTDNCLWFmQ1VZWnNBcWU1RzZmZTZyQ2Z4cEwxSFdUT05MV2Zjc1lNZk9zOW5sa0ZER2hPaEt2cWNBc29tRldlVnM1YVItYWFlMHl6eGlGNFBSRUpybkhPMGI3ODR1d2ZVOUZXY3JjbWllalF3dw?oc=5",
+                "source": "Nikkei Asia",
+                "is_premium": false
+            }
+        ]
     }
 }
