@@ -35737,5 +35737,102 @@
                 "is_premium": false
             }
         ]
+    },
+    "2026-12-19": {
+        "price_usd": null,
+        "premium_count": 0,
+        "global_count": 15,
+        "articles": [
+            {
+                "title": "Anglo American keeps Chile mine open as spill strains drinking-water supply - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOEtyVC1FQ1E0azB5UWZXTXV6aWswVHFSR2RlbkN4OEo2R3RYcGxRUnlCLXRXNlhLWmVqbUlwdk1kWkgwMHctclUtb2JBQkpnaXJZSjZVTVlTOGpLM1VFWGhiRGZMRUpPcDVMekJES2hVeldxUkZDeGlOZzNleUhTSGxhdDZaYlFLbFp4YTI5RlV3YnJGel95UThnVjZqdGdZ?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Copper price set for uncertain 2027 after AI-fuelled round trip - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHBwR2V6ZVZ6OGVITEVHNFkya2NvR09WeWZmb2hoOXBMV2JROFRPRURNSmxSSFFMUkZUSktDVkg4Z0NWRFZ3TFFBMzd0VmUtX2FDSEIzSlFLWUNDS0c5M3QyVVhwc0F4eUx6cFNDMkMtZEVHWXJKbldEcFdMaHhnMVJCWW1PYk4xSWNvVGFXbw?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Leviathan Metals looks deeper for Kalahari copper - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hVmdvNmY2V1A1YkozbW9uajRpMnNRM0EwRmw3WmlTT0lObURRRExyTWRhU1B2Yi1yWTI1T04ycnRSUU1VZkd6aGF2ZUM5ai03VXhpUWpHNkt2SUQwVGhEZWZGVXJXcDdPbXBKcmx6WERKMVVSajMxYjRxeTQ?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "ICOP: A Volatile Copper Mining ETF That Subscribes To A Three-Tiered Construction Policy - Seeking Alpha",
+                "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd3RkTVRxVlNrbWQ5bkNIQzlhMlI2RjJSaTdBZF84Z0xZN1dNSXZRek1WdTFHOTg2QWFUblkyeDZSMTdJQXR3YUhyNFFxek1SVnJUeXY0RmRqeGpseXZlYy1ZMzJBbHZwNFdGVzR3ejdLYi0xdVFhVmI3dFlGck1MOEt2cDhvSUR2cUtfbWEwZ0RLTWwydE5SS29YRFZiYWpXWDl0WW14Z1U5UXpwRnJNWGdhaVRmMmhrR0VsbFlrQ3B0Zw?oc=5",
+                "source": "Seeking Alpha",
+                "is_premium": false
+            },
+            {
+                "title": "Asia gold demand muted as price volatility, seasonal lull weigh on buying - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ2lUWXd2bzZKeG0tVXdzT05oU3gzY3JlZldBNkxPNlpEV0g4NlZhN083NVk3T3RKSDFRMDJpV05JMFZDazB5X3M0TTliU1BMX3R5NmJTQ0s3RXY0WHFMbEtQenF2N3JCRHBtQ2JPcE9fOXBldVNWRU85RmRUc2dvWGtDNkQ5YWR5ZC1hSUZ1bzF0dmpmMU5PSHFkZUhyb0cxVUE?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Investigating copper, aluminium and zinc market volatility - CRU Group",
+                "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZnRfa3E2QWNVLXRidXpWTFVtbHpmR0xNc0Rqd0xsWU9iY1drWUFnZmgwUEdtOGtfMEozcVFhbUdSeU9zUk9pWFFKSFI4SXFwMkFHRXNYUmIzUUJLb2NXN2RmTms5MDJiMTV0S2p0VFlDZUlFWHI5R01Ec2Zxd2ZqeUcwNmhoRXJFMmpLSnNTOS1WdDVrV3VBYUtKYnI0c1lscWJxMWoxRlJGbThrcmZmMmx5Q2F0N1VFamlPQmJZR2ZTSXhFVElZSFg1bV9VYk16aVU4U2phdDB2QQ?oc=5",
+                "source": "CRU Group",
+                "is_premium": false
+            },
+            {
+                "title": "Tongling trouble: Purity or bust for Chinese copper smelting capital - Mining Magazine",
+                "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQUpVZUhSd1F4VWJhc0NCR2dhdFpNVk9NWGNaM2E3VEdZVC02ZmFpRkZUakstTEpTbkNRWmh3QWVqV1NCT0hBVmdMeEQ1eF9Pejd6WW96ZVJWNGJCR0NRcHJ6ajRLbWhPRG5PeFZKSjFYNDV4S184dkY4WkpQLVZROGw3NEZNclpWbjhqcUVtWm91WnFJbTBLNHlBVDRyTEJ0TEhMSGhWT3J2ajNjN2ExMXY0a09JNlVPMy1KWGw4UQ?oc=5",
+                "source": "Mining Magazine",
+                "is_premium": false
+            },
+            {
+                "title": "Citi sees copper hitting $13,000 in 2027 but urges caution in December - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNUpkRTEyRnpadHlJQ3FoYkRXX2RtanlEX3ZmTlZEZFhJRGZTcHJGWnhPT1czbU9VR1lXeDlwRjRER0FrWWtyVk00eUVVMjVxWlF3dWdXWG1NajNIaTgwYnp0QlNNMmREWS0xVVNONnRkaVlkNzVsN1pfTHdoYVA0TkF3Tnk5LV9BRGhrcXFoUGRaVjRITk5SS0laMFMzZw?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Global copper tightness contrasts with weak European demand: 2027 preview - Fastmarkets",
+                "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU0lueWlmV25FT0k1clp3anVCWG5SOW41dVdJdmZEWmY5ZXdLYy1KdlVCTktSMXlVV2pBWVo4VEJJZVZtOU1zanZRY2psYkdyZ2hmRlJ6LU8xWnAxbTMtVnhydTBKWE1hNHltT3piNWxIcFQxX1dtNDdLanZoMWdXdHV0YlQ0NFNFOXRHQlhqSFNSVXFEOVZjQzJMQURkTGhJLXhaTDI3OUJvejRpZW5R?oc=5",
+                "source": "Fastmarkets",
+                "is_premium": false
+            },
+            {
+                "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally? - CNBC",
+                "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54amNMa0poY1ZabTBKcnkxQVlFOUJkdzhPdFdRMHNZVlp5bUE1SjhpSGZONzYyUjN1QkxGcWJzYWdSWXh5X2dwS2owYWVyV2ZlNmFRQUpud1JZQjN5MURxS241aVRrbXY3X1HSAW9BVV95cUxPc21vOGVDMXdDSDNoVnlhSGpIZk1jRWZOajAwV0tiZUlsS05yZVpCZHNoREVQSnc5bDZOclJOTWJqU1VqZXZyeG40dEhrcjUzdThUVFhuM3dIaDJBY1hhZGp2d253Zk5EVlJtQ0t1Yk0?oc=5",
+                "source": "CNBC",
+                "is_premium": false
+            },
+            {
+                "title": "Visionary Copper and Gold Mines Inc. Increases Private Placement to $1.984 Million - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOakxBOHBlbHRRb05fcTRScmdaejN6WDVXY2I3YzRDX2ttSzI2bnFtZllMTkc1djJtYVJXd2I1SDRJZktLQ3dZSGh5UlhSTjdTZW5NNjJmcnlWUGoxdDczelNkMWJWQkRJbmdOT3AxWmc4MXpCaTRPUl8xUklJbVNnMEVMSkZkZFd3WWlWRlN6aGtRRHRXUUJtRDBSSHc?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Chilean court investigates allegations at Escondida copper mine - Mining Magazine",
+                "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTHBQcFZURDhiV3pQY2RPcDQ0dWJWYWtGVE40VWpBWW45SU5OUmlaS1B3RWFpN3JIY2NzNjctc3kzcWxTRDN1OEw3LUliVWh5Sl83SlJkNTVjck5tTnVTeWV6YnZ3TXJhZE11eHNjckZ6enVvRlFHazBuRXVlXzBwXy1uMVEyU01YTDRXcnVSREE0cTh0NGc3aDdYV3VGSVZwVlVvY04td2ZTZXAtLWZ4RjRqU1UxNHFWeXU3NEc0S2tvOFJrMEVlTmZZbEprc2w2RW9V?oc=5",
+                "source": "Mining Magazine",
+                "is_premium": false
+            },
+            {
+                "title": "Smelters Now Pay Miners for Copper as Montana Hunt Heats Up - Streetwise Reports",
+                "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTEFpaWpRWS1lMWNsdUtDdVVWYi0tMTRBdFJ4dHJhemxEc0x4ZVN3YzZYelJNdHRpODkwQ1pWeHFKaDN0Mm41aTdOcWZNZTFiNVZaMDZleGpDeGtJaHhCVjBEbnlRMjZvX3N0dWJBLUM2cHZkVXUxbElZTlloYUcxLV9XZVh2UE9IWkE4Wk4xWE1SMGtMRmFNenZJejlKVnRhOUFvZDFTN0ljNEw2c2JHdlBicjRtdUpI?oc=5",
+                "source": "Streetwise Reports",
+                "is_premium": false
+            },
+            {
+                "title": "CHARTS: What is left of the 2026 mining rally in 2027 - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTXNIa2RNbTZPWmtLcG42SEp6dllYdzdOR2xJbmlmUFhrS1MtbEdrZnBDaDdLUlpvVFByZ1VDdjBoMEhyV3hjeUVrQ01RbER5RTEyb1JxTnFRQlJjeE40UHlSd1d0cllZT3gtVGxNWFhsSlhManZKVVdVTHZGX2Nteld3?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "VIZSLA COPPER REPORTS ON 2026 WITH LARGEST EXPLORATION PROGRAM TO DATE AND EXPANSION OF ALASKA PORTFOLIO - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOUQwMHV6QzN2c0FPWE9lLW5mdjRBNzJXTHRqMml0TXVvTlZRQmVkSkdWclJRYVVNclFPdkgwcjdhZjRqSkJsT1V0SHNkQzhZUWdoWjdLWGVyQWNncHltWHNjSWkwOHlXTnlzTThQNVktYnhGYU8ybEdKR0VobmlLYTljSFNOMHhoNXA0REZSSmFfSE5MWk1oT0pmNURGZTlKcVpGU0xsYw?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            }
+        ]
     }
 }
