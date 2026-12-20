@@ -7,6 +7,16 @@ The copper market has been characterized by a **"Triple Threat"** of demand coll
 | Theme | Description |
 | :---
 
+## 🔄 Latest Updates (as of 2026-12-20 11:33)
+
+- **[Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage - Reuters](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmpwaDVhdy1WejhueHpEb2NOVnM4SjRsOV9kN0oxNW5XdUZ5X3NfcGdwYTAwSmV4OTlBRlRTVmNfQU9IY2FvNWZzY0lHRURacmFkeEpTMjZ1eWVkdEoxaTZmbjhPWjMzMzBsY1JoVHNhTFRlM0x0Y0V4NmFXZGpUcGxwRlVLWmhPQi1zSzdQOG84Ty1nc2dZLVJkNHROV2RzcDhoQXF6dF9nODdiQlh4UGNjMG1LOTI0ME1Wd21OdjdleG8?oc=5)**
+  - *Source: Reuters | Date: 2026-12-19 22:42*
+- **[Anglo Ordered to Shut Chile Mine for 10 Days After New Spill - Bloomberg](https://news.google.com/rss/articles/CBMirwFBVV95cUxObC1lOGFJX19vLWxiT05KVWZrTkF5bUF2N0U3eWNNNi13NHJQT1liNnJzemlVSzg5dWh5MHE1d0VQRENSeW41aFhuOEIyZk1zWVJfNVhNb1FiZjRwZURvd1REcTJSM0g2Y1o3Z2V0V3FieGRHMVl3N010MzctZUU5dzFId1gyMEN5WTZoVlBqTS1CQXRPTWRDTnlQNXQtSVQyd3g1d2FkQW9zYjFBWktn?oc=5)**
+  - *Source: Bloomberg | Date: 2026-12-19 18:51*
+
+---
+
+
 ## 🔄 Latest Updates (as of 2026-12-18 11:55)
 
 - **[Copper Heads for Weekly Advance as AI Trade Spurs Profit-Taking - Bloomberg](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSnZkdjhlZ1lFZXoyLWVLNDhjaW9acF85d2JnOGVQRGVqTG1fdHdyM3JnT2lCUVh6TWVidUJCdVo0TGJlUHZ2dWJoNzNIYmRyOUJkcEJCR0tCTXNrX2tiRkpZNkdiaTB3dndFWVVrSC0zTklMU1dyZjlmQUF0ZktpN0tEdWJnX0JPaGVoZk5RV0ZVZUJpQ2pEaEQ4dFB1cDVuYklrVjZVTnRCelRKSUJQYV9MUm8?oc=5)**

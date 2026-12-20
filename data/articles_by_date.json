@@ -35834,5 +35834,72 @@
                 "is_premium": false
             }
         ]
+    },
+    "2026-12-20": {
+        "price_usd": null,
+        "premium_count": 2,
+        "global_count": 10,
+        "articles": [
+            {
+                "title": "Africa is not poor, but much of its wealth goes uncounted - Al Jazeera",
+                "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZHpGc2FHd2sybUJpZmdqcERzcmE0NnRPaDQ1dldsQS1xVWVjVllMMHItemRRY2puRVQ1RENBOFdLTXRDU3JJRy1zbWdCWnFOZGkxRjVjek1GX1V6ZFFfTnMxeG9iRTZ2OUotaE8xTWZiY1Nld1JQN2E0bU5FVzRUUFVGeGQ5aXVHNllFaWl0dXc1Q2x0VGFPTk50VzNsemRJbk9xYtIBqgFBVV95cUxQNjdTaUFoRUZDLU5MV0RncGQwTjNSTFlBU2NQSUJCaWZEb0RsWmNuWUtaTXpiN2J4X0V3SGxvNjVXQTR0QVU5Ym9KZVlMdW1Xd0hfVlRrRjMxSzNyR2FpQTJPLXIzcFJjV1hxUmhxUURWU1E2UGFyME1DYmJMWW9ubTd4SXBCQ05PN01vM1RvUWxhTWtVeHdka0RHeUtMd2ZrSVh1MkFVanRSUQ?oc=5",
+                "source": "Al Jazeera",
+                "is_premium": false
+            },
+            {
+                "title": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmpwaDVhdy1WejhueHpEb2NOVnM4SjRsOV9kN0oxNW5XdUZ5X3NfcGdwYTAwSmV4OTlBRlRTVmNfQU9IY2FvNWZzY0lHRURacmFkeEpTMjZ1eWVkdEoxaTZmbjhPWjMzMzBsY1JoVHNhTFRlM0x0Y0V4NmFXZGpUcGxwRlVLWmhPQi1zSzdQOG84Ty1nc2dZLVJkNHROV2RzcDhoQXF6dF9nODdiQlh4UGNjMG1LOTI0ME1Wd21OdjdleG8?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "The AI Boom Is Fueling a New Copper Rush in Latin America - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON2VkZnJ6T1FwMUZoSnVXTG5zelJoeHBBeXhqbm5iVjRONllVcTdyXzlNRS1HSE5rNk5mTVRLeXFjVmV4alQ5Q2l6Z1B5TGFiVEUtZkhCZFQ0UnJTNG5Wai00dGpoQ3gxYm9Zb0hYQXhzMHJVSThESGFYMXpLQ0cxRXNZWWVGQ3JEbFFJZg?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Ivanhoe Electric Makes Arizona Copper Discovery Its 2027 Exploration Focus - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNjA2Z2pYQUVoR1VfWG1IazFCaVVhenVOQzEtU19yNHhtYW41bHNoLXJ4dXYwNjR5bGlqZXNrVFZiOXlXeXRubTRvemhlYkVzdTV2Qkt1ejlaWkxNSnUxUlZLaTBGZUUyZFYyV28zWVZlU1BNZFdxcmE3ZFo1RUVXTVZUTnJiSlJ0eEVsaXNpc3FJdFBlbWdvbDljS0xkakhJM0pRZlpaYnNTblk?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Anglo American copper mine in Chile ordered to suspend operations after spill - BBC",
+                "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nZ0hDcW9PUkpSU3pqeHQ3NDF4bmZSeHA1ZkNiT1oyOWhnQmpGNjZiMF9jUVRrVmNrYmFqYnNLY3ZYMXN3cWk4VUM1LVI4Ui1vSkNhcGtTaTR2LWs?oc=5",
+                "source": "BBC",
+                "is_premium": false
+            },
+            {
+                "title": "Anglo Ordered to Shut Chile Mine for 10 Days After New Spill - Bloomberg",
+                "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObC1lOGFJX19vLWxiT05KVWZrTkF5bUF2N0U3eWNNNi13NHJQT1liNnJzemlVSzg5dWh5MHE1d0VQRENSeW41aFhuOEIyZk1zWVJfNVhNb1FiZjRwZURvd1REcTJSM0g2Y1o3Z2V0V3FieGRHMVl3N010MzctZUU5dzFId1gyMEN5WTZoVlBqTS1CQXRPTWRDTnlQNXQtSVQyd3g1d2FkQW9zYjFBWktn?oc=5",
+                "source": "Bloomberg",
+                "is_premium": true
+            },
+            {
+                "title": "Operations at Anglo American copper mine in Chile suspended after spill: ministry - France 24",
+                "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORWN6dkZtYjRheTl4U251QWp4cHQ1M3V2M2pTMUctYVRKbGVJdjFpSlhySW5fQkpTaVh1NlFjdFJPYWxhUFZEX2sycEFoX2xKbjQ5YUVWYTdvQjBySHpMWjFwaWtELWxNTDZ1dXVIdzc3alAteFZkVHpiX3pjZThhd0M4alFOaU1QMlFxNHVPdnhOUlNOTVh4RVN3cDQyOUFjTHpYSWlrNVFDS2Q4OGtTbVlzMVJVOWRLNUJZR3U2UXc5T1FLWGc?oc=5",
+                "source": "France 24",
+                "is_premium": false
+            },
+            {
+                "title": "Prediction: These 4 Investments Could Diversify Your Portfolio in 2027, According to Fidelity Research - The Globe and Mail",
+                "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNZk1mRnRGdmRFOXVWM25NX0V2MGlZSExNbXBKSjBXbkdGQ29UX0thVkhsZGZnXzBsV3NzaW81endseGpZZzlWQUZTVE0yVVhOM01pLTJPTzZWZi13QlpPVEFNRGhUOXhMUnZaUEI2bmhTVTcxSkM3Y3RqM05yVU84b01HWDJPbzJpUWVxY0tMT3pQNFBRNDd5S04yQ2lJN0JHMkJSWkpPcHVIRm5JY2tzeS1SczdsWjViaTE5aGJaUC1zRHh0TnIwaUc1YzBWQ0c1SEFzVG5TMzE0TTZla3hSbnBBRG1zdC1XenNWal9WZlZ5N2NsQjUxYkp2NGtlaldIVEQ4c0N3Y0Q5eVZRSk5JNnRHQzM1UQ?oc=5",
+                "source": "The Globe and Mail",
+                "is_premium": false
+            },
+            {
+                "title": "Citi sees copper hitting $13,000 in 2027 but urges caution in December - Yahoo Finance UK",
+                "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSnRDdktMSl9Gc2Vtc3ZOMURZdjNfM0xUUnByUFlFN3I3d1J1X1hHa1ZpR19CNEV6eXVpWXo4Uld5RC1kU0VXUmJlYUdNbDk2dkhHWDc1YTc5eHFoWXdlN2tIeUY2cXFzc1NpTGlyS1Q0MThsekNhRm1OX1MxQ1oyRmR3?oc=5",
+                "source": "Yahoo Finance UK",
+                "is_premium": false
+            },
+            {
+                "title": "Ero Copper: A Good Company, But The Tucuma Shutdown Must Be Resolved (Rating Downgrade) - Seeking Alpha",
+                "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV2lsXzRVWjhPb2lDWTNjOVlSQWQtalhRT09BdFdzTzhNUDBFTHlqV0x3YmJPMHVjeFVPNWFJaTBLeFBITzJGRlY2VlpFYWpHZzlEVUtTVjZRLTI5YkhIYjQta1FycWw3VzQ3a1BqUzJmaFg4SkRoanIySlplX3p6Tk9HVnJnaGk3dmZNdFJ0SmN6NnpfTjdmdktQSU9tYm1FQkhlQWZ4ZThRb00?oc=5",
+                "source": "Seeking Alpha",
+                "is_premium": false
+            }
+        ]
     }
 }
