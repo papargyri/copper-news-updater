@@ -35901,5 +35901,114 @@
                 "is_premium": false
             }
         ]
+    },
+    "2026-12-21": {
+        "price_usd": null,
+        "premium_count": 6,
+        "global_count": 17,
+        "articles": [
+            {
+                "title": "Anglo Under Fire in Chile as Copper-Mine Water Crisis Deepens - Bloomberg.com",
+                "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUDNrSFVGNnFLeFM4TmJqcHg1Y3BlQkY0ZlltSnlKZERvQkpJV29vZDFZdy1FZl85MU9KNTdzY1Vrcml2cHo2NzdrUFluYjV2emp1eGdfUGxEY0k1aEtvX1Q4Mm5ySWN2NnpkVXJtQXROcGVlRmw2TkIwWUdKS3J5OXpvMWcxRzdIU2U0XzN3dHI1akZ2MDZxaDFMVkJ3VzNjUlJtbHFILXpvcF83NVBBd0h2VQ?oc=5",
+                "source": "Bloomberg.com",
+                "is_premium": true
+            },
+            {
+                "title": "Copper Extends Rebound on Weaker Dollar and Supply Disruptions - Bloomberg.com",
+                "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWkxbERaUUcxWk9Gcnl6VHZyWXEyY3BiQlJQVEdfQ0J0R09PUklxT213ZmxfUkFiNi1mWk82aFdmd2l1aGNheVNKQks2c3hSS3BLek5CVzhUdDFQa3E1NVpuY0c3Vzlld01LRmJCN28xV0Q5dkc2UnRiQ295VHBzNUJqQlBCYlo0Z3o2VDNmRXF4OEFlbV91N0VtTDdPVC1WMkJ2eGp5VWJWUkNBVmRCamFBZw?oc=5",
+                "source": "Bloomberg.com",
+                "is_premium": true
+            },
+            {
+                "title": "Barrick invokes force majeure at Pakistan mine after militant attack - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbFZYdnEzX2NOZzVzSko3NE9NZEFybGN1T1hBQldnbEFFN0Fzdl9mbDNQYjNFelA2YmQtZ1FXSWVtUkllTkktODlnUTVBTmlQYWdZSWZpWU1ZVUU4VEhVZEhuODJYZjlxZDFIdVhTd3FWclNRRUtRS0Zqbmt3MS1qUGdad2xtYVgyRjUwanExdEc1d1pJdWVXY2Rxd0NlY2JmNlFjXy1CSEFLcnVVS2cwbl9qVmhRZ2tPUFA4MjRn?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "Market Open: Anglo American Mine Suspension, Frontier IP Vaccine Deal - Yahoo Finance UK",
+                "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYWdoTm45YW5PS3d0YnBOSVJLMXE5b09sekJtRkVGUE9PSkE1Rjk4cjRWdWEyUGo2SXJHdXctQUplbTdxQUFIVUFqZklSbWRCbGhTOVhKdDktZGhmUVU4a25XUS1FRXgxcEFSMjBVMjJvbDE3N2NmSFlMUVFMZVctWEN1bHlmbzA?oc=5",
+                "source": "Yahoo Finance UK",
+                "is_premium": false
+            },
+            {
+                "title": "Anglo American shuts Chilean copper mine as pollution crisis deepens - Financial Times",
+                "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNalFoTVBXSVhpc0ZQRkdkZUpsMWNNSFhvMzR0NnBNaWpieVNETE1qX0pqRlU2M0pGNHpfZkQtNEplWVl6WWVIbnhVU2c1WEN1T3hIQkJFcE9YWWtjTE9KT1FGWkc3SVRwTS1mTWo5cXp1Y2RDTkJtOHRrSG5VdXM4emwtQXc?oc=5",
+                "source": "Financial Times",
+                "is_premium": true
+            },
+            {
+                "title": "As US weighs military action against China\u2019s ally Cuba, it receives 12,000 tonnes of copper from Beijing\u2019s African mining stronghold - Business Insider Africa",
+                "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPODQydlFHY19neHJQdTE1R0dFSUIxQTNpZVFZMjBYa1N2Smh1LUVZWjNmRDd4TDZhVndzRWJkSVJQc2pfOFBYRG5iRFRXUmVqTTRzaThGYVFNRWpZSmVRSkhsVVFFYTFXQ2habmxfNkpZQnBJYW5EenY1MFQwVlo0RkRGQzYzTHUwV3FxWkl6amh3MDhId0JxSjhhc1Rqc016cFdtSEZkSWEzUF9OcVRMYmZyamhheXg5QVhGUUl6eHA3WjdNNTdYNVZyNlQtWGtEU0ZVZA?oc=5",
+                "source": "Business Insider Africa",
+                "is_premium": false
+            },
+            {
+                "title": "Copper prices rise above USD 12,000 amid supply concerns in Chile - Evertiq",
+                "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaVlFTUZVRzNmTFAyQno1WWdyTU9SRG9FWUN2Q2RvWFczNlVkbl8xblBoTGNub1ZKR0FnX0Q1em04RHI0S1dKZllUenZOemJRQ1RSMjFMYmszZ2hhZFZhRl9tMlppeEszNWtPRGk3MGhHYmFjMHNGMW1EaXB0Q3EwQm9GSlNBaUpCWEw2Qlp6U2xtYzY0bjd1aVNEYlNGN3lPcEpKUg?oc=5",
+                "source": "Evertiq",
+                "is_premium": false
+            },
+            {
+                "title": "Canadian miner Barrick declares force majeure at Reko Diq mine in Pakistan - Nikkei Asia",
+                "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWC0wSTF3ZG92MUlEb3p0WFZkckNSQ0ZHdjE4TW1CQXY5b1ZMSHJqUmQ0T3NYRGFwd0daQktXaXFmcHNiVmZRbWFjVnlvdlZ6NnYtOHdEWmZZay1jczJaS3VxajViYk9SMXA5RnlOMFh3NjRTVERJY1V4bWk2b3l2d2dYS2Fqb0pfV2dtTFJMS0ZEbWRRUmJkUDBsZGlkSWpkV0lrQU5KUW93VFpqdFhOajhvQlp0a0l5?oc=5",
+                "source": "Nikkei Asia",
+                "is_premium": false
+            },
+            {
+                "title": "\u2018Extremely serious\u2019: Anglo American mine still spilling contaminated water into Chile river, official says - The Guardian",
+                "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2VScjd1Zl9iaHIxZjUwSmlJNWM2M1p2SDFpT29jelBxN0tPc283bTVKOGwwQWl0Y3V1Z3dmd1VqWHo3S1Y1WkRIUllxTkZfc0tTLV82VDloTVhobFZNanB6VVFHS1BVZ0JPd2hLNzlMcTlIc3gzZkVZc0FvRWJXUHJBMTFOdXFQTjFmTk1oUFllQ3YwNXNF?oc=5",
+                "source": "The Guardian",
+                "is_premium": true
+            },
+            {
+                "title": "Inside the core shed at Alma\u2019s Briggs copper project - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53RWhoR2ZRNnEzQkR0YVNqLXBBRE9iQkhxSWtteGxtZk5rMFdBelB4cy0yYm5aejNmNWhLRzdNMHF5RUtsOTBYTVBxSENuaEdSU0xXUmktMVhXQk9sOXFEcE5ZQWlSM0tQYThWN0hkRGlLOFNJTjZxTElncmk5cHM?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Jacaranda identifies \u2018high-grade\u2019 copper at White Cockatoo - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZmQwcWpBeEtNdVBYTjFvblpKNHlTbmNKUS1CQ2FmWVBkZXM1bnVCMFdfTjRmV1ZxS01XNkpvcVRnMkRsSnpwT1V5TVJOemk0RVRUXzMwd1BTUlJmRWJJeDdfTjhYZVhXb2tTUFh1WjF1czVmZVNveU9aRG5xNTFLck5sRUVVQQ?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Copper mine in Chile still spilling contaminated water into river - Al Jazeera",
+                "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzU3dU5XY1Zfc09qQlM0S0lnZE85aTVPdjV3eFF6QjNaWTZ1X2wtU0xfbFZ3YlJJUnRfY3d5Y2F3cGszUDc1dFB2NTJ1aGJ1SFk3LW9uSEF0RWNabmlLVnljTkNXR2lnendzT2wxcjhiNjBTTHg2Ni1SVDQyWHBrOXdOME05aEtkcGdiNUM4WlhvZldLdW52Wm9pREU2cFU5dTlUV05xMTBfYUnSAbABQVVfeXFMT0diRml4dVBKYkRIS3VxdmlvRFUzS25aajlrQXktZ3VUTXRIa3BjOElCcWNKZk51TTYybU1oeXI2MjRPRG94VEN5SHpWWlFMaUNrVXVGeVh4MDk1T2xDdl9za3lELTAyRWI5d1Zrd0pYQTdQLWNpRW9kREVWNEt3VVd6cW5yLThfTTQxV2gxaTNlRjlsVHpZMnczWjluMDhGTUROOHB0WTZtbVJoemk0LVE?oc=5",
+                "source": "Al Jazeera",
+                "is_premium": false
+            },
+            {
+                "title": "He Moves $300,000 of His 401(k) Out of Stocks and Into Copper to Escape the AI Hype. Copper Sinks Nearly 20% Anyway, Because the Metal Was Riding the Same Bet - The Globe and Mail",
+                "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxORGxsYTBNZnJKejNRUm4xTi1na0tSZ0tWd05YVEZ0WG1oMnZvYVFVeklZcDlHUlhpYmw4Tl9tMzJIbHVTVmw4X1dqWkUtTl85U2lzNDB3RnNYVzhZd2J5cHJQSGxoZkxLUTU0VHhGakc4NmdIOFpPdzFBeTN0Vzc4cFh0Q216M0d1Q3ZlX1QyLXBhaEo5OUJMTU9JRWVRZXBQYlNnZlp4UFE3MDVpOG9VTms4UjZuQkxQUzYyazlDZm13NlNmWDRpcklFYVBuWDlUc3BlWElkTnhSaGhIbzVIdnZReXN4QUhCaWUzMV9sWHZTVFdIQm8tNTlLcXFKdXJ2c2ZmYW4yYjZLc2NVVVpIT0REVDlSY19YbFZYMVR6TS1uUVBSVkk3WVdiLXZ3elVlSUF4UldfN292ZHdlRE4wR3p0MjR6UURkRU9aaGtQTTN1RG1iSTJZ?oc=5",
+                "source": "The Globe and Mail",
+                "is_premium": false
+            },
+            {
+                "title": "China taps more copper concentrate from Russia even as total imports fall - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYUdYUTZXd0FHTlpjZXB1Mm8wOEFmOW5MUFpvTUpJcndDR0lLUWpSa0ZWbHdwRzBBdlBZa1JjanlvV011MnkwNk9iRGpyU1p4SjdKVmxvRG5BQTVBVThCUjNaZjRvbWhOR3BDRmJ3N0VMdGhKSU03SURoUVRBTTZRendXSTZqVFJLdUhJSVBiSHRoc3BfYW93Nk92SEVmQVl0S1pZ?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeXU0ZUpsOXluc09yc0dSUmd6amJJVWU2VEF2MmUzR05GUVV5TWVQUFJhUm9ycXFxNkVmdklScVlzTDhlYmtDbFd3SE56dXp5OURGbEtJS0c0dWVlbWRfWUYtU2ZOY00yVFFkOGpwei1vTm5sUGh4UVVDdi15azgwenlnSFIwdHFJeVVsbldWNHB5aFpjc0phMThPR1dwNmxSMmdLU212UFdGNmF4RTdNMnU1QnFEODB5aklrTQ?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "China taps more copper concentrate from Russia even as total imports fall - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZVZ6czBITzFtLXVNbmRZQUdTYjhQOU80eXpVdXlQQ0RpVzQxTGp1a1VLMEFtdUF2OWdhZGtDeW84bnByYmJfNXhPRllRcVowTUhIeGd4Zm51elJ2X1JSV2R4ekNWNHBIS3ItMDRSQ0c4SE1TRDdsWk9JVTJOSFRQSHNWZXJHWWZxZmRFTzJVdDdGMUF2dk9wcl9DMTFXZXhqMzk5dDNIUUs1a3ZhWkJMWFJReE42dkZTLU5Wdmt3?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "Prediction: These 4 Investments Could Diversify Your Portfolio in 2027, According to Fidelity Research - The Globe and Mail",
+                "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxORVZudk9Malc1WmpJQ3NIbkNwRHBVN1JoMjhmbGVsLUlTQkpWUTk1dGs4eUtVSDNraUwzWW1nUUxCU3hFakJfSlVpbTk2bXJReFp0MnFhajJOWHBGSC0ydWlBLVZ5V3hzNWp0S1dReGVFT1BxUnVsVmVUZlJwdjF5cDRRNzlOU21jZnM3NVR1ams1c0E1eGRDalhFSjJwdHVhR2kza1FlaHlWaGtYeGlMMVZmQlZfMDhmQmp4SDlkQmkzZmIzZkZjS0RXVzZoLUV4cmJ5eENOV3FGR0RiSTFjd0F2RVNkcWZlZkFBOVNhd1BsRzFJOV9jU0FjZXVkLTVPME9DR19pZUpfUWJ5TW8wT3RBU2k?oc=5",
+                "source": "The Globe and Mail",
+                "is_premium": false
+            }
+        ]
     }
 }
