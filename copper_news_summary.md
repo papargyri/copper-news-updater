@@ -7,6 +7,20 @@ The copper market has been characterized by a **"Triple Threat"** of demand coll
 | Theme | Description |
 | :---
 
+## 🔄 Latest Updates (as of 2026-12-22 13:24)
+
+- **[Congo Lifts Temporary Export Restrictions for Some Copper Firms - Bloomberg.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxQWFlhMW9GYUVMRzlkRWRCN2duaDJYUFp3a3JhX1pDeUlOQXpoY3NRTW1NUU81azF3TXA5aEhycmZMYXEwcFo3SkZfSG5nVkVvZlFZOWdxeFBvY2R6V3FmQ1NKbTNQVFJoUVY2c0dpSmNnVXdUdzZ5TllnUXJDY2s0ZFZTb2hIM0VuS3hHc190NkNBU1RwUUJFbF9aOGRPUlFZSTc4aF9FaHE5ZWxYRWZTWHctOWQ?oc=5)**
+  - *Source: Bloomberg.com | Date: 2026-12-22 09:26*
+- **[Copper Steadies Above $12,000 as Supply Concerns Offer Support - Bloomberg.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxNeThBekp0WDhjWnNlY1h1NTYxRFBNczhsRVNBWC1ieElESkFkbXZ5X0pYVzRaLVdYX2t6UnZfV1FvdnpReU5DNmRKbkduNzM4Y0tTcVZhN2ZsOEJ2cXJoZ3ZjODdDaWFHQmRxT3JHSjBFcVFUVTY2bFY2NFJZRVBEYWhXNUJ1SnppbXNwc0RjUVVkLVlfTGJoSXFrRGZxYWlmV3dDR001TnZlbWhETVhLRE1n?oc=5)**
+  - *Source: Bloomberg.com | Date: 2026-12-22 05:33*
+- **[Anglo CEO Rushes to Chile as Copper Mine Spill Crisis Deepens - Bloomberg.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxQYmxSWm1CUTJJUC1DTDVMbnl5YzY1S1o4eks1RHMyUFdhcFZFWUxVdXprNTQwM1NWVWUzZ25SblNvYjk2Y2lfa1JYcS00b21ubkYxUXNGTUljb1BPTUJYOUhWdGFMdUlqcEZJc3VkZmp5ZllkWlp0VDMyM0NpOTJLOGFGWDdFSnMxd2RUWnhzLUIyVWZjZ1c2QTlBekxuVWNlcTVqQkFoUFREd1paaFFXV3pR?oc=5)**
+  - *Source: Bloomberg.com | Date: 2026-12-22 00:56*
+- **[Anglo American shares fall amid Chilean copper mine pollution crisis; Imperial Brands rejects fourth takeover approach – business live - The Guardian](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZlVLUXc5Qi1MbkU5a25SMUowbExWTXU2WVloZG9YMDF2Tl9Ib2NqUjdRNFpvcXNPcmFsYm1LcGFBOW1DS2NUUzJfWDNVZlVrOWh6Xzc3aGZHd1BaaGtVYTRqOTl3UlVIcFEwY25RU19xdVBybUt3UnVwNjBYQklwV0N4TjVjU0s3dV92b3NyZFNOSUI0cUFESk91bVBzQV9sV3diaW1NTW9MMHp4Rk9ia2lKazBXWTdoNHp5RTRBUW1ydzNh?oc=5)**
+  - *Source: The Guardian | Date: 2026-12-21 07:22*
+
+---
+
+
 ## 🔄 Latest Updates (as of 2026-12-21 14:04)
 
 - **[Anglo Under Fire in Chile as Copper-Mine Water Crisis Deepens - Bloomberg.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxPUDNrSFVGNnFLeFM4TmJqcHg1Y3BlQkY0ZlltSnlKZERvQkpJV29vZDFZdy1FZl85MU9KNTdzY1Vrcml2cHo2NzdrUFluYjV2emp1eGdfUGxEY0k1aEtvX1Q4Mm5ySWN2NnpkVXJtQXROcGVlRmw2TkIwWUdKS3J5OXpvMWcxRzdIU2U0XzN3dHI1akZ2MDZxaDFMVkJ3VzNjUlJtbHFILXpvcF83NVBBd0h2VQ?oc=5)**

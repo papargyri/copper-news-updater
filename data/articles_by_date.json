@@ -36010,5 +36010,156 @@
                 "is_premium": false
             }
         ]
+    },
+    "2026-12-22": {
+        "price_usd": null,
+        "premium_count": 4,
+        "global_count": 24,
+        "articles": [
+            {
+                "title": "Copper Giant Announces Maiden Mocoa PEA: US$2.0 Billion After-Tax NPV at 8% with US$934 Million in Initial Capital - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSWxQaWdaa25CcjJSa0hKWENxdWVvOF9qUzF3OThhNEd1WHVPMXpjdUdyTERGSXladUFUbmxJNWtRTUN0XzF0QWh1MnNRanAwSC1MTmQ0bDJCTU1keG45Smc4MjRWN0NqbXlXdUc3blpMenNLT0NfOU9PWXNaTVdiTXByZTktb3Nr?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Congo Lifts Temporary Export Restrictions for Some Copper Firms - Bloomberg.com",
+                "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWFlhMW9GYUVMRzlkRWRCN2duaDJYUFp3a3JhX1pDeUlOQXpoY3NRTW1NUU81azF3TXA5aEhycmZMYXEwcFo3SkZfSG5nVkVvZlFZOWdxeFBvY2R6V3FmQ1NKbTNQVFJoUVY2c0dpSmNnVXdUdzZ5TllnUXJDY2s0ZFZTb2hIM0VuS3hHc190NkNBU1RwUUJFbF9aOGRPUlFZSTc4aF9FaHE5ZWxYRWZTWHctOWQ?oc=5",
+                "source": "Bloomberg.com",
+                "is_premium": true
+            },
+            {
+                "title": "European refineries silent on ties to copper mine accused of contamination in Brazil - Rep\u00f3rter Brasil",
+                "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTjg1ZUEwTG1XSkhuZlVMNUNUajRSNnJ0NmFPRHBOVGpxRmN2YTRHd1BJZm9QNXQ3Z1N5cjdKQ2tacy1NTDM1dS1ieVBYd1FOd3B4NGZVTXpSaHdVZ0p2aml0WUpMTGpRTVNuZlRGUXpuN2tuNnRDSzdLeEQ4ZmV4R2xfa3Q5MXdtQ1lrZDNOamVPWkM5dzNhZFlUTTk?oc=5",
+                "source": "Rep\u00f3rter Brasil",
+                "is_premium": false
+            },
+            {
+                "title": "Gold, silver, copper price outlook for 2027: UBS, JPMorgan and Goldman Sachs forecasts - CNBC TV18",
+                "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRmNsOFNpZzN4SnRDT3FzSkFKeERmOGJhdEZVOXZqSTFlMDNiWExfS05naUxjME5laE8zeDlMeVlaLTVXaWlnZlZZRW1BVUYxMjhCeE9fLWpTSl94RDFsMGNGcnM5ZnZ4NE03cS1LMFo3WUs0eXpveWJ1amxpOUV1UndrMlZoamFUQ0diYzVtZFJWTWpMNnJZTFVwMmxJNXZQN25KRkN4dFFmODNlN0Jac3Ayb3hwSi1JVE5Uck14RTZtRkN6Q01sZG5UN2hJdjE5TUHSAdcBQVVfeXFMT3h5aVRNVm1GalA2a2NKdUx6T1VLcl9zVHd2alFHTmlSd0lZZ2RWTl9qVFdXUTJMREZCTVhMTkpnSjVqVXJjX0pwbEFrUUhvQ1lob1Rob0ZQUm9xclNBY2xvZERLTDBuQ2M3aTd5NmtkWFFNVWJZX3Qza2xGWFZnajZUZ25DRjFsMFJOaWExTGJucTV2eGV2YTRFUWxDbzRvenRXRFBSeGpaUU44aVdUVk43eEtXMURxdmFxclZLbWNTT0RFNjlTaWFzTW5UUnhiT0dxYk1OTkU?oc=5",
+                "source": "CNBC TV18",
+                "is_premium": false
+            },
+            {
+                "title": "Copper Steadies Above $12,000 as Supply Concerns Offer Support - Bloomberg.com",
+                "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeThBekp0WDhjWnNlY1h1NTYxRFBNczhsRVNBWC1ieElESkFkbXZ5X0pYVzRaLVdYX2t6UnZfV1FvdnpReU5DNmRKbkduNzM4Y0tTcVZhN2ZsOEJ2cXJoZ3ZjODdDaWFHQmRxT3JHSjBFcVFUVTY2bFY2NFJZRVBEYWhXNUJ1SnppbXNwc0RjUVVkLVlfTGJoSXFrRGZxYWlmV3dDR001TnZlbWhETVhLRE1n?oc=5",
+                "source": "Bloomberg.com",
+                "is_premium": true
+            },
+            {
+                "title": "Ero Copper faces extended Brazil mine shutdown - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xM0NkVEZpeGJkOEFnMTl6bHJHWVBrazJlZTVEeDI2ZWNER0tfbkZHZ09iOW9sT0hQVUItamRyMC0wNnplQzFSSGk3Z3dpVFlOUlAwdjRPVXF4SGlSZmlIR3NEd241R0RJanNHWWQzUm5NRk0wcTF4WHhB?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "ASX copper stocks: Major producers, developers, and explorers on the exchange - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxbjYyWS1pRTRCN0U1Y2ZfdGNITXA2Zl92ZHZMb1RoSkJ4bHhOcVR2N2c5eHBZaXI2ME5sQXFWYjFqR25PbHRlSXRyNlpycnhkYkE?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Copper rally misses ASX mining giants as tungsten stocks surge - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BMUlTQ194dUNSSy1DczRZUHZPekFUaXBIa3k2aUdZWHdQZTdkLUp6MDlOT1UzUjU2UzEzY0dJT2lUaWpsOVlTdFgwc290XzV1MXpuenNoMHhnSHZONjE4Qm5OYVFaTFF1alg3blZmVWxfVmRjX3c?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "AIC Mines extends Iris copper shoot 500m north - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ta1dVS2xWMlFfcXNTcmIyT0NYMDFpdkdiMWxLUV94RUh6RklpMF9PWHhUYzUtOUw3VXJfX1hwY3ZJdkVuNV85U045UHlDU2gybzBTMmpsUnJxUmVNT2x0WHZTTEVkZFlvZEFkT3gyVXVfUQ?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Copper at a crossroads: Near-term uncertainty, long-term opportunity - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4tQ0s0dnk3MDJrMEZuNmVBaFpfX0pVNTFBb3lVODV4X1BxREJfZENhYUZtU3ZFcGU3SHcwdDNFbHk1YllNaEl6MzROV0JrbXRTdWNlb1JQYw?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Discounted Russian copper concentrate wins share in China as total imports fall - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa284b2lvSFVsb0FuMEVlRVFWQzQyY3gxX3hhNDREYlZIcHV1ZExjOGRwNjFnVmk4RVNDaDd6SzNTRjRfZElfdHZDU2FXSS1xMW5QWGdvWHNkMW5LaEQtN1JDeVBrWEtsTkx5VnRzS3BMYksycFNLZ3BVRGpPVFZFdVN6WmNOcW1MclVreldVLTNTWGVab2RVbldveUg5U1RndlUyY0pBXy15cC0ya2E4Smx3?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Anglo CEO Rushes to Chile as Copper Mine Spill Crisis Deepens - Bloomberg.com",
+                "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYmxSWm1CUTJJUC1DTDVMbnl5YzY1S1o4eks1RHMyUFdhcFZFWUxVdXprNTQwM1NWVWUzZ25SblNvYjk2Y2lfa1JYcS00b21ubkYxUXNGTUljb1BPTUJYOUhWdGFMdUlqcEZJc3VkZmp5ZllkWlp0VDMyM0NpOTJLOGFGWDdFSnMxd2RUWnhzLUIyVWZjZ1c2QTlBekxuVWNlcTVqQkFoUFREd1paaFFXV3pR?oc=5",
+                "source": "Bloomberg.com",
+                "is_premium": true
+            },
+            {
+                "title": "Rio Tinto lifts McEwen Copper stake in $351.3 million deal - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5cllkVG9tWkh6Qkd6Z0hXTi1JRFdaTFQ4T2d1eUVoaF85SlJOSEdMcVpDQllrNjV2b21RVGVvLWwwcW5hVWdlVjVuUUlRak9SZk1HVGYyMWNaUFRlMlRTVzhIeS11ekY2Z0E?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Another copper mine shutdown adds to supply concerns - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVmZXLXQ1eWZOek9ObGlUOFdSLXBkaFJXaUdxWFIxOXYzU3d2dTAtV2dyeEkzSjFDSVFEcDZxS3kyZXZoOHdrb3l5N3d5TTdZR3IyLW9uVGRfbnA5LWdpcmNiX1dpTlk1TW9rd3FacnoxNndOb2VzaFBLeHh1YUZvSA?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Barrick invokes force majeure at Reko Diq in Pakistan - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYXZJY3Q0NXZ4VXZPT3dSZzF6QjlFdVJ0cFBzNmJTQllCLXBQaTFtRE84azBtLVRvTF9KQTNCdUFsdno5emJaWFZSUnNLa1NNeEtINmFjRnB6TjUwcHY1aFNVdWs2M2NmTkdSTFhlYTRyWThBemRLRFJqQ2haWk10MGFsaw?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Chile orders Los Bronces mine to prioritize contaminated-water emergency over copper production - Latin Times",
+                "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOTRqUm1pTVdaYUJIQzUwc2tjNTZva1hhTm5SVkxTT1FXbkNqdjRTbVViV0h1TnlNRThTWGxCU0NpaTVycDBWSGY3OEJkUTdielVmNjVwQlowT2toMDJyZS0tVDkwZFlUVTRpSGY0bm1Telp4dHFaS1h4THl5a1RtQzJKTTdjbms?oc=5",
+                "source": "Latin Times",
+                "is_premium": false
+            },
+            {
+                "title": "Chile\u2019s president seeks sanctions against copper mining company over polluting key river - AP News",
+                "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeUoycmhzSXZ4dm5kVV92MGNQZU5wcC1FUFVhWWE2SXhsTHR4OVVYd25WWTk0aEhyUHI2SklVb2JyNzhZaGgtUlJjSllQS1Nla1diWGp2aGRMSWFZWlM1UlpVbVltNFpGNDNoQUNrVXVmMzhLM2tnTWZLbWpUcXNhc0owZ0paSTFIUlA3SzY2RTFBdEtuMElmc3ZPMEtObFdiV080SmFISUlpQQ?oc=5",
+                "source": "AP News",
+                "is_premium": false
+            },
+            {
+                "title": "Congo approves stock market regulator ahead of planned 2027 launch - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYjYzenNvWV83X3p3V21Bcmh4d3VUaDYxZTBuRWhSMVhDU3JmbG9KbEV4OW5QRllzaEtSc3FhV1hFN0FHUlJEa09lUUdTMHktbmhuSEtnU2lhNDRKWFBKQ1RiTnRjWDJVTUp4T1JEZjkwV1dYMU1DN1ZGSTVnSkoxc1ZGd1lYY2U2alcxX2llX2FiT3UwN3pHSDFn?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Copper prices caught in tug of war between AI jitters and tight supply - Nikkei Asia",
+                "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNmRaN3RPaFZnb1lRNnRORTV6a3MxZjdIejNOS25fOEx3Mkg2ZHRZYjdLalV3V1k0Nno5X2hjX1M5Y1VGaTlhUVN6LXduOU9rQVpQcTc5WGlJS3ZXQ3ktNFdfZGtTWGRPTDY1MTdsVWl1b3gtb3lMMFo2Nm9vR1AyN2tBaGI3NEhWdkNoNF9qcHY2bDNjQ3M1NGVKQlo5eGhXX3p0M25oY2M0MmRRbjhydDJuZURiYXp2Vy05aDlISFA?oc=5",
+                "source": "Nikkei Asia",
+                "is_premium": false
+            },
+            {
+                "title": "Ero Copper faces extended Brazil mine shutdown - The Northern Miner",
+                "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOenM1S2lWQ25tRXM5QWo1SE5LMWJ0bFpmT1F1ejFaWFRfVVo4Y3NTRUdVamxoc2hRMUJxT3FKQ3k0WUM4NEVsRzQ4THJIU002OXY4MW0tY3dMRmFSVmdxb28ydUJPbDU1Yndmbno2MldUWW14bWNZQS1MQnBXT1ZuMEZCNWZFUko0X1FRUHJWb0VoVmxhNFY0aw?oc=5",
+                "source": "The Northern Miner",
+                "is_premium": false
+            },
+            {
+                "title": "McEwen Copper: Rio Tinto Increases Interest to 35.4% - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcmJFYldoQWpPWWZzZHlIUGhsekE5RGNMaTVES1BpR01SbWlzZVhBVmdyTEFveWhaMHAxc1VhdTMyU3k2b09hY08xVXhRN2xRU0EzWU1YT3F4eGc1UTRucGlLNy00U0RBa3JWN1hvUWZRZU5ob3Z6MXlhdk05dXNUTVZJR2h1VGR1Z0huVlhtcmdNdjY3R1lhNllNSEk4ZTA?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Bitterroot Resources Ltd. (TSXV:BTT) Plans to Resume Drilling at Michigan Nickel-Copper Project in Early 2027 - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMnk5c3NwdHFUc1RRUTNPZXlZaXhmQUttSmNMR1pEdFR3aWQxTUpNR3FJUFhVT3piaWRoT3B0c0tsZzZJX25pSFhpRTlIbnpYM2Nuc3RET3lVcWpNb3U2OE1DeEJYWHVQdDlyVW1ZdUNKeVZJY0wtWTJrRlZTWk9yZ283VDlzcUF0MW5NRjZSSDlEdzRTYWlsYjZHM19jWXc1djlyc2h3?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Ero Copper Corp. (TSX: ERO) Provides Update on Tucum\u00e3 Operation Remediation and Regulatory Engagement - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMWlObkhDM0EwNjZ0M1hkNVR1dzFtV3AxN3RmSVRFallzTkpiUXJlampPSXgtUEloc2tfdW5fZHNSUnJiSEVRMEp6NVUtTkpUZGF2OXkzcnNZbUdKc0NmajJtNUdSU3VPcy1fNGdpWDlVTk4yVENVRlVPMjYtNW5HQ3kyTVF6MkRSc3NPSHVKSGR6dw?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Anglo American shares fall amid Chilean copper mine pollution crisis; Imperial Brands rejects fourth takeover approach \u2013 business live - The Guardian",
+                "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZlVLUXc5Qi1MbkU5a25SMUowbExWTXU2WVloZG9YMDF2Tl9Ib2NqUjdRNFpvcXNPcmFsYm1LcGFBOW1DS2NUUzJfWDNVZlVrOWh6Xzc3aGZHd1BaaGtVYTRqOTl3UlVIcFEwY25RU19xdVBybUt3UnVwNjBYQklwV0N4TjVjU0s3dV92b3NyZFNOSUI0cUFESk91bVBzQV9sV3diaW1NTW9MMHp4Rk9ia2lKazBXWTdoNHp5RTRBUW1ydzNh?oc=5",
+                "source": "The Guardian",
+                "is_premium": true
+            }
+        ]
     }
 }
