@@ -36161,5 +36161,84 @@
                 "is_premium": true
             }
         ]
+    },
+    "2026-12-23": {
+        "price_usd": null,
+        "premium_count": 1,
+        "global_count": 12,
+        "articles": [
+            {
+                "title": "Industrial Metals Fall as Risk Appetite Sags in Wider Markets - Bloomberg.com",
+                "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNm1CbTFEYzNzbElFdF80eEtZc2JxeW44MWNiTmNkc1V5VFRZUE9ZVWdQVmxMdXdDWENGaHdMLTNvaGtoeHVIYmZKMDlHQlhRTTYyVjdpVnAzUzJscm9ZMzZkNDlDSVJfVThHTzZXNTNjVTB6anF5N2F2SkpMbTJRSWh6SVVmYlVmRHBIdFF4XzVGcDdoWDdhbFg4WjBGUGdsbGlYUDQ1T0ZKTTBTS2w0WDBCMmNBUQ?oc=5",
+                "source": "Bloomberg.com",
+                "is_premium": true
+            },
+            {
+                "title": "ASX copper stocks rally in countdown to Christmas - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fUEx0MTNRTzY4UzZMQ3k0NlNxTlQzWFRhRElYQ2F3dWZfNEJKQzlDOHE2MzJpZC0zUjJtcnVFeE90UlI5eUEwSHNiOXVVWC1uV2Fna2VsTzlLbzg3RVZQanVXTk1mSEppTndVS0swcFpoRlJNSnY1Vg?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Chinese-linked miners resume exports in DR Congo's $27.7 billion copper industry as US challenges Beijing's dominance - Business Insider Africa",
+                "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRVZNUHFUNmN6bHFmOF9nNmVxN2VMa29HLWlQMGdMaXhUODNSTmp4bVc4UWc2MkdKQ3RSNUlWank0cDhKWFRnZjJIZ3NYekZSLUx2N1otbnRGaV9YTmZLQW9tRDRVeVN4YVN6YWZtcVk0enFWNF9xM0FZU002UWFHMkZXS1lqcjRIMDhjNVRtaDZlNmZvR2RILTdZYjU3UXl5UkVfN0JKREhBYWQzZ1NzRFUyWnBFb3pqckFiWTJ3LXBReE14NWRvcTZBZThza3JlTjVaWV9YQQ?oc=5",
+                "source": "Business Insider Africa",
+                "is_premium": false
+            },
+            {
+                "title": "Lloyds Metals and Energy shares jump 6% on signing of term sheet for Panguna Copper-Gold Project - The Economic Times",
+                "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNNXUxNXNKbUtFWHVLazlnMnVZSkR5dWR6Z3hLYmg5NklMTDNvRVBKb0dCMS1fX3kzXy1sT29ibzFHVFRZQy1fZGJld2ZDcExuSFR1RjMteHd6cVAtNHVYam52M2MyS3hEWXRjMkRhMlBROEVqWGU1VUZuU3dQYkJGZEt3VGhsMEE5SVlEX3ZpVjN2RWdtYlZYYWxfXzlUU3p6VU5xUl9tSVB3VGh4Q3I1NFo0VHF0eGF4U3NjS0lucW1oRnJ4bDd6a09xNW01d3I0WW9sOGxIcGx2RFdVTjRLWGFnM29nU1lucEY2YndldGlpLWlzY1hDaFk5ZDUzUdIBgwJBVV95cUxNMm5SN1RVYnBJRjVxSVp3aVBpRmROSzZxVjVwR1NyQWNKS2loUVhVN2FmMVFWZHFHQXkzSDlCaXN4UVRwZTJoY01JSTNycm1fYXlHTmszRF9Ma1RaTHBiX0FQX3cwVnhkTVlubW90YUFocElDbkVDNXMwX19oSUUyWXM0MWxNOXM0dWEtN1FDSmxBTXEyR2RuN3VHRkdtbDFBUm5ZWU1McHozeHpoQVB5eXpYc1ZKRWdCUEhQcUM4Y0o4WnFkMGlRWWJZcDN5a2VHYnJMVW5HclJkOEswcWFsT05Nb29DcDlCdkVVODRDRmlRYUpDOG5HR0w5Z3oyQ0dOXzQw?oc=5",
+                "source": "The Economic Times",
+                "is_premium": false
+            },
+            {
+                "title": "3 Copper Stocks With Pricing Power as Supply Risks Hit the Market - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWg4N1JzZWp0Q0pGZzZMNG5hZk9jVGQtdTZuZm9oZ2lHa3RHVmJVd3Zsbkl1WjRpY3VlX0xKeVZoQThjOXp2UXQwak1DT0ZCSEs1bTU4bGZyVFFXYzJTcHk3SDc3Z1Y4SnllUWJwcmtEZ3JocmlEZEprMXJFT2lvb1IzbFpCZDVYWWNBUnZlTUY5a3lfWHBWR2VVZ0pyR1JB?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Copper Fundamentals Remain Mixed (HG1:COM) - Seeking Alpha",
+                "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxeUlYVzBRLW02WF9IWlhySVR2Z1V2VVd0eXZEdjZMcUJPb3JHS0JzaGJGRW1PSUdwLXo4UTFYMjhTR1Z1Q3ByX2tCeTRNSkFvbWU0bHFSNEY5YWFCVXdtWWpJMnZxX1pYZkNJRlk5ZWNRRk12OVBTTHJaaVEzdw?oc=5",
+                "source": "Seeking Alpha",
+                "is_premium": false
+            },
+            {
+                "title": "Arya Resources Ltd. (TSXV: RBZ) Reports Significant Copper-Gold Assays from Main Zone at Wedge Lake Property - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYXR5OU5DazdYVDJNbl9IYnB4a1NWS0g1aTJqbG1uVWpsYW9DdjVXMFc1WW1xaWhqQXAtMDVfR2dTejdEOUw0UmpZZEtqdENhVnAwczFlWkJvOEMwaUNwdUpsaUxQemtuWHRhZm9BbkZOOTBncGJZblplRDFGc1Z0ZFFUV0N1YVJIMFJpOXVSVkdwMHl3QVNjbU9JTmdoQQ?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Arya Resources Reports 4.37% Copper, 0.83 g/t Gold and 12.4 g/t Silver in Surface Sampling at Main Zone, Wedge Lake Project, Saskatchewan - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMlJTMkFsZzlXTG5ua04tOHVSNkdGUDZ6VzVReUxvR19DQ3lVT2JaTWhGbDR3OHFSQUJaWkVsMmotcVBGdk1CN1hNUEFEVmVXX0djUVdVREprcDBmTDlMVWs2N1k5V1ZLdEh1SDZmaTNEOW5rT3dHRWFPZ01UeHpyeEZuczZoRUVwcTMyeWg1dVduUjhOME9YZzVTYVpzZw?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Congo clears eight miners to resume copper shipments - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNkJjZnJLTmxycmJpZUdYMzMxRWRuT0ktakltM044bDhYcEdYSVBpdDc0QTluR3lSNjBOWkJoT0ZjN1JmTHpPRDdOVk5tRkRfRVJkSzA3UlozV0lkZzRoZ0VZYkphYlRzdzFzbS1aTXhoRkNWU1dPZVdpbUFFYVhBcFhR?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Colibri Resource Corporation (TSXV:CBI) Secures Conditional TSXV Acceptance for Mexican Copper-Molybdenum Project Acquisition - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR3BLUFdVcEV3cWVhbV9vb2JVNlRKQXMzVGNrS29jNmFmbkZqRER6dzFOMVY0T2Y5allPRVFKcnlzSDJrVm9uMGlTSzRvLWtZcHFXLVVEVlQ2bXpRRXB0eGNzdGxqT0lzQ1lwdHNBaFE2SEdmRVhlMVN5U2xoRDhNTGNxdzVleXowZlRVZHhFRkVTU1Y0UjhGUE1JaHFEd3NINW1kZ3ZLZnpEdw?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Climate risks could cut Chile copper projects value by 58% - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaW5wUVJHMF9YMzc2Wi1PaFdwcjhLbndRd3FCY2hZMzRybkN3R2Q1bElLd0c4aVJEYkRUMHNvWEduQXJpTlVjMEI0bHU1aDJfWE9nRmprY09Uellqb04xanBCTzFuSlkyWVNIamJlaE81ejY5Tm9mbkpqLVhGMnQwNjJ0VE1nbGs?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Anglo American\u2019s Chile Spill Is Bigger Than a 10-Day Shutdown - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ1JDbVVkWkhyc080TmZ0NzRnR3FMSUVVNVU4bXZBbTE5anBaNnRIbUdYaDRyNGFkcHo2dWxGdlBYQ2VObERPMmZla2Q0VlRwNVNrZFFUajdqc0MwXzRMaHhqUDgxVFpLZUZfQlR2UFBzeHJmeWRUZGxyWGg2YUlsMTFvRy1tUXF1cXJWY3NtOGI3blRiblRhdTM2S0gtcng4c1NaUm9R?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            }
+        ]
     }
 }
