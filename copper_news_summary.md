@@ -7,6 +7,22 @@ The copper market has been characterized by a **"Triple Threat"** of demand coll
 | Theme | Description |
 | :---
 
+## 🔄 Latest Updates (as of 2026-12-24 13:09)
+
+- **[The Chilean Mining Town Swallowed Up by Its Own Success - The New York Times](https://news.google.com/rss/articles/CBMihwFBVV95cUxNWHBQRDJBTEdJWXpRVTdyYVFZREE5bGVWY3hvZW9KZFBjeTZHN1Y0aTdnaTh2UVo0bXhYcS1xVWJQZzFRZzQzU2liNjluWVJZZUsxRTNSUmlTa0UwandGOXpZQmU1dmZ2aC1ueE5RbEFPRHJWckMzOXB1MTlYcmJFajY0cENteWs?oc=5)**
+  - *Source: The New York Times | Date: 2026-12-24 10:00*
+- **[Anglo Says Chile Copper Mine Will Be Halted for 15 More Days - Bloomberg.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxNVzRSM1loeUtxTXM5SHRKODhCcWtTRlVjZ2k2OXNjOXhTX293X3NJREdrenNZdFcySzVCZ1FGak81QW9Cd0RJeVp3X05kOThHWDR4ak9rY1ZrWTJMLTBxcVY2QzBlMVY0UWxBd292NV9QV09Ta2RZWnZMSE9FSnpwQmVYNmVaLTFmMFRfazR1b25UVWJmN05DbG9iVXk0c0FSWFBqVVRFNnhTSFkzZlFDYg?oc=5)**
+  - *Source: Bloomberg.com | Date: 2026-12-24 08:43*
+- **[Anglo American extends Los Bronces copper mine suspension for 15 days - Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxNRlBqY0VWeVB2R05mbUxNX1IzQTRITHlKenZwOEo5eGlYUGxlU1h5bFIwYTB1SWtva0FYdzFwQkw3cHV1Wm1HVEkzY0ZmdGhlUVA0bjN3N1VBcjE2MDlWenMwWUJ1a2QxY1J5Y25DWWlRYmNFRkViTkIwVTFULWRaNmlfSkpPUXFlRU1wclpxVHJNNDZjbHVBSlZfQVFxa0FQQkxiSTJ6dlhQVDJCQTg2TU5ZVG0tNjE4ZDFzbDNR?oc=5)**
+  - *Source: Reuters | Date: 2026-12-24 08:11*
+- **[US probed Susquehanna’s copper trades, closed case, document shows - Reuters](https://news.google.com/rss/articles/CBMitwFBVV95cUxQdTk5MUwweU9yVk5sVHBoYlA5eGtaNW5rcHZhM3RkMWNyTUcxOEp0elVINlhXTk1tMjV6WXpaQ2JTdldXM3hYUXRfbTBDR3BoZlh2alEtWVdHMkJpM1lQZjhZTDFCRkZ6WW1Hc1dEWDVRNHh5eUNjT3R0MXltUUhtUUpSa09YTU1LdnQ3OGRCcW9hNGFEMEp2MDk2NUU0dFh2dUI2clZUYUE4SF82UjFHWTB6b3FFNzQ?oc=5)**
+  - *Source: Reuters | Date: 2026-12-23 19:44*
+- **[Santiago governor says Anglo American should lose mining licence over toxic chemical spill - The Guardian](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXU2cml6LUxUdU5tRW5TdGZaeUR4NUNCYTZDTVREX0VNazVYZUZ0NzZvV3FQSHJqSUQ0N3RKYkJLWGxyeS1UZGF3Snp6V3N0UFZQRjdTNWRUaTJhdlo1ZUsza3EtNkx4ZFN6ZUY1U0ZLS0RPZzJ0UzQ4aHdJTGZYYWxfS01VUnNNSVVEZTZRVXR0VkJOU0RIOXJBdGx6VWxVeTNTcERjaU9fOUp5U2dEUw?oc=5)**
+  - *Source: The Guardian | Date: 2026-12-23 00:44*
+
+---
+
+
 ## 🔄 Latest Updates (as of 2026-12-23 13:01)
 
 - **[Industrial Metals Fall as Risk Appetite Sags in Wider Markets - Bloomberg.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxQNm1CbTFEYzNzbElFdF80eEtZc2JxeW44MWNiTmNkc1V5VFRZUE9ZVWdQVmxMdXdDWENGaHdMLTNvaGtoeHVIYmZKMDlHQlhRTTYyVjdpVnAzUzJscm9ZMzZkNDlDSVJfVThHTzZXNTNjVTB6anF5N2F2SkpMbTJRSWh6SVVmYlVmRHBIdFF4XzVGcDdoWDdhbFg4WjBGUGdsbGlYUDQ1T0ZKTTBTS2w0WDBCMmNBUQ?oc=5)**

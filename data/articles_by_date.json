@@ -36240,5 +36240,180 @@
                 "is_premium": false
             }
         ]
+    },
+    "2026-12-24": {
+        "price_usd": null,
+        "premium_count": 5,
+        "global_count": 28,
+        "articles": [
+            {
+                "title": "Giant Golden Triangle Gold-Copper Mine Clears Key BC Hurdle Again - Streetwise Reports",
+                "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdzM5eDc0bXdZTFZibmV6N294amcwdUVGcEhjS3FobmVqNVVRbzlnU1d3el9EM1BlQWpEckNJaUFuSzNIWG02VkpCcFJjTzRtdGpTeUszUUg3dFpBNDZiaGtROEwzeTBQMk9oMGJoQmtMX0g1cGU2M290d0otN01vbUlLVHZyUWIwZlZIUHdVeFc1MU9ubXpqbmpBNjZ2XzdiOXlIZ1NBVEptTjg4ZlRySW9QajVZTS1GQVZ0cjg0TE0?oc=5",
+                "source": "Streetwise Reports",
+                "is_premium": false
+            },
+            {
+                "title": "Anglo American extends suspension of Chilean copper mine - The Times",
+                "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa1l1eldieDU3U0laeXgyRGJwaUIxUlB3WW5YSFJfZnZzRmFOX0w3SjktNkotT1BDN2xFRzNHQXk2WkhmcFpub3ZTczlTaUdvSmY5VTNYUGV2UUc1Qm5BVm9ZT3F4Q21yNzdja01nMEhhaDZTdjM3T2Q1VHdYRnY0UnRQUjd6UDdvVnV4eUU1cFR6Z0UyX3BkNXlUVjNQalBxaktkWFlWaDUxRzFYSVM5RER2U3J1NlFxdGZyNzV4cU02T0xU?oc=5",
+                "source": "The Times",
+                "is_premium": false
+            },
+            {
+                "title": "Average global copper prices surge 35.6% as US stockpiles copper and African nation approves $258 million energy expansion - Business Insider Africa",
+                "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdS15OUg3Q19JbV82R2NsYXUwUHh5NldpemFjdUZISGRUcHZBaDBqc1lvRmxyQldMeUZMTVgwRE9qRWZ2RGJqSmJpTkVucVY0Wlc3d184VGNuWFBYdDRvRVJwMmFzUVhXSU8tcWZMcmZkNzRQM1puSWdZMFo0RjhOTEt1Sm1pMTFMUTRYVWJCblkza01FeURwMDJNSjlqMllmTGVBQmlHaUI5X2FjZkpCMFhVbEF6TVdYV1dYWUxETkdpZ2dHTHZLczlBUkxpUTJRWExaeg?oc=5",
+                "source": "Business Insider Africa",
+                "is_premium": false
+            },
+            {
+                "title": "The Chilean Mining Town Swallowed Up by Its Own Success - The New York Times",
+                "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWHBQRDJBTEdJWXpRVTdyYVFZREE5bGVWY3hvZW9KZFBjeTZHN1Y0aTdnaTh2UVo0bXhYcS1xVWJQZzFRZzQzU2liNjluWVJZZUsxRTNSUmlTa0UwandGOXpZQmU1dmZ2aC1ueE5RbEFPRHJWckMzOXB1MTlYcmJFajY0cENteWs?oc=5",
+                "source": "The New York Times",
+                "is_premium": true
+            },
+            {
+                "title": "Anglo Says Chile Copper Mine Will Be Halted for 15 More Days - Bloomberg.com",
+                "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVzRSM1loeUtxTXM5SHRKODhCcWtTRlVjZ2k2OXNjOXhTX293X3NJREdrenNZdFcySzVCZ1FGak81QW9Cd0RJeVp3X05kOThHWDR4ak9rY1ZrWTJMLTBxcVY2QzBlMVY0UWxBd292NV9QV09Ta2RZWnZMSE9FSnpwQmVYNmVaLTFmMFRfazR1b25UVWJmN05DbG9iVXk0c0FSWFBqVVRFNnhTSFkzZlFDYg?oc=5",
+                "source": "Bloomberg.com",
+                "is_premium": true
+            },
+            {
+                "title": "Anglo American extends Los Bronces copper mine suspension for 15 days - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRlBqY0VWeVB2R05mbUxNX1IzQTRITHlKenZwOEo5eGlYUGxlU1h5bFIwYTB1SWtva0FYdzFwQkw3cHV1Wm1HVEkzY0ZmdGhlUVA0bjN3N1VBcjE2MDlWenMwWUJ1a2QxY1J5Y25DWWlRYmNFRkViTkIwVTFULWRaNmlfSkpPUXFlRU1wclpxVHJNNDZjbHVBSlZfQVFxa0FQQkxiSTJ6dlhQVDJCQTg2TU5ZVG0tNjE4ZDFzbDNR?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "Gold price falls as US rate-hike bets persist despite soft inflation data - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSWVtLV9McUhvTGxSc2xiSWoteTJoOU1UZEE5Qmttb2hNTlh0SEFLdVV1Q3pEWHl5ZjZmN01Va1Q0UUpTNkI4SGhDSkZvNkkyYUI4V19qZ25jbC1Qd2xqcFpqVE5aY3l3Sksxa0hlZGkyYWF2UmZaSmROa0VzZVo0ZFFoTFJpNkVTUUFlRXctbHFkWVUwTHgzY29yUlZKeTQ0V2lj?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Copper rises as Chile orders mine closure, US-China trade truce extended - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSmdPYko5Ui00YTBRaGU0NjFDdXVXZ1dUekhWQlBLV3VkdktmdE1LVF9oNl82ODFNWEFJRlBDZ0ItR3FWRlhzRXI1SHI1THhzRnZyYkMxcVB1S2NoQkhiZThtUi1zWU1iWE4wMVktaUFpc2dCZktfbjR0RXBpSXU2bEl3R2VHMmcwSm1JOGxrRzdHdE1yb3d4WTl3?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Why electrification remains copper\u2019s biggest demand driver - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOekxfczRNWkRTRlFoek8yd242WmhsRnVVSTF6THQxOWVHNThPaWFBNkJRazB6OWNjWDRqcGVuX0tsNENxdGN1cDRya2wxNTRfRTZtTFBWVUtCZkUzbUdmZlMtdDJsbGJod0xBNjAwOG1FWXp5MFlUdTMwWkJ6YVdySGI3dFZxNXc?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Small Caps Watch: ASX small caps extend gains as copper funding and critical minerals drilling feature - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZEVDYmtSMno1bDBxUXFETmtNOG1yZHJfMGtnZ28ybFRyVWdlRE80QjlOX3BXSEktbFhBa0F2MWZKbUNRdE9kTDg1WHJSWDVTaElaQ1JLbEtVQXc2UzZ3blJXSG1hc29MREsySGpDQjRoNndzRlZ6TzNZZnk5M19MVDJXYldxa19JTmRrWGRUalp6RU1saVE?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Chile shuts down major copper mine amid environmental contamination crisis - Al Jazeera",
+                "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLUpTaG54RjU1SmRZTzE0YWF0bUI5WWd0NlAxTTRqdVUwOFpqWmo1cVM5cFdOZmNzRkF5SkNWNTNJQzlQUllRMFBMOXNTYmp1NUE1WE1fRWRBa2hKTWgwSFd0NHJoLTh0ZVhLU1JsOUVoak1iN1hEZ0hPSmxVeDBDM0NTNUpXWnhmNVcwTGRpa3VEX3p3QkRLM2Z6MHhjelVkTjZXX0llcE92R3o4bi1IeHZENVNGZE5fT3Yw0gHAAUFVX3lxTFBuQm1fMEtpaW5VRGtGakNyeGtKYjB2VDJZbGw4Ykg1WXd1TWZxY3cwUWxHMnZmRGtuSFltV3l6eU92emZhV1hhRFFKcmNqZVB2MmRxSlRPb2NTMF9nT1h4V1dRUXZBY1FyTzNmYm1zMm1YWTg1ZGtNSVJyZWZheWl0VGhwZE12bGkyMnFSaTlfX3pwa1lyYmZOQ1lOcEdyS1VieDN4U1ZBNFpfTjFjSmFPZmtVa1h2ckdoRENUWC1aYQ?oc=5",
+                "source": "Al Jazeera",
+                "is_premium": false
+            },
+            {
+                "title": "US probed Susquehanna\u2019s copper trades, closed case, document shows - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdTk5MUwweU9yVk5sVHBoYlA5eGtaNW5rcHZhM3RkMWNyTUcxOEp0elVINlhXTk1tMjV6WXpaQ2JTdldXM3hYUXRfbTBDR3BoZlh2alEtWVdHMkJpM1lQZjhZTDFCRkZ6WW1Hc1dEWDVRNHh5eUNjT3R0MXltUUhtUUpSa09YTU1LdnQ3OGRCcW9hNGFEMEp2MDk2NUU0dFh2dUI2clZUYUE4SF82UjFHWTB6b3FFNzQ?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "This Arizona Copper Mine Is Testing a Way Around Foreign Smelters - Streetwise Reports",
+                "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSEQzX01za085RDN0c0QxLURNQkJ4cnp2R3JHS29aTFpCOF8zNTV6NWRncE1MOVQ1T1JmcjFueEtubW1VdEw0QUhKM1J1Nm51SkF0c2thU1RlTXN6RVhseGRMSzcybFJpNXZCWHlNV1pGeUJKVVo3Z1VfaDdBREdOQWp6STIySUJKRzVaU0xfTzVaTW9zX0EwQ09TQzZpTVBaTlUzakI4TlduTi15dlQ4NWI3dmd4NmYxZ3lEZmVPd3Y?oc=5",
+                "source": "Streetwise Reports",
+                "is_premium": false
+            },
+            {
+                "title": "Gunnison Copper tops Johnson Camp\u2019s nameplate rate by 12% - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTDZYNDktWll5dTBJTjl0MHBGb29LWEc3c09iSE9GOEFIUnJ6R1B4MU5lSFNMZEEzSzJGc1ZnYkJCQTBpeFhUWXNLWWJndDgyUjlHR09YM2xXamJReUNSLVpWVzZETlFQZkxoQ3EzaVZkXzhBVDJRcVF2MkhZcS0xd1ZUZWw?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "What Does Rio Tinto Group (LSE:RIO) Gaining A 35.4% Copper Stake Change? - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZVBzOHVSZG9meFRsVHByMGlkbUtSMlo2N2kxb2R4dllpR2FQVExnSzFRR2dGV2ZDa2d6eS1STkFwNDB1OWU2V1p0cC1tTmNqSnVyWUpKTXljTUk1ZTVvOEZWSDJ6b0hHN2RwbHktUVpOZkFGOERkSmxxYkh0SGVTM2JpMk1Qa3ZBanI3SmtMSk80MzVRaWlCb2xn?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Gunnison Copper sets 2027 Arizona development targets - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMVhOdmRaVldRZGwzRDJteDhtWHNwcHFHZVJOanQxcE4wRnlZNjRDN2JtX2g5SE9uS1VKUVBwMUg0dTRtb2JwVGtROU96UDRVMkpNNFJZVmtIa2c3YmFPenQtMlRQLXlHMkZOSDM5N0IwMkpHOHFyVGdyc2tOMUlPc3dCRQ?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Why Copper Could Be 2027\u2019s Best-Performing Commodity - The Globe and Mail",
+                "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQTdHeXVZZm5HZVlRRTRSUGhCTnBlVHUydHBqcnhRVVJIUTBBc1MtVXY5Z05IOFhWTlRWNGMySXEwSEM1RmlyT1k4aVllMGxreHlualZsamxSVmw5U3JqeGFIY1EtZVZwN1h2UUhadC1JdXFXRWwwRUViY09FYzJhNGc0bDJCWVcwWXcycmdRZmhxOFktZWEySVJObHYwQWFiN0hVRFJ4UXF6em5LUzZwbVJBT3ZSckRlSUNLbGlZazB1WE5wSDJWNXFR?oc=5",
+                "source": "The Globe and Mail",
+                "is_premium": false
+            },
+            {
+                "title": "Why Copper Could Be 2027\u2019s Best-Performing Commodity - The Motley Fool",
+                "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU09MODdEX21lRENvUnFhWkd6czJNcC02QWNDMWtJOThWSm4yX0lTWV9IN3d3c18tb2toWktwVVhSS0wxTHI0SHNpSFpXQmFndVBRam5XZTNjUGY3VXI3b25oeWY0V1BOSDNjRUNrMThXaDhCM2xZUnJDeWprRTlkMU9mX2UxcTlIVHg2TUVnZGxMVHRfcTZMTUFTOA?oc=5",
+                "source": "The Motley Fool",
+                "is_premium": false
+            },
+            {
+                "title": "Latin American mining faces an execution test in 2027 - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQVhYc21xaUVHMjgzeldRQVRIYmZzbUdWeUhSWHNMRkpFTHBWYmhxbnBXakl3b3ZPRXFjanV5ZjFLZVUyTzh3S19hZHZyYWJsQXZEVGxSVkVwUUoyQkxwSDhFM21xNkEweUNMbmZQc1JiLXdKUGJsYXMtOElMZ2lrNEhoNA?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Element 29 Resources Inc. (TSXV: ECU) Reviews 2026 Achievements and Outlines Active 2027 Outlook for Peruvian Copper Projects - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSUJxd0V6SkZvdVNOWG5xNnhhMnoxdzh2aWxnMV9sdy10LUY0X3pPbXJhR1ByRHJQRWp4VmtJd2VER2t5M19HY2g3MUZMU3Q5WTlMVDl6SzAzRVItZGRYLTNKSFA0THh1TFQ4MHdXMnJNNWJBYWctVFowdnp1NHZxZlJ0VGttV3NBVDlLRnJiRUJta2s0SmlzYUFlWWFOaVZ1?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Gold price may hit $5,000, copper $15,000: What brokerages expect from commodities in 2027 - CNBC TV18",
+                "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSV9DWlJMZVcxZnN5Sk1EemdMYks1QUFocUZ1aTVDZV81MEo5UV80WDcyM3NhOVI2X0ZtZ1paZ0NlX3NfcFJuN2JTSVRtWHQ5dmM1TU5kRkVOWU55T0pDbmplRU1oVEFHSnlnd1N0RjRzc1BGeHdlMUFjN3NGME9tUWVZYjJhVVBSdXMzM01iOVhnSzFtcmxUNlhBQVNQbVNRYUlMd0hvcC1hZ2V6WHoyWGMxUDl3SmRBMlZUWXNPRmZyOHVDTk1INzktNDRIamxUMHVB0gHYAUFVX3lxTE42dUlDV2JPSm4wRkhyWk9nRkthOTVqcF9ORkt3dFlyeU5uS19VUkRJLThqMVh1MVpIaThUam9Yekl5ZV9RdTctOVVWYy1tVWtzU2tpNmcwNnd0ZlJSVWY4WFVWbzlDWHhDYjVQclhEaFYtNktXTmh4eTJzUU9FUEJJY1NLTmpRZ0NQa3ZXT2REXzdvdlFKWExtVm1zeXJmUlUtY0ZiTEQySWhFWk9KeWVDVHhJdXI1V25LdXk1UUQ4Ukd3d3Z6a21pbHhTOG5hcXhDeGVzY3gzNg?oc=5",
+                "source": "CNBC TV18",
+                "is_premium": false
+            },
+            {
+                "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill - The Guardian",
+                "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXU2cml6LUxUdU5tRW5TdGZaeUR4NUNCYTZDTVREX0VNazVYZUZ0NzZvV3FQSHJqSUQ0N3RKYkJLWGxyeS1UZGF3Snp6V3N0UFZQRjdTNWRUaTJhdlo1ZUsza3EtNkx4ZFN6ZUY1U0ZLS0RPZzJ0UzQ4aHdJTGZYYWxfS01VUnNNSVVEZTZRVXR0VkJOU0RIOXJBdGx6VWxVeTNTcERjaU9fOUp5U2dEUw?oc=5",
+                "source": "The Guardian",
+                "is_premium": true
+            },
+            {
+                "title": "INTERVIEW: EU copper recycling eyes bigger share as demand set to rise 35% by 2050 - S&P Global",
+                "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM2hCXzg4a1VydkFlb01VT05vaTY5MGdKVDlVemZxaHNYaFhEdzFSNlNMYkRrLTA3RTVOdFllX0FQWmIzOGFSRXZFd2h1c2w2alBhSGxFMk8zZHFkeHFOY19kejdvSFcwWnFKUHRXb1dyQVNGNXcxUm5Vc2NBSGVZZ0NKY0N4cGM5MzEwMzZIdUQzeEMyaEo1RGV6bW1SNldieXFYalplajE5cXNTa1BwdjdhcWx4ZzR4REVJNVN4Z3NnRmVORmhYdWZjczhmdzRWMDFNNFF5TUx5M19abjllUXpOZ1JaeDlSUkpN?oc=5",
+                "source": "S&P Global",
+                "is_premium": false
+            },
+            {
+                "title": "Chile files criminal complaint against Anglo American execs over copper mine spill (AAUKF:OTCMKTS) - Seeking Alpha",
+                "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVlBWR2JRM0M3NHotZWdRX1NXV0dUbVRNcmRXRmVVV3dNbnctd28ta0FnMDEtNVJRM0RyM3l6WTlEMnFfNUljVHRlZm8xeXBCLTNiSWRsUVc5OGRKaFhIcHRKYTN2eTduSEpsU0kyU0Q0Ql9mZzhJanNxSmVnZjN5NzFpYW5GdjFtbDlfd05SLTJQZk5xSXMtR2tIZjVZeWx1bXlRamNVUUxkdVJNS19xZXJYcEt0aG1NOHZtUg?oc=5",
+                "source": "Seeking Alpha",
+                "is_premium": false
+            },
+            {
+                "title": "Rio Tinto doubles McEwen Copper stake in $228 million deal - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOUtXcGFWUzhJODNIV2F0ZFZsdnViUXdnd1Z1T0hpcVlMazhMTTJNVFhZOXFhRVU3Q1c5SmQ0S19iUXdGUGFWTEVHQk11bVlSWEdfZHc4VEZwV0RveWEyaEZWM3pwczFXTjN1QXlUYzhjNHUxY1pJVVpYZ29lcWoyTkZpdm9UQnMz?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Lloyds Metals signs term sheet to revive Panguna copper-gold mine - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS280akMzNVlhUHJmelVnX29uWS0xWXBOeGh6eW9vakp4bHZZNDZRZ1kzNk5GV3FwZHJGSHU4SGd0RjZZVUt4U1NzV0R6eGxsS2pzWU9nM0ZlQVlCSkdXcGVHcllGUk1Ma2VPbkQ3VVFjbm5WNVAyUGlnMjBEZDBZT1I4UHk4WHVJMW5Jbl9WMmZkMU0?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "River contamination from Chile copper mine sparks environmental crisis - Latin America Reports",
+                "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1FUVHRaRXVzaVc1VWhNZFJhYTVRWFZJZnR3NkVmeS1uaHBUdmo2S2VtUml5R3EtYnBwdkw2dldnUVBzYzVnTWtSQTFvWnJXMVVtdXQyQUp0R1N1QlpfVmZBN3F4VkthdkR2MGZuSFJTLVVSblZfWHNuTlh2VGNNM2RNanRkVldNbWYwMlZhRWpZbzdDMS1kakYtNG9JRHFnblVhcnNQZW8tZU1sOFE?oc=5",
+                "source": "Latin America Reports",
+                "is_premium": false
+            },
+            {
+                "title": "Stellantis raises cash with $228 million sale of Argentina copper stake to Rio Tinto - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTE5NbkhLTDdnMVFNUDFZaUY2OVdxN3VVUXVGbDlDRVNfOHRjM1BwYjlmd1RzelUtTGJRc1BGWUJib1l0c0twSWYyWmFNQ1JaRXF6OEJqT0I4NU5PUkdkTTE3VC1Ja1ZFeFJsTXV5eHo3MUlUY3UzNFhEaEh6bExoMzB3Y1hkdTRjMVNDemNSS3QwQ3FvV216bjVNZTJ4T01KMVZYQTIzcw?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            }
+        ]
     }
 }
