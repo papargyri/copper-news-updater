@@ -7,6 +7,14 @@ The copper market has been characterized by a **"Triple Threat"** of demand coll
 | Theme | Description |
 | :---
 
+## 🔄 Latest Updates (as of 2026-12-26 12:20)
+
+- **[China dominates DR Congo mining despite US drive for share of spoils - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxOaEV4SF8xY0g4UXFVM2psekFCYlVmeHF1R20ya0dhT0g4WmVXVnc4eEUxT1NIVG4wMW9fMXdDUEo5LTdycmMxdmk0Z2N2OXhNLWEtNzJ0d1lSUHdueDJqWmFFVVQ4cW5tcC05UkJHMS1wWnFVeXFNMUxQZ0JfZ2E5WFJBeWU?oc=5)**
+  - *Source: Financial Times | Date: 2026-12-26 05:00*
+
+---
+
+
 ## 🔄 Latest Updates (as of 2026-12-24 13:09)
 
 - **[The Chilean Mining Town Swallowed Up by Its Own Success - The New York Times](https://news.google.com/rss/articles/CBMihwFBVV95cUxNWHBQRDJBTEdJWXpRVTdyYVFZREE5bGVWY3hvZW9KZFBjeTZHN1Y0aTdnaTh2UVo0bXhYcS1xVWJQZzFRZzQzU2liNjluWVJZZUsxRTNSUmlTa0UwandGOXpZQmU1dmZ2aC1ueE5RbEFPRHJWckMzOXB1MTlYcmJFajY0cENteWs?oc=5)**
