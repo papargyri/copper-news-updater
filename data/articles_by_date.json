@@ -36567,5 +36567,36 @@
                 "is_premium": false
             }
         ]
+    },
+    "2026-12-27": {
+        "price_usd": null,
+        "premium_count": 1,
+        "global_count": 4,
+        "articles": [
+            {
+                "title": "Teck Resources: More Copper Might Not Be Enough (NYSE:TECK) - Seeking Alpha",
+                "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTjVSS2VMLUVkWWFKNUd0SUsyZThqMGxvM3dncHlTLW5CVWs0Y1NPeGZRXzd6VGtOaTBGLUNGdjBkX19JeEJDdEVUZy1MU2pVMmtFNHRMaUw2ZHJrUG5JUUI2aEdfVVZ6UUlNRTZ6TlN3T1FDYkpmVjVYd0Q2NXh2Y1ZUSVN6aFJsNEFGTXk4RDg?oc=5",
+                "source": "Seeking Alpha",
+                "is_premium": false
+            },
+            {
+                "title": "Chilean court orders extension of shutdown at Anglo American's copper mine - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdkNLOUhCbzhYcFhVdEhxSW5kRFdrdmhtclN3Z1dab2lvei0ycE5uckpzZFI0cklwbVZMM2hDWXVreFI0aXBYeExQRFlqeXVKeElnMFc5cDdJNnY3SnJLeU16Um9icUxZd3NLWU4xcDhwbko0RXhkSi1qUnd2d0xzZ1dBWlNFT0J5WmI3bDY2VFBxc2Jhd1NmcmRlT2Zwa2RpaGZVc3k4Y3VibzZxR3c?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "From the 2026 vault: Underground gold and copper discoveries from Australia to Chile - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VdmVWdW85alBMNEIxOURkVERXcWZNYjhQNkhSa1FNeUhDZTd6WmFDWkxBNDAzdjRSVkZyN2haTmVyaTd6blJrbGF6V0lNSXVNTmh5bWxtMnBpcm4wX211T3VXWnd5WG9OdlAxVEgxUWJtQQ?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWlpPY2NjTjI1OXlKR0Rack5HWmVaUVhIajhkNWNabkQ1Ull3dmdQUnFFZTI3SHQxanExZ3dqaVR1amo3WkhDcWVUM0NVbGYtTEwwT19zWlF0TU9PNGpGYm01T2x3SHlsX29vUmcydnlUSW1KQjZuZEpqVDFUX2daRmV1NHRCNjhxQk5VZk9QcVQyTV9KYzFGcUFRbzJhWVNmS0NOaFJ3WEFBNUVpcVNrZ25hbUVfTlBDaGNuQ3k0dER3cDltbWZCT2FDMUxCZTg?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            }
+        ]
     }
 }
