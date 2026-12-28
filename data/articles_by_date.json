@@ -36598,5 +36598,72 @@
                 "is_premium": true
             }
         ]
+    },
+    "2026-12-28": {
+        "price_usd": null,
+        "premium_count": 2,
+        "global_count": 10,
+        "articles": [
+            {
+                "title": "China\u2019s November net gold imports via Hong Kong fall 17.8% m/m - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ2IydWtOUTZnd3d5TWM3QnVndXBRY1VpcV9JWlY5WTN2bEl3YkYxNGYwNWpveXc2ZnJSTDhOX1lFNFZkWW5VY3JRaFJvRjA5eGVzQTBCclV4VHVsUVdqa0hPY2VDbEE3dE1aVTJGLXFhZU1Xb0hWLTFUMERSR083RjlOT21uX182czlFVEYyVUttZw?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Will Southern Copper's Investment Plan Drive Production Growth? - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZEtTbjVJV1lIQTZCTy1jNmQtTVhKYVpocklJWnNKbFVMbmlBWllidHpFUzVYZzN4bVFiNlBQbDJhYWVRMEpYaXNoQjZ2UERmaHQ4eDJOZ0F1a2pTWE1HSVc2cUZ2YzVudHFKTjg3VDd2SFFyS1FXb3V2VW5oRnVBRUxqLXlWU0tpc3NGMlN3cUNqcmphRDRuLW9DWWtuZWtmS1M2Ql9GVmtZYVNx?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "US-based Virtus secures $475 million financing for Congo copper, cobalt mines - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY24xdjMxeDBvaDBFMmV3WGw5NkM0QklmM3JvbUZ4Z0FmXzR1UHNxTHJCNWUwUVlON0kxcHlkbHcxODdSelBhem5sYXRVLTZ0M19BT0RWY09jWjdfSHk5Qkw5RF93RzRCdzJLcXhaWU9nQUF2YjRBOUsyU2J5T3B2ZWhWLU04aklaOU1wbXZld1lOR0t1SUNpczVWOWRTdlJlYjB4cHU2SGFpaVVMQ015aTV6M3RpMVdobnJ3Uw?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "Copper Crunch Fears Reveal Where Metals And Mining Exposure Splits - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVlpxTkRzcTc5QTctaTlIRGt3TVJBR3hDZDNFTGpyR2cwM1N4SFI5SXJnRm9WVjVOcmNIdEZ4ZTRHeHpYQlVId3BQZ3Y4NE9ha3RjcFFqWENsR2h2ZEIyZDZRN2Q4NGpMcVZGblNTSE5Bem54ZFEtNkFZZ2lKaXdnZUFpQ3pYaU5RV0kwUWh2QmRkTHJGU1EyMkx3ODl2c1RTZG1IdA?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Ten sites exploring: 12 days of mining - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HeUZIM2tlOV85S0MybEdGYWNtX1k3ZWRxSUpGLUI4RU9YMjdVN0l3T2tHLWNfUHBRSFFkNEdzYmJMWG9RRl9vbUZBckZRenp2ZmJTZW9KUjVBTWJSWUVzeW1BMnVtNG1TcFVlMg?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Copper Recycling Stocks Tied To The Coming Supply Squeeze - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN3hqUE1kWVV6SVdfSTBZb3hhUWhwcnNNSzZtYVRSSmhLdmVRVTYtb25zYS00dFNYRDRhNEdlanVMQjZvYndwWExXbVo4eTBzMGVQN0NsTnYxaXpZUk9XZTg3LTY2QTgyQ3Bpb3hmbEVJajNSS3k3aFhlWElMSlJrRDdUeEY4SWR6Tk4yRWktdTVGTHlqaTZLRWZwdV8yaWx5YTU0UHpuRkM?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Chilean court orders extension of Anglo American mine shutdown - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORGN2TXg3bENJdUNTLWx0QmJ0QkdPOXd5YVNVZlNpN2xxdENfY3BZTHpPaHpnWEhBU054YTVUOG16T2lDN3I3RXZLbkFUUTRFSzd2b0FUcjctdG50QmF0SjdJN0dkdzVnV1RmRmxsTmNqQk5aTHN6VkZkeDd5Rk9mUUFhOFlMRVVQVEJPRVVB?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Some Japanese buyers negotiate sharply lower aluminum premium, sources say - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMW80dXhicjlDam5SQ011bFdhZ2hkUW9fdnhENXctWmNEV3JpWjZxMEZFbG5VaWFUTHZ5Nk1QSEVhSW5VajAtdjNRUi1VUlZfX2dEdjF6WEhKTEdNZXF4S0ZtanJqTWM4eV96RFRUc1ZwWmxKX0hmMUtodExtWUowMThEYzU3dU5lNUZ1Tm9jbDJvbVNFaUt1VlotYmFaMl9oNGxV?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Why a Copper Crunch Could Hit Harder Than the 1970s Oil Shocks - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcU9ULTdsZEVoUF9qNjZWMnpTYUpBQUJlNFZkY2dRZHNqdWdjdldSVmFFNjRNa3hWUnkyRHBnanZKVVk4S2lGRDUydXhxWnVwYm9XLUxuX3B3aGFYWXRZOXVDNXRyS1gtZVpCZXdwUTdiQ3EwNHhycEpvZ2drLTdQbkdmU0xublZZRjN6Y1ViVmlpYmp1LVFqTXJaT0hFQQ?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Chile to Review Anglo-Codelco Copper Deal After Mine Spills - Bloomberg.com",
+                "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ0FFamlzYWMzRjBXZ3FsUDJIbVlBUWhmblNKdmZGRl9NRnA5OFdvMXpmUXFMLVhHTHlPNFpJdVNNLXJZSXBfaHQ3S0QwbXBXRjhzM1FsRDE3MmlfbHdXWVZQa3ZyVFhhekRBYW5tNU9MTlJRbGgxcG56bDFUVjZzR2l3d01nYk45Z2t3MFVxZTZoY19vLUdlSDFPQVhfTFd5YWZRSnZuSC1lSFVSNGNj?oc=5",
+                "source": "Bloomberg.com",
+                "is_premium": true
+            }
+        ]
     }
 }
