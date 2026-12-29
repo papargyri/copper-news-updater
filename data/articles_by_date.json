@@ -36665,5 +36665,126 @@
                 "is_premium": true
             }
         ]
+    },
+    "2026-12-29": {
+        "price_usd": null,
+        "premium_count": 1,
+        "global_count": 19,
+        "articles": [
+            {
+                "title": "Join Gunnison Copper's Live Investor Webinar: Building a Leading U.S. Copper Production and Development Platform - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUy05ZjNOREtzV1FlZTlCRExkU1FCRXBjWG1RSXVNX1JaQ25tdV96eUdDdFd5cUJPSTJ0aWY5V2RYVy12elhIOUdveG85RFhxVnRYVWp4bF9kemxJU2FFd2hGYmg1UEVOUVlzb2hHWUw2Y0NaRVhNYmlELUpELW5WLUZsTURZeGNTQmE0V2pLN1FPRWZIbllBclZsUWplWE5tTkdoNXBuWGI?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Aluminum price hits 18-month low as squeeze fades, surplus looms - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQejVPazJZRGVNTndDcXdxaTdWTEVkY3paYURJQ3hEdkdkTTlkT0IzMUV4bW9oajdoRmlETGtWLTA5a1N5SHlZOHZXa0VvQWd3c19XQ0RPWDVkYmtYdkdiV3VOejZncVdmdXdTUlJxeEZuVC1OaFZfdUpYTnU4UWsxUG5QLWV5dWhqRTBmazd3WldfdlVzZXc?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "These 3 Mining Stocks Pay Dividends and One Is Selling Copper for Nearly 40% More Than a Year Ago - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc3ItZ09OYVB3OExwcTlQWEs0ZnBja3h4Q0p5X293SG9qUi1hN3hiSTctc1NVcUU5ZzJkT2lVbHdRR2wzdElmcEJIZllITFZUaWl1LXdna2lLcFVkYXZPaDhHUC1TdXZ5QjlLbmlDQXN6NTdJR25iODRVVUZ1c3VMeTF2VzE1djdCTWFnT2ZzWnlXRUhieHJKNnh3?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "WATCH: Thousands protest river pollution from Chile copper mine - The Manila Times",
+                "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWU1PWWZ2QmlDeXFrcDMtUi13T1BNU2pDNFpnQmtxaUF3SElFRi15Y0Q0Vk1pNVBTajlLeGtDOWl6TXBXWUxmd2VYaldFMUhPeEd1eWZrNE9HWGVGdkNHRHZrV0dHUTBPU0VXdnFVVldtMlVIeWE2aTRON1lSZ2xFSlhtdE9HaGVMSzdZY1d2MmxFR1JBX1g0V1JQUXMtRjdKMnNqcnhIV0NaN0xrTzZVdVRTNjl1cVHSAbwBQVVfeXFMUE95ejlaeDRpWjVmQ2RUQ2xKb0t1QUNRZnl2WF9reUhMeUd4djNqdjAyRGdiR3ltVEV2bGh6QXd6bW9rX2UxS3N2Q2t1NVVvV3NGWjZwUDFhUDhKckxpTEVLeHFSSjJhWlFmSTMwWGNPVDlVRjZZSVNqOUVtTVI3LXJzOEV3YndHVjlORkJyMXphTVZRczNVVzFPX1Jkb3ZsWkh1cU5YQVppYXNZcjdoV0xLSDdGd25HcUU2d0Y?oc=5",
+                "source": "The Manila Times",
+                "is_premium": false
+            },
+            {
+                "title": "US mining firm secures $475 million from British investor to expand copper and cobalt production in African nation long dominated by China - Business Insider Africa",
+                "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUnRza1pCZTRaUm5CQnF6Ry1rWVY1VnpOZWxGb0ZVajhSdklnWGVyVllwbjNqa0lXby1IdE9mQ0Z1aEJrZV93ZURnaWdoTUFSdWxNZ0xoaXFYMVU2b2d1UnhpYV9CbHdFbHR0aTZMX093QTJ4R1M3WTZJTmFPSmppLUJucmw4R1RlMGFsN2ZjQnU5dWQyMzRnQndZaklUTFA0Uk1PeDhlYXlISU1OYWs3VWpYQUhQZ1Fqa0UwVFpoN3dKQ2Q1YmJPQW9ndFZHdTJsQlg4Q2U5QQ?oc=5",
+                "source": "Business Insider Africa",
+                "is_premium": false
+            },
+            {
+                "title": "Falling copper prices, competition weigh on wires and cables stocks: Equirus - CNBC TV18",
+                "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNW05NnhSYTBxZE9RZTlBM0JiUkxYUWZZRGNldDRsT0JyUFRFLTVtXzZLSzdEV2VndTFzNThZcmRKNGJ3eUxEaHBSbURJbUU4c3FVb25DUDB1RmFZd2JtOHNyb0pHUnJNbW9wNVNSOU9tQ3piVUJuNlZMc2tEVTRJOWZsV1BQdlZ2Y1VrNS1jQnllYzNQRlhKYWo1ZEg0V0c1V0ZRR2R6c0VKOExZaWtaQnQ4V0hPMzM1RWpQV0dwZDlyMVHSAcgBQVVfeXFMT0tYQ1NCd1FOaVhEVGtoZS01aEh5QnBvVkgxZTN0Z2U4NW91SVg0RmVSdkVBbFY4eV9BVFF5T1F2Um8wZWI2ejFqakZHcUh5eFBDYWZWR1h0eFFELU1LN19lUUltcVRQZlBSbEdvbWctMW9lUjlCMW1aNUNDU3BSRlh4SHZMTkR0M2lpZTRmVmlNYmRpMGJkcVJ3T0p6SEtrYWlWN1JUM3R2QV9pX2JYVXdhVDZ2SEgwN0w2ZEIyOW5qTXY4anJERHU?oc=5",
+                "source": "CNBC TV18",
+                "is_premium": false
+            },
+            {
+                "title": "ACG Metals secures up to $150m from Mercuria in zinc supply deal - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQajdINFB1TGRfQWhWLXZuRVk3T05kM1V6NEg1VUl5anNvZmRQLWVLTUFYQWZ6N3k1X3hXLTA0MC0zb3hFZjZyS2kxNkxEVUlqSXNkVnUyRVJub01Ma0FRYnRWTVAxRWRmZXdWSER1Z1lpVGtfa1JqNnFrYVY1SlFnaTVkZnVVTDIxU0NkLTB0VTZfdElTRUdiTnEteDF4V2dpX3J6cA?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Gold, silver, copper, aluminium, precious metals hit multi-year lows. What\u2019s in store for 2027? - The Economic Times",
+                "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOd1cxRVoxN2RvMjlYSm5hQ3hhOWxmVm1DUFpjZjkxOHhSS2RsZGkxTEJ6V2hOWlVIczBHejN6eVU5Vk90dkJySHpaakxLY1g1TngxYk50VTlQNWdIOVJFbFB2aktZYUEwN0FHZ3lKZ1p0VWs4aUV2VDd6Q0RWNWNoRUdLbHRoRTk3Y2VSNmcySGlrMzZ5aUtubG0tVDJya2Z3c05nR2wwNUtHOW44eGlva0g1ZE9rNkJYUUg1NDVfU2k2RVJkUmFQY2ZQMFZoMTQzZDhPWERsQ1FneFN1TS04bzVtanBDeFoxZF9UM0laZ3VNUWVmOVVMQk55VdIBgAJBVV95cUxNSXBQU3RGSUpacmZ4bXRySDI4dnUySjU0dnRUdUdwRVM0OVFSQVdNS3UwaEI0LW1ITWl2SkNoRi1fbURtMDJNdW1vNG5UR1Rmc1dhUjZrN1QtQkxsUEV1Y1ZnZm9pUXN6VXo3bUJXSFgzNEstbThqd1AxR01XdmxOWWd2NjNRd29hbkkwQmFaWVNYemtOMzNvRTJad1B0WTNHQXBqXzlaWG1meVNiR0ZNSGZveUU5cTVQUENlOU5PR1ZjS3FMbHRWQ3ZUTE16M0prOGFvOWxwb05saWN2QTY5T18teUFBdHY2MDJKWWpLZm9pcm5aYjlNNnlSZVFzR0tV?oc=5",
+                "source": "The Economic Times",
+                "is_premium": false
+            },
+            {
+                "title": "Thousands protest river pollution from Chile copper mine - Kuwait Times",
+                "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYkRfUWU2NmItcl96SHo4WDZpOTlUcEg4al91UjVsMEhGUmpWSGFVa2VLaXNrNkxtMnNxYjJsMjBZeUNkT0Frd2tmdHZ0ZnlSYmV0a1gxalhJcWdITWdlRzNIWWpGVXVlNFUzX3Jnelc0MXhqTFhxSXJuVmdPdlpaRHN3Yll4ZWwxREhmbzZnZDJTdFdHQ2FFdHNyeGU3NXBHR0RR0gGnAUFVX3lxTE9jWEpSSU5UMG5wazNVQnJpYlc4RWlISXhSQ0lNTlBMUHdnZzlhaHYyUHJEc0Y5V3NNTF9EeEl0Uzd4VUxtVjVjZ1U0NldrY1NHYTl5SGtzNjByeThwQzBGTEsyeDVXNlByY2VJTTgtUzl3UjNoQnNwUUFCM3h5cUFyT1ZLX2QwVFBuR0FHTmJGdlpYa2c2NFFkTDFhVll6ZVhhZld5Rklj?oc=5",
+                "source": "Kuwait Times",
+                "is_premium": false
+            },
+            {
+                "title": "Copper Price Likely To Rise As A Fresh Outage Trims Supply - Forbes",
+                "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYnpaZEZmOXJaZ3ZhTmMxejhkUjRGcmxlOC0telNSbVBOUUJmTkphdmhCa25hQnNpOFFLOFI2Uk1CcHNrSWNhQWtPSmdVdGQ3NUhSZkFuMTdFeW1vZFhuckRuWjYzZTBpeVhjTURwNFNKMEp5aF8wM1VQVDZfOXJOQzRMX3VyOUtzSG1OTlVFZDRrUUQ0bGJvX1JZdzI0YS1JUFBRTktxOFNGcl9oSkZMdWtn?oc=5",
+                "source": "Forbes",
+                "is_premium": false
+            },
+            {
+                "title": "Virtus Minerals secures $729.7 million for Congo copper, cobalt mines - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTGVTdmtuR24waE9mMFQxUjZaNVNiR2ZEbUgxVVFKQ0NCdDZnVHBGS3hxY1dQWTFpVWtFUEF1UlQ2ZXJLa1BaYU9xLVk3SlBRdHdSdmQ1VTdrMGxUd2o3ZWpyd1ZGeW1nNjZScjBYOHNiTUtlLVlyY25pcV9yUThVVWh2QVhadnZqTW5wemc4MzYxRFlv?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "The big squeeze, train robberies and acid tests: Copper\u2019s most popular stories of 2026 - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TR3JiNnM1eHBVVUtQVkRuV2E1TmVBa0tINExTdmhaelJoOHJLUW9JN0pJcmlNVUVRUDhZNUNKQ0h2QUV0cEJLZWNVUm9hd0tZTjYxQlhCa1NqS01LS2ItN292Y3otX2xqWGV3M3ktVQ?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Toxic Water in Chile Lays Bare Copper Mining\u2019s Ecological Threat - Bloomberg.com",
+                "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjNlQUVhMkxmSmVDYnJvMzVkVjdUck9id09Nc1dTbGtQdTFnNGN3NFVTV1FwdUdiUThubERPVDFOdk5GcVk1dWxDbmF3cTVhVzN4RnpUdlk3aU9ZbkhKMTk0dnJhTFF3ZGhoZUJRdW5DTEljQ295QjdweDAtV25VS2c1QUN3SGtUYW0tUlkwMklKUUctMGs5NUVPQ0VrY3VVTFNGNzhKYnJvMGtTMGZXWUdZdUk0QQ?oc=5",
+                "source": "Bloomberg.com",
+                "is_premium": true
+            },
+            {
+                "title": "Anglo to keep Los Bronces copper mine shut until works meet Chile\u2019s approval - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT3ZNSm5CZGlKODNKYmNlQ1RtMjBCV2xxZUYxUUtJM3pfc1I2amdUSW05WFV5UzJkcTU2VGhrY3RXVFBKOU5hU1hVdTdrQnNoTHc2bWZieGJ0UXFUZGRrOHNyR2RfQTdtZVNWUEQ3OTNWUVMxMkZxVS1FaC1xdi1OTUVNc2NmdF9JWHlXYkNkOHAtNjQ?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Gold, Silver Or Copper For $100,000 In 2027? - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemdxZFV4a3BVdGE1QklscVNUVmpUTDVaY3R4ZW1ycUE2dktIWTFScDUzbmE0WjlxQWZSTjBZSVlNdEhGN1FzQVlTZHpiY3FpbmV0N0psbFI3RGpJN1J4UnM2WTY4WllZS2Zjdy1CSFZ0Qm1hVTg3RWs0QWdSUlI1eG80ZE81WjNaeXJST3ctQkItMjNIRDFyTE13MGI?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Anglo American\u2019s Copper Crisis Is Spilling Into 2027 - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT2xfcThQOGF1YU10amZJVTc2S2J5bUxsNm9TQVR6blJzOW13UkNMMkcxOGZBYmFXRnJGMlozNlNwTGdiMHVIQUxVTW4xMXQ4d2w5Z3AzX3U0aVE0eUZ0VlBvYmhTMGxMQW1IWVpXWXBzMk1TZlMwM3BTRWN4QWUySklyUlg0WUd5ZXNfR1NXTmFWME1HTl9wbkx5OEs0OXFad2VJWW52RFJ2Z0E?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Indonesia to charge new levy on some miners - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmeVI4ZnBWdmNsRXFFd1FKUDF0UEUxY3NCU0lVNzZKdWw3X2plWWtXZ29qT21MZWNCVmtESExiS1AyWHh2QUtqaTN4c0dZdFdWOVZ5U1huUGVySWdYdjRyWFNRb3hLMUZFNi02VmtNbG11VUx0cHhTaWJmVQ?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Chilean court orders extension of shutdown at Anglo American\u2019s copper mine - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVDZvWE5mc1cwMEdxaExzZTFNbW0zeURwNjVIMXJmd1pna3BBdENrQjc4VWt6dFJlcFc0NDY5MW1EdHRXd0RXM1lfUTNCUkhlN05DdERRc3BIVWtnUkwtX0VZUHdXZkdXOWl6Y01NN3V0bGtRa2d2LWxEdkZpQWJMQV92M2pjRi1rVGV0V3FFaFpTaFMxaUlXYVF1anZRcEFKb2Fr?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Chile to review Anglo-Codelco copper deal after mine spills - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTzQtbEZPZ0ktSkJNRkNEUWFnb2lDYnBhQ2FTcHBTN0hEVDlEUEhublctano5MG1zODFlcVQtU2gxSVZ3Q2hiZWg3eTd4QVdrZU01U3BpUjlqOXV5T2Q2cl9DemxYQUVBd3ppOVhsNXpBYmdKU09lY21fZl9rS3dScHNiSVJ1bTJyRUNScVBVcFU?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            }
+        ]
     }
 }
