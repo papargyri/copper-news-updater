@@ -36786,5 +36786,96 @@
                 "is_premium": false
             }
         ]
+    },
+    "2026-12-30": {
+        "price_usd": null,
+        "premium_count": 3,
+        "global_count": 14,
+        "articles": [
+            {
+                "title": "Gunnison Copper Publishes Year-End Letter to Shareholders - The Globe and Mail",
+                "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQVdSZGx0UktmWlVJZ0xUZUVsMnpxN3VwdFFhWVYyb0pJMGZhbnY5RkUwdjNqMENadXd2WDVCdUtDa3dhcXBwRXF3aUJKbzkyWVhzUXlCMjFSOWMtTDBtQjFFQzduem84aUpDeWxzZUpOR2tTcUpGcXVWeVQ2TGJWeDg3NE14dGQ3RzdBOFc1NTd2VFdmZFBOejRiaGRNLUgxRmZkdjVyb2dMTmR0bzZxeTNlRXA4QXhudUc4QzYtM2RwZXh0YzRwMnN6MTZPaG9HbHgzUg?oc=5",
+                "source": "The Globe and Mail",
+                "is_premium": false
+            },
+            {
+                "title": "Wild swings in metals markets leave traders bracing for turbulence ahead - Financial Times",
+                "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN0dydG41RDVpZjB4Zm9GSjR6Vml6UENoOHRIYXJMeWNNTkxWSUxyYWZkaVJ3dTZ3VnYteHIyblZmZ0kyZDluNHUtZnpGclItdnlCYnZLYzRXNXpOazFjd2VYNGlocVNqc1NHeEdHaEp4WlpGaGlCRHpGNVdxUUQyb3hzTTU?oc=5",
+                "source": "Financial Times",
+                "is_premium": true
+            },
+            {
+                "title": "Capstone Copper Shares Tumble Nearly 2% in Morning ASX Trade as Miner Sits 47% Below 52-Week Peak Level - International Business Times Australia",
+                "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSFRneElTQ25saXVUdHR1YUJHaDBMT2Q2bVhuRHFxZms5YkpDcmkzNG00Qm53dkgwV0lTSG9IQTRHajcxV2NGZDRuZWN4YkM2VVd4T2lRQUkyY1p4SXB3LXNtaEdjZXI1UG1kX1R6dVB1Xy1pNzRId2hUTkc5em90TU4yVmU?oc=5",
+                "source": "International Business Times Australia",
+                "is_premium": false
+            },
+            {
+                "title": "COMMENTARY: A year of thrills and spills leaves LME metals floored - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUERuSjM5dHdhNFdaV2ZlaE03NVZ1M0d5X3NOcG4yRkpFMmxvWk15MmRKeHdFVkFJRmJ2OUN4V0d0OUloVndXWGRKTmE2ZmMwRW10cnhKNy1MbE1jXzIyaFlxVVhCZnVtQUVIdVpFbjdNMldjXzg0ZzYzNnlnd0ZlSmFZTGZlVXFNUnhHV3FhU1RXNjgtVGZQS3k1TV9ObGZKZEY5LXNKWVNIbzhSR3ZoUGFDbkM?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "Phoenix Metals Corp. (TSX: PCA) Completes Acquisition to Expand Greenwood Copper Gold Project Land Position - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc0ZBY1RxR1c2VGo5Y0I2S1VxREpCU2ZuZXBYYmdQVWdmQkMzeGwwZ3k5b3dYYXpRUWRuaFY0VnZrVWUwb19LR2hncGxWNXk4SmZNYm1wWTEzRVFJd3Q0azJFY1dPa2s2OVY5MGtuTlR4YUh5d0owMWtzakVFWVNsYUJUWENxcHVoU0JXNkw1TzV4UEN4RGNTeV9pTzdTdw?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Southern Copper (SCCO) Registers a Bigger Fall Than the Market: Important Facts to Note - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQazB4bk9lTXBBNFJWdkdPN21uSVRmSGFyM0h6d1FpTTI0ZnFkUndUbTZnanIxbWJoYXF2WmZKQUFvcDFMLVAtUjR1LUhMZHoyZkx0MzNSWm13LVZISmRpUTJjY0gteFJRUkFRN0J2aE5MN3kwSlVZTVc1alhQeHB0aTZDMW1HNFRDb3pqNFJOcFRZQVpnRnI5SWZjc01QMEpZTFNyQg?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Absolutely Critical Resources Corp. (TSXV:ABC) Provides Massey Nickel/Copper Project Update and Announces AGM Details - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMkxwQ1M5eHNPSnZnR1dHSlNXbW9qSm9zSDFhbzFUekdaWXRwM1F0VzFGd08zVzhkc1AzOTRGNTYwbkZlMDRCWnpjZFlmUlVTSDFuaFJQTzg5RkxHNUNXRmd3WVB5VFpkY3c0aU4wM2JUbGRYd3BsOGNhMm5lRVZiS205NzF5ZkY3Vm8tT0Y3bUNXYTlSTnNYQnpqS0JOVnM0WUxBTW45aG5GX0dESlE?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Copper falls as US dollar stays high after Cuba strikes - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd0pQRjI2SkN3eW94aGFkeE96RXZOTXdoZnFVSGswdVNCN0tmYjh1cmdWYWFQU3BzNHkxXzlUVWp3d19zOWVnY1ZCYXVWRHprWWNJUDl2c1V3YWk3aGplYjRzbS1KZktwcXVIa3BrMlhKLXE3OE5CWHhGRWpDMjJpQU84czU?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Antofagasta files $384 million Los Volcanes copper drill plan - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON2xYUElpRlctQzZEcFdlYUlpbHRBM1NBcENJcC1ORURaenlZVVdNUTJQb2JERGdGcFptWW5ONm9FZzJod0h6R242bkxxbjFIVldUcFZnc29RZFFLRm5iX01UMENSWFhtNXdubGpBbnFTTXYxd1ZOLUhseW1pUlg1bjNJcWxQSVBndnM4?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Chile orders Anglo American to clear spill residue at Los Bronces mine - Al Jazeera",
+                "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMkxFbHJ0UVFHT2UxZlBleE9WMFBwaG5sZFAzU1dhcWxoazVQWXphMGZhRzdCa1BIZmkxS296VHl4Z3VVTGExdXg0SjVnMzBnakpNMGlERlBhQkZlZ3BlMDNGVVF0bVlPdHZrNEFrQjZwbkN2cm5QeVdsRjd0ZTRSWks2MXZRNjZGZXEtN1pJZm15X0JkVkQ0MnkwRGZOckhwR3FxaV9GNERVbWk2NWlrYVp3MXkxQdIBuwFBVV95cUxNREp0OUlKSVVwR0UwWElYQWxxeU9kOXVqRHFJeEI5c2tDSmJuMTR3NU9scGx3Nk1SX3gyOHB0dVpPeFpwZ0Vma1hBRGdpRm5nMk02YkxvREhrTWV3VXE5VTRZbXV3NjA3eHlHcUgxd1I0WktmV2wzR01mUHhZeVg2eTAxN1Rtd1UxR3lSMzFWNlBvM0k5SG9ncTlQaDRBTDZZUUo1a1pKY0lYdXhMY1VnN0syaUhEeXI0Tmc0?oc=5",
+                "source": "Al Jazeera",
+                "is_premium": false
+            },
+            {
+                "title": "2027 commodity outlook: Why gold, silver and copper could take different paths - CNBC TV18",
+                "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZGJyZ05RMW5wNjdsdTdGQWtXTlNYVnJfeHlpbXRvWXAwV2RxajlBam1jZjRIU1FodmRFXzZvSmVXNnBCMkVzb2pnS1RLcTU1dW5JWFU2QnBLRGR5UktYUjJXQ09hbnZybHUzWGhqYlMzZktwTVJZNkNUdVFnRmxsOWpUZFFvazlQTEcxNzBCLW0wdi14V1hNOU9BN1Y0YVhPRnFwZHBlUnZHQnp30gGyAUFVX3lxTE5SbGFJWkE2ZWFKM1V2bDZ0Y0ZzWnU3M2REXzdEWFhtR3FSWC0tWUpDbHlCMEhfS1lheVdlYW1MRkxvZW5uQVFLVkFRV3JEd21rcExVWk0yampJb2hZbFg5MmJmUGNVVVdxZXE4NlhJZld6dGdvbERDbzlyUWFaT3dJOG5tZy1mVVJtbXREem1iUFRwem5SdDIwanJIbVhPdTZvOVJlQTZMU2VBTmllMGZhR2c?oc=5",
+                "source": "CNBC TV18",
+                "is_premium": false
+            },
+            {
+                "title": "Digging deep: five things to watch in mining in 2027 - The Australian",
+                "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUjFaaVNQd2JUbXBPMklGbUEwRU5Wc2dFcjlkaUZFV2pENkdiUEFadWsyUDZYTXJNd1NLQXNMUzhZdWpRLWNzdG04ZlJadXk5Y3dCRUdxLUg3MmxmU3QxVUkyN0Fmc2hpMUlpejBWR0FIRll2UXkxX2RwWm5yNFZIbTl2ZWp3bUFRWmVxN3hxRW15OUxDMmxGTWFpVTFFX3pLVEpnS0trWmptVS1MVnRlVnZqWFoxT2ZNb1pIQ2JOOGNfWUdXM1JHOHVXU0dDejNfTEJsWldhMHExUGZLTVc2dE9RUkJhZGpMUXpMWHNYY2t4c1NMNGJhNFJ3?oc=5",
+                "source": "The Australian",
+                "is_premium": false
+            },
+            {
+                "title": "US Miner Virtus Gets $475 Million Loan for Congo Copper Projects - Bloomberg",
+                "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTGZUaFJWODJmWk04eGtQMUNNSXVqbWJpcW44Y0oxa0o0cWd4djJrMFRta0hENVl1bzNuZjBLZE9IUGJjakNZUnhCS2h3NnRqV0FWTTZma2RXdVA2bXgxTGVQNUtiUUpuTFNrOGl4RkMxZDd6LTBkU0o3WWVhZldXeEdzb0pxQjQ3Q0FDZ1BnX04wc0hNUmZhcGRPVGFaLUp1RHVmN21GeUFNeVBvbDhTenBqV1I?oc=5",
+                "source": "Bloomberg",
+                "is_premium": true
+            },
+            {
+                "title": "Copper Prices Face a 2027 Tariff Test as Million-Ton US Stockpile Starves China - NewsBreak: Local News & Alerts",
+                "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQVhjMGhjUnU4eVhzVlUtUk1PVzU4dUF4NmdsVVJrdU1sMy1ZQ0lxanp2cHdpSU9qUlB0QlRpSFE5ZUlFRHM5SmZwMWhiZVdWUjM5Ukljdjg5OWJzRlpnVlpGbk5fLXRNU3BNUHY1VTR0eDJNSnpqakNnODd0RG1qaGtGTDJ4Qzk3czR6cG5VdmJKRVdKdGNqVlVfclVnN2licjY5bXE2Z2FQdkVVTHoxMWRfejFnckJSaHR2NDhoMFE2S0dpel93Y18xUVRJb3hR?oc=5",
+                "source": "NewsBreak: Local News & Alerts",
+                "is_premium": false
+            }
+        ]
     }
 }

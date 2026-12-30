@@ -7,6 +7,18 @@ The copper market has been characterized by a **"Triple Threat"** of demand coll
 | Theme | Description |
 | :---
 
+## 🔄 Latest Updates (as of 2026-12-30 13:35)
+
+- **[Wild swings in metals markets leave traders bracing for turbulence ahead - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxNN0dydG41RDVpZjB4Zm9GSjR6Vml6UENoOHRIYXJMeWNNTkxWSUxyYWZkaVJ3dTZ3VnYteHIyblZmZ0kyZDluNHUtZnpGclItdnlCYnZLYzRXNXpOazFjd2VYNGlocVNqc1NHeEdHaEp4WlpGaGlCRHpGNVdxUUQyb3hzTTU?oc=5)**
+  - *Source: Financial Times | Date: 2026-12-30 05:01*
+- **[COMMENTARY: A year of thrills and spills leaves LME metals floored - Reuters](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUERuSjM5dHdhNFdaV2ZlaE03NVZ1M0d5X3NOcG4yRkpFMmxvWk15MmRKeHdFVkFJRmJ2OUN4V0d0OUloVndXWGRKTmE2ZmMwRW10cnhKNy1MbE1jXzIyaFlxVVhCZnVtQUVIdVpFbjdNMldjXzg0ZzYzNnlnd0ZlSmFZTGZlVXFNUnhHV3FhU1RXNjgtVGZQS3k1TV9ObGZKZEY5LXNKWVNIbzhSR3ZoUGFDbkM?oc=5)**
+  - *Source: Reuters | Date: 2026-12-29 23:18*
+- **[US Miner Virtus Gets $475 Million Loan for Congo Copper Projects - Bloomberg](https://news.google.com/rss/articles/CBMitAFBVV95cUxQTGZUaFJWODJmWk04eGtQMUNNSXVqbWJpcW44Y0oxa0o0cWd4djJrMFRta0hENVl1bzNuZjBLZE9IUGJjakNZUnhCS2h3NnRqV0FWTTZma2RXdVA2bXgxTGVQNUtiUUpuTFNrOGl4RkMxZDd6LTBkU0o3WWVhZldXeEdzb0pxQjQ3Q0FDZ1BnX04wc0hNUmZhcGRPVGFaLUp1RHVmN21GeUFNeVBvbDhTenBqV1I?oc=5)**
+  - *Source: Bloomberg | Date: 2026-12-28 17:22*
+
+---
+
+
 ## 🔄 Latest Updates (as of 2026-12-29 14:28)
 
 - **[Toxic Water in Chile Lays Bare Copper Mining’s Ecological Threat - Bloomberg.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjNlQUVhMkxmSmVDYnJvMzVkVjdUck9id09Nc1dTbGtQdTFnNGN3NFVTV1FwdUdiUThubERPVDFOdk5GcVk1dWxDbmF3cTVhVzN4RnpUdlk3aU9ZbkhKMTk0dnJhTFF3ZGhoZUJRdW5DTEljQ295QjdweDAtV25VS2c1QUN3SGtUYW0tUlkwMklKUUctMGs5NUVPQ0VrY3VVTFNGNzhKYnJvMGtTMGZXWUdZdUk0QQ?oc=5)**
