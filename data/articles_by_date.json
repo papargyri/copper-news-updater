@@ -36877,5 +36877,270 @@
                 "is_premium": false
             }
         ]
+    },
+    "2026-12-31": {
+        "price_usd": null,
+        "premium_count": 8,
+        "global_count": 43,
+        "articles": [
+            {
+                "title": "Which Funds With Metals And Mining Exposure Differ Most On Trump Copper Tariffs? - Yahoo Finance Singapore",
+                "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLTkwUU5iSGt3WGR2SG1feVFFV0hVNGxMRzA0Z1hXVDdhdnlPQkMxWDFBMWVWNnZDSEVYeDB4S2NaREpISm1PZUdhSUNJR21MWlZmWEdZcFRiSFJ0SFlFSGlkcnRMcTR0c3k3b1VKVnVmbHdNNkZFSFZWN2VIam52cHFtbDBVU0xfMjVNNA?oc=5",
+                "source": "Yahoo Finance Singapore",
+                "is_premium": false
+            },
+            {
+                "title": "Canadian Stock Market Today: TSX Futures Dip On Rising Yields And Copper Tariff Shock - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTNDbmJhdEtvRXdtWnBvcGVwSnVDNnBiSlRUdXlWNWV2OG80VWxyMWZjTVJoZ0s5dmRDT2F6TWZsRFVaZExLUXZhTk1BTVdkSk5XVkMyTktqbGJXMV9xd2lBRnd5OTFRa0lrUEpTWjM2RWswdGhUcW9EWW4xVXJDUjJCTEZDRjZjUE9qekZyRkJQQW5ha3hEMXp4RlM?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Trump shocks markets with new copper tariffs, causing prices to surge - NBC News",
+                "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5",
+                "source": "NBC News",
+                "is_premium": false
+            },
+            {
+                "title": "Trump hits refined copper imports with 15% tariff - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "Copper prices surge as Trump puts 15% tariff on refined product - CNBC",
+                "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyblBzTS1ycnBSUHFMZ3g4aXBLS2NySU4xeW4xbHZMOGtaSW5DUk1OdkVUeGZINzVPN1hta0NYbm45Z3lqUDdWX2kxQ3g4UFBSeUNzOG9UVWRsUkt5Rnoyam5CSkhjM1ZaNVdVeDVxaWLSAXZBVV95cUxOWmdpdXdCZmVCZUJSam1wRWhyam84U3N3eDNxT0plbG9qZmwzRTZScTFxWHN3dENEX2hzTXdKSy1SLTdTMUVwaWJKY2MwMFhVWmNUQWI0anhjWFY4eHJIekhYY2dpcndwUjhGM3N4Zko5OXBFOFZR?oc=5",
+                "source": "CNBC",
+                "is_premium": false
+            },
+            {
+                "title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears - Bloomberg",
+                "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5",
+                "source": "Bloomberg",
+                "is_premium": true
+            },
+            {
+                "title": "Trump\u2019s Tariff Flipped Copper\u2019s Whole Year in One Night - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYVlESm1TODV3dW1UU1dnZ2RCS3dFbDFoa1JSS2E3azFJNlEtQmJuM2IzUm1CQ0VRdVdGRGJyeGdpWDR1VkwxdGoyckZvSlFna184enJVSHZNRU9aSDNaYVBaNmtUTi1sbVd4cUNYSmVqcGFkYUdBeHB5TUhfWkU3WjBOaVNXSjNjZHZmRWpLTG9xZTFNUEs1dXBwUE1IeDRsM1k2VEhB?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - BOE Report",
+                "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVjR6TXo1S0phbEdXX1AzTTF1dDUybTJyNElyUG51VGY4dlFvNTg1S2tuSEIyOVF6S0p1VjQ4NzlqT3B6TlFpZ194QVgwX2lGYUFLYzREU2lLOUlhYkxsY2g5WDhMV2l5Tmg5UzlER19lakEtajR0VnFEZkxHeUdEN1Ffbk5SbGYxSjVZd01DclpKcGVHZnpGTUhNNk5Bd0lVenEtVlBNUnVjWXZ5RktSWGlTUXfSAboBQVVfeXFMUFJMQllSbUJsWXBnWjJPSUVmUGFZaHVpaEt6MXVQS0ZvbElSckMyV1c3QkNIZ05LWWpTZXkycWRGU1NBLThKbnFKZTdaOWNOY3NuQTdIMVFVT2xOTW1PZUlPdjBBYkYteVBxY1FVdXN1OUV3ZlVIRXhXZWU2dFRjMmZOZXpKU2p1YnJvVFp0WURyWmtFZnN0MHMycmJmNkFCMzJPVjZ6MUdjMDJoak1fanNNNkdNeDNHamVn?oc=5",
+                "source": "BOE Report",
+                "is_premium": false
+            },
+            {
+                "title": "US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks - NewsBreak: Local News & Alerts",
+                "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVnhUUUp1a1dTQ2pBV2hLWmhXQmRZekg3ZHpGRmMwRzFwa1FPaUc0Nk9OelQ3U19zRzBXdWhQQU5vbVZMMXZwRFBRMDZwMUo0Q1ppWW1DNWNvenFmN0RZVUlCbWRJLTJ0b2dRTUdsdmV3S1piWlBlOU1TNURZSlRGWDhKVHhSU280aXZKN0ExSGpnOWstZFpORV9SOXFUM2hURjJjZTVVZjZPd0ZWM0lHNW5QZGxDSXVpNnVIN0p5QVRSeXY4cG40WDlIU1N6VC11REZUdlpzdw?oc=5",
+                "source": "NewsBreak: Local News & Alerts",
+                "is_premium": false
+            },
+            {
+                "title": "Premarket: Wall Street set for weakest year since 2022 as AI jitters, rate hikes dent appetite - The Globe and Mail",
+                "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOblE4dTYtTy1Xbk1scWJFMlZQMlVhVmFtaEZlbTE2QWFjanJvYWlySVBQdEh2U2ZvdGdrbGJzc1E0dDEtbnhrM0JfV1VDeTV6SnN5TG56aFNUWENPSlR1bUdKU1h6U1lKYmdaTjltTzVsQUN5MzJXRWQ4SzdfeGFMYUtFdVQwRTI1WWlPd3ptX0RyWDhFcWJsc1o1WFA4V1dGWDU4cmRTYXhmLXdFYmFWdXdsTmhXYWJ0SnB6bzhlNHIzZmVvanhLVzhiUHpWNi05UGlJRXVYX2RRQS1zcl9NRjZhVU8yQQ?oc=5",
+                "source": "The Globe and Mail",
+                "is_premium": false
+            },
+            {
+                "title": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Euronext Markets: Real-time Stock Market Data | live",
+                "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLUtZX1RtVDRxNTZMODcyek1LaVh0el9nTGNnTGtadDFyQXNSVEdKa043REhsY2treVIybjJEY3BpRXl6RllneDduSEh2aEdGSExJNHFESG1fQTR3RU95RW1aUVBZYzFqampicllnaThYRVIzSzF4UXdpUUlEU2ZRajRPdUZpTkdmSXo0clFtX2Y5TFNGRU92NFRqcEJKanBKUXQ5WVFpOTJsRm9XQTA5OWZxSzlFT2pSSzZzTlp3?oc=5",
+                "source": "Euronext Markets: Real-time Stock Market Data | live",
+                "is_premium": false
+            },
+            {
+                "title": "Commodity outlook: How are gold, silver, copper, others metals placed after hitting decadal lows this year - The Economic Times",
+                "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOblhmeG0tc3FNbkJ4UExzRFpZSjlfa2t0RWRQOUpvRmlkVUV3ZWRwUFlMUW9zV2hZMDNPeU1zVmdBUmtmMkVNWFNXUTdjQkVxOVdhbjhHb0R4ckNjX0U1Rjc5cldLdGZuX2FuREFzd2VvUWdSNWRtajRsdWprUS1lVEx3ZmduSWFhVU1ubXpVQUtKRENLdVB4OEQzOFoxa3ZhMVdFeGYxLTJBcC1mYWNqS0l6aWVvWHgyTWNwU2FZSnZZY1c5eTlQM2ZMNHVhVjJubGd6bm1fbmlNeGxoTEtJazA2a3ltYmd3WlVaWG12UWN6ZEtMQVduQ05helNGc3NkRjZ5UFFsbm5WQXN5ZGfSAZMCQVVfeXFMTVJBYlRsa0pIRmZSa3NXNjRvaGxndHFPd0l1RmpyU3lFMkpVdnNLNU0xUmdqRVFHSXNYSDRVNEllTE9wNTRNZExoWGJmbHR5YmdZVGpDOVphRmhUQlNvcmxsc3FQWjM5UlJoN0V1ZUFXMXdxY1Z4bE15azVVNFlkTFAwWFFzMDBtekJNSnYtRG1xYTVUUEh2VVdIbXZCVWkzX2NwN2tVZU4tUjNIc1RUZGJoSFdYYkxwOEl1bXdDOTViOEtPRHVJenJHaHlnRFFYc0REdDc0eThGNW85UWpySkItSHdIS0N2NXB1akxZUi1tT1hOMmxVQ2hVTURPOFVXRVQtUUNLUEh5QWhaUy1WblJfU3M?oc=5",
+                "source": "The Economic Times",
+                "is_premium": false
+            },
+            {
+                "title": "Trump imposes 15% tariff on refined copper imports from 1 January - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbTQ5VHpaeGhKMERnSHJuRklUY0ZocE5OaWdINlBTTU1Vdng4bGJqNFFSMlZJY0lNckhZV01EZVNZTlVlS1NqSXlHNFlUN2xzcGNkNkNyVzYydGFqc3hkWlN5ajk5MFlkLTExejJzZW9qak5oQjdyYnV5T0p3Qnk4amVXVmp5YlB0V05Zb0RXb0E?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Copper surges over 9% as Trump imposes US import tariffs - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWI2bmhERVc5dTB0emcyc096VndFNjhiQnJTaVpRdzQxQ2Z5c0pqVnhnZEVaZC1qQ182c2JmVjZFYzc0YXpqYW1mNUNLUjY3enN0NEhSOTIzQlBjT0FjR0xyNk9JRzFzajB1d2U5TzFWWDBwNFU5ZmZGUnJXTnYwaDZ5UXQ?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "R.I.P. Santa Rally, killed by drama from Washington in the form of copper tariffs, war, and hawks at the Fed - Fortune",
+                "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYWtsM3g2OTJSYklYZmdjRV9pZm1NQWJrbHNGLVExYXRiSWtJR25jdGlTdTRSY24xSUx5dzBURVNTTllSb1RQZTRnZHFRWHpZNTF1cmE5N2dHSmo3MjBEb08yY0JSNXE5ZS1vLThvQzdBY2Q1V045dmV4Q3B2eG5hcHdSekNSY3o2U2ZJeVBpZFhnVEw3a1RmSGpRNEloXzB2ZEJvNA?oc=5",
+                "source": "Fortune",
+                "is_premium": false
+            },
+            {
+                "title": "US copper tariff hike to have minimal impact on India as exports to American market remain negligible: GTR - The Economic Times",
+                "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQUlNzVmZDRUItbHhXVzRkMGhVVWd1X2c2WEdpTUdwbnRFYzdtRGF5czhSYXhaRTJINGYwT25oM3JOcG5FTkRFTnpDdmI5cUpQc2NXbGpsdnplTWpMcGVCdDcyZHliamJ0SE96aTZmMGdZeEx2QnRSOGFyOWZ3U2xQQnZib3pkOVpVbEZRRmJqa2ItMXhBd2JlMUhZODRLM0VyY3MzdlREV3FySHpLSjBmWkpwWDlKMExMZzBrMEZlQmRSR2lEVWNSb3h2Q1pYLXY2YTBldXBwTDdTRzlkWURoWG9Pa0F4MGVVQlR2c0Q3TjU0Mk1wUXdEZlhnRGhxcDBzdkh1Y3c2aUxhLXNNZkhBSzVwYTc0VFNvT1Ruc29HZG9uckpu0gGqAkFVX3lxTE5NeTUzbG5VWkE0bVQwcGNIU0ZrdFd2RmkxbkJIZFU2ajIyLUF0eGpfMVNrMnZGN2xnTHRYN2RuWUx5M3AtcDFjUUlQVzA1NHZTS2FzSV9uQlBhSG5ibllYSnlURlZRMmlZLTJEWkMyV3dRbVJ6Vzg1OEJZUlg5SDY4T2RlLWZTTk1YcHdVQ1V1bzNfemdRZ2t5MDF0NlBpcXJ6cDBWdXhvZkI1Q0xRVHUzVDU1dUJYTWR6U2plbDRVSUVXZE5Hckl4XzU4SmlVMEEwel8xeWNnS0hqUlZvQXVYSDVuRjhSbEpWOFJOYmcxa25nTzhFcDJBanpwYlhCTy1PSzF1WW9oMEFVWGFzTW9BNk9oSXo3YUFqUGx0MlhGUkVEUnRfM0k5WGc?oc=5",
+                "source": "The Economic Times",
+                "is_premium": false
+            },
+            {
+                "title": "Trump hits refined copper imports with 15% tariff - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSkp3dUg2NkpMbjFiY1JtbUhpUEh6SWpYMG10TTd1N0R4bTQtQ19iVmdILXZ0dDF0b2xjYi1nd1hKR002eGMyMC1SNVRNSFBtbkpwMFV2bXU0TjBVS1VCcEdnZmRpU25mLVQydHNnbUN4MkdoWE5DSkI2Q182cTVPaTNQNHIwVzd2UzVnYjJQM3hYd3JBaUszaW04OUxaaGZFMk1R?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Mining shares rally as Trump\u2019s copper tariffs send prices rising - The Independent",
+                "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcnAwbzRnNXczbDFRVXFXaVlXWkhVdzk4UlVCSC1tajhwSXIzS3cyMThSYU1fZUFZbzRRNzhubk9GdmV1cHZicUMzZ1J3SkZ0MU1ZWVptUlF3ejA0WHJTQVNxYzllVFFGUHdxRktwZ3ZVMTlkdU4tb09zLXAzU0V5eHdaUnQ2NU5aQkxUS2swbEhUclRRQzVZVHRJM3ZrejZuQUxYV1FNVkQ?oc=5",
+                "source": "The Independent",
+                "is_premium": false
+            },
+            {
+                "title": "Copper futures jump nearly 10% as miners rally on tariff outlook (HG1:COM) - Seeking Alpha",
+                "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT0ZJQWVRMElreHdxZWVWelgtVU9rdGZ1SGJES3JHRU9KeUVZdk1ZVWh2LXctaFlmajlSU0JJcl9RbHRVMmZ1OTZZTHVYZjVGNVVvU0JaTVpnQjZKbTlGaUpVSE5NWTE4clJQMDNNeDd2LTU5eFVvODRUUnAxekZGY2VzSmFkbzhBX1g2Zy1lekp0ekNFY3RrVUNqWHZsTkxqellUMVY3ZXN4UTZk?oc=5",
+                "source": "Seeking Alpha",
+                "is_premium": false
+            },
+            {
+                "title": "Copper miners rise as Trump announces tariffs on refined copper imports - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "Copper prices surge worldwide as Trump imposes 15% import tariff, raising fears of supply shortages - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSkNsNzZ1RzZZZVpQSDlVVk85S3FXemVGdjZTaHJYcEtPQkJRalB6eVY2cmlwUFgyZXNsM00tX1lDRmU1ZnkwT2paSl9EYWdSbjJBMUQ1VzNfcUhtUDVxd3NCWW52SlpaSFFHLXVRV3lFVFN2UldybUN0Mk5pMHRISWk3OGtOdkdOblVtbGRMTl9ZYXN1MEdyeVpDeG5JU3VhUEdodjh1Yi0?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Copper prices may stay above $12,000 in 2027 as US tariffs reshape market outlook: 360 ONE - CNBC TV18",
+                "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObnhaOHdoRnhNT2VYZDNMNk9hRlVWUlAtb2h0aDd4MlcwdDhtRllfRkZOLXp5TVJmTXJuMFhuUmhiT0p5dzlYOTJuSTE0TXB5aVRuSThGalh5bXU5dlg0bEVnaDBMRmNPb0VSWmxGNElNWWpZOVZpOF8wTTRmOXpzTlgwYTRxUGROZWlLMDMza2RoQUp5a3QzcFJubFJHYkUzRWNmbGgzbXA3MTF6SXFtYzBLNmpMeWY0bXRUXzQyRVFkU1pG0gHKAUFVX3lxTE9YeGM3WFpNY1V5Z05WX05nV2RVNEhaVm9iU1dkWjZCLVEwemY2Nk9iMGFrYTFsOXlUZkdFdDg5aTE3bEViT3RUZnFrcE1ZaExOek5UdmpuclhQX2xaelpHdFVQeTNHQVhXQXZVTXNVM1RPZ1JnTG9uYWRYQjdIRVl4WUg3c0dxNVlma0tXQ0RxM2ZGeEJSSWYzQnpMV0NvbEdnZ2JIOWdFQnNESy13YllUVEZlWTczT2g1dWpGdnNMV3ZhQUlpNFZIekE?oc=5",
+                "source": "CNBC TV18",
+                "is_premium": false
+            },
+            {
+                "title": "Copper prices are surging. Here are the winners and losers from Trump\u2019s latest tariff action. - MarketWatch",
+                "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnlMVE1ZQTRXbWlmYldZeG9iR1JJZDZLNVlib1lpdmVxcnlwdmlWb1JSUUFPaGQ3bmNNcVo1V0o4ZExrWHo2aEZRZk5rWVl2ZnNZdUtJQTF5XzdVVUUtQjdJRXMyVms3aFNMUkdISWNhZ2J0VER0YUQyd3J2RXgwcnoxdFNGbmdzcS03aTloVnQwbjQ4Y3NuNTZKcEk3WGZWM243UUdfbF9UYllOQXZjRmZqT1lGQUJXQmZURXJtczNwVnoxRWptTXozLV9uUQ?oc=5",
+                "source": "MarketWatch",
+                "is_premium": false
+            },
+            {
+                "title": "Reaction to US imposing import tariffs on refined copper - Reuters",
+                "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXZ1OV8tQXdCVlppMldZTXpOc2UwQWFWMnI3TlcwWEhTOE9pRXpTWWNMa1hhWlJSaUJNT2Jtd0VFY1VLbXE1QUpvaTlQWG1pc0RLQXNYeGRUX1pQa193RlI5VEZaUThDeDV0QlhxUElKUzRMYVo4a2xRQnZ0d3lVOUdFSUtBZkZ4ak5EUUFKMnk5V3NFdUZhOWwtRGpURURSMUJv?oc=5",
+                "source": "Reuters",
+                "is_premium": true
+            },
+            {
+                "title": "Trump slaps 15% tariff on refined copper in shock \u2018New Year\u2019s Eve ambush\u2019 - The Independent",
+                "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcmZXamNsSjUtblpjOEJnYmNYVVV1Z1hkekoyMm5TUDVScFRZWVpWZXI4OVdTLUhEby1FRUxKSWxQUFJzTmNweFBRTzd0bjNSNXR4NlU2R21QenJuOWpQUTZhMUNYOEVzQXVrbzMtb2cwbGNpdk1NOGV3UUt1TmVGY0xFbTEtd296OEJoLWdHemVGTi1JNlhqMkxDVF9Fc2dqY2RvdEU5c2ZLM2VycldrSA?oc=5",
+                "source": "The Independent",
+                "is_premium": false
+            },
+            {
+                "title": "Reaction to US imposing import tariffs on refined copper - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU3RIVnZxRkRHTEtXazFKVndUZmNQemVKSDNoa2psRFowSGl2eWdrbHV0QnJHTVZFMnZNbER6cGs0RXNxQWFGRmRLWTJIcEpyQlNXUFlrTldfNU5tY0E5a2Nyd0lpMmRkUWlnNUZKT1B2RzRrSHNiOGlUTVhpT3Q4bXROaTY2Z2Y5TVhDU0ZfaGo2dDBibldVYS1TRWktbEZFWjg3bWZ4V24?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "ACG Metals to advance Nussir copper project as it gets permit nod - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM2hVTlRjWVhpMWZGVU5xd0Y2R2pZeEdJc1hTVGY4NDdzc2l6QkhtX3U4Q3plc2lxblBHUkxYQll6WlRWdkVwNDJsaFptR25LZ0plYm9mZldzR1NlbVNDa0x0cnMwNFdFUExieUp2c1ZyN2Z2aUlYVlRhN0lCT0xsVlJNdTl6S3Q4TmVTNnRPc25qSnFmOTVsMUhKS2RuUFBZTnZYRA?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Trump imposes 15% tariff on refined copper, with rate doubling in 2028 (SPY) - Seeking Alpha",
+                "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRU5QLVdIczh0ZHRoYkpmVWFjeGxvYlItaDdYVF9YUVdXc3BKQ0dnQTdBZ3I1NHNxM0J0Z2M1NzQ3Qm1ONkxSMDhvZVBvT0d0N1JERkNWbjRvWTRNRVF5a2o4LWR2UDJsRFpoNVpwdzBLcnAtOVZ5Y3ZickpudkNOX2xqZ1JwQ0otaFFQZURuWHNON1BlVXgyMTRXVHFtZGNYV0lCeWswSjdyUQ?oc=5",
+                "source": "Seeking Alpha",
+                "is_premium": false
+            },
+            {
+                "title": "Copper prices rally as new US tariffs on refined metal take effect in January 2027 - CNBC TV18",
+                "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOckJzVmpuYVB4RWdaRTU2LU5vSy1Jd1NQQmRRZTZzbjlWbjU1TGc4RlRwcE1qLUs5S1FaNHdGMC1rVVctVkRxaER0cU53U3NyMlRUb0lhY25HOUZCYWpSSU1UWmp5XzNYZTd2N3N4Y0tYaDVaZnRpSnZxZlpMUVBiazA2Q2pWbkR2bHFQMjQwUHc1bktKQUt6YTZHems4RnZKZEtvU3ZTWkJQejBnTHZDRWZteWltZ0tTWTRIeWtKNk9kdw?oc=5",
+                "source": "CNBC TV18",
+                "is_premium": false
+            },
+            {
+                "title": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Hindustan Copper plans to take over Chile mines, eyes tripling of ore output by FY30 - The Economic Times",
+                "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMDJJcVdMVEhPalAtR0hKcU9oX21nOGFLZWNGWEVuQnhZMnVqS1lWNU9LNUhpNkpEYi05NFNJOUdidzcxeV8zZ0oySzVsUG5lYTV4cG5EcThYRHZocmhhdkM3dHlxNHRmNHZRcnFvXy1STkI2WE9FQlJjbWNSRmJCTkp5cUNrMWQzOW1mOGgtbDdtUmhtVElLVW9IUlBPdTBIRmVMRTIxbFNJVkdNT0JWQmN0UmstZEN3eW5aMndmb2hubHIxNnlMc1dIY0ZYR2Q3Q2drbkhfOHV1Sk1sXzRLZHhsRzhsRGRlOF92bGhfdnVtcEJXTjVEOGd4ZzdvRW1pVWpnM0ZB0gGLAkFVX3lxTE9tLUxIVDFNeG9XM3hnUm9rb3Q4TElqQkpFajlrNkxsZjZRQUcza19JUGROTmh2RDYyd19FSlJ3WW9kaGxzTW52dU81RWdWaUhldFVQSENkOHBOdlpVbWtWTG05RlJGdWZEbk9kYzdneVppNllaeWhmcUh6TjhiOEFJNFRwTWM0el9xRXZTRTZFTXFvSHIxWmpGTF9mQ0NEdXhzU1NCTW5UcV9CQk0wU0xpLS1JUEYybjU1UTMzb3VWYUEzd01pVGNBUXg5b0VxUWhaTmtINnhyampmZGdoYWVTZUgyWm5nUXBWbExiQ0Zza2Nkc1JLX3lvbDVVbnpfNUx2bWZwdkVOVlNfTQ?oc=5",
+                "source": "The Economic Times",
+                "is_premium": false
+            },
+            {
+                "title": "Asian markets trade mixed on final day of 2026 as China PMI stabilizes; Trump sets 15% copper tariff - Seeking Alpha",
+                "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTlJYZlZQT21LMV9QWVMxajhaRXVUZTg0amNfOVZsWW5HT3EtTzBtUE9WOUUtSm9rYVYyc015QkpMb3JjMUd1RGoyaERDMzBadUdDdGM2b1hoVWx6el9LRE9yV040VXdhdWVFS3dpWXZZdTlFbzNrWFZTaDBIbHhycFB3cWxVdlJBUldhblRWUnE3YWhnRUxOc0s2VnEyOHR2bVZCNWx1UE9ISV9SZF9sLVYzanNkZ3ZHUjc5UXVJd1ZWYTdRZEpzb0NKSnBuQkFhS1E?oc=5",
+                "source": "Seeking Alpha",
+                "is_premium": false
+            },
+            {
+                "title": "Copper Jumps Nearly 18% As Trump Imposes Import Tariff - Forbes Middle East",
+                "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZGxaQ1JibnNtdDNFVllnYW4xVFlkOXF0SFZOVVU0eDB5NV9SNHJfcWNSWlFnUU5mR1VKeGhCSDBqRW1SVU5YeHhRSmhqcUQwZW85bExURE9KUVdkVW1NN0ZPQUhSaGtDcnVGRV9TaEROUFdYMjZtaDRETDdZSXNmY3oxdXp4Vlp5dXFWRWJROHowTmx1V1ZUTFB5OENTOURla2c?oc=5",
+                "source": "Forbes Middle East",
+                "is_premium": false
+            },
+            {
+                "title": "US to Impose 15% Tariff on Refined Copper Imports - Yahoo Finance",
+                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90bEdfVk1kT3BtbXgzLWFtVEZLNFdTcWhrX0ZpbTNRUU9RXzV6YXotOVluWDNneXQyb1BvSzc3dzRPQ3F1UTRGMFJlMjRoOGxPejF0b0dBN2JfS0xzaFBUTGxEZ2wyOE80QmRvTnEtN1lNLWdXRFlnMXZ4MWd1Q0E?oc=5",
+                "source": "Yahoo Finance",
+                "is_premium": false
+            },
+            {
+                "title": "Copper surges after Trump imposes new tariff - Financial Times",
+                "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1M1OUVWb2VEVXRRVGJzUnVsaWpaeUV5eVVwVFNKaWZPZ0JIenVLeHg4ZUdQOFUxOUU1LW11R3QtZTBpNm5IX2UtRldOZ3RIY2I0YXNGUDBTZmQ0M2x0LVBXcHFQa3FOaUpMV3B4X1BJMjI0al8wWEtwc3Q5REttbXZfb2k?oc=5",
+                "source": "Financial Times",
+                "is_premium": true
+            },
+            {
+                "title": "Hindustan Copper shares rally 10% as red metal prices soar after Trump slaps 15% tariff on refined copper - The Economic Times",
+                "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPcHk2dW5lSzItNWs5QXZWRV9BR2RnelZGNG1STm16NEVlbVpLR1dCYm92eWVVcjcyVHhla19iZUp6cnY2ZXJobWNPc1FUbjN5a014dEhESmFDaDBoVTJtcjlHX0ZxdWRtNzdWQjdLaWxWMkRUdGZwZUd1UFJVZVhGcFotUm1iOFRDOFo1ck93M3dBNEdkMmZBUFdkcm00c3F3NDMxRjF4RlJQOGFLZkJucE4xVjFaeDNQaHpfdkV0YmJZVjl6b3QtQk1tX21FY2tKcHpuNFQzcXZZVmlTVHBXWlVYZkJBZmxURTBuajQwNUZBU3dBRlFxMWwxREEyM0k0Z3NsNnNjWmRiZVRPWDd5ZHQxWdIBmAJBVV95cUxPV0k0VU96UVJtN29FbG9xQzE5OW84aXJPVTFrQXRmb094WTBtcGVoRVRDUndTMG9qaGtBV001aEQ2MEluSFVrU0RRR0N5UWxVTEZYRk93MGVQejRLTG1vcURTVThYcTlfVFhqcG9tckJnRTByX2tmY1VfS1lxRi1JWXlxampUbERzQzNZRkJmSFVsam5mMUVORGlnQlBCcGZaSTdkblAzSHRDS0lyallONXhjSTNxOEwxcVJGZ1Z1cnJaTWNGSTRIVjN4N2FqVVRWVEtnZHpxYURsXy1Dbl9WU0w5WTFqZEVtQWRiZWY0U25FaUlIcGxtTTJlWmdKMFhNb21TaFZmQUZ5bW9lZVE4c1pkSmRKNEdO?oc=5",
+                "source": "The Economic Times",
+                "is_premium": false
+            },
+            {
+                "title": "Capstone Copper Sheds 2% in Morning Trade on ASX as Dual-Listed Miner Sits 48% Below 52-Week High Point - International Business Times Australia",
+                "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nNndQa3RLRlZJT0FkSTVYbUFJX3pXMlR6a1RpMzZPZDAwZXdXczhacmxxNUN6UnJfbEpWemlvdXpaTGJHbTAteUU1WUNoYzhDM3RWUmNyMXNPQ3l1OEt2a2FCSWNhRXNSN2JDTUtmeGRxY0FMTTJQTVBEVmI?oc=5",
+                "source": "International Business Times Australia",
+                "is_premium": false
+            },
+            {
+                "title": "Copper to Cap Turbulent Year With First Annual Drop Since 2022 - Bloomberg",
+                "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTEl5VkFaYnhrNjZPRkxOckxlQU9qUVVjTTlPcmo3dmJfbTJlSUFvNGZVNC0tVWlRTUJXSVpyLTN1aWxDMkNsTzEydmRXODVFNEhqb0dsa29VLVAzeVB4dzJEZ2lGQXBiV3dwLTc4NnBibjdEdjNZaHdHT1JMZkRuVjMxazNqM1R0X0hhWGZiYnFKWVFxTEhDdUIxYVJhd3lIbGxVVFVYMVNSU1lXMEhsaWJyTQ?oc=5",
+                "source": "Bloomberg",
+                "is_premium": true
+            },
+            {
+                "title": "Codelco risks missing already lowered copper production target - Mining.com.au",
+                "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMnl0cnZjU2VaamdubTZMc1FadGZyRTZhdWk1b01uX194M3paTmx0aU5KMHRRc1hYRlVCNDUtalg0b0tKN1dkb2hGSWd1WTBGQTJqX3NDN0puNldZbG5fSm0xcG5waXhYdXY3OWZaRGVJcmpKc2hvZlROcXlURlBmX1NtRQ?oc=5",
+                "source": "Mining.com.au",
+                "is_premium": false
+            },
+            {
+                "title": "Oil Jump Weighs on Stocks and Bonds Into Year-End: Markets Wrap - Bloomberg",
+                "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+                "source": "Bloomberg",
+                "is_premium": true
+            },
+            {
+                "title": "Aluminum price carves out fresh lows after Middle East smelter returns - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV3VCelU3LUF1LUFKREdWaDhOY3pDRVFMclY3WVc0N3hsWnpfeDVWYUZ2OGVmbjV2bHFRbE1RTnJBRFFkT1Rlc215N2h3cDVhcEQwTW1VekpkbmFlaVhMZFhoajMwSDg3dEVEUC03YkxzZDJJTGFSTzI5N0g2Z2duUjhpdWJOT2lmczl0UmZKUlhzWG5OM3hjSlFBdWM4Yms?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            },
+            {
+                "title": "Codelco\u2019s latest output drop puts reduced copper target in doubt - Mining.com",
+                "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQTJyQ2s3b1ROdzlrM09RUEZkemZEWmVVTVhwQ2hMTjNHaG0ybXJfMEI4M2E0Y2IzOWFmTDRBVW1HY25sSDVOUEh4YmpIZlZjMGFSTzVrczdjMzdHRzQyU2NzTGZCSDJzbXE4dFd6cHEzTGpqc3JuUDlzbW43SkpkaTBxdEQzVTJoMHRwYy02T2lvWEdzeGc?oc=5",
+                "source": "Mining.com",
+                "is_premium": false
+            }
+        ]
     }
 }
