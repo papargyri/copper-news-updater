@@ -7,6 +7,20 @@ The copper market has been characterized by a **"Triple Threat"** of demand coll
 | Theme | Description |
 | :---
 
+## 🔄 Latest Updates (as of 2027-01-01 14:26)
+
+- **[Chile Vows to Raise Concerns With US Over Trump’s Copper Tariffs - Bloomberg.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxQWmdNaFo5cVdTQUJBcFdfUGdFWXZwUE1ObFJNdGFDX0dXenhqT09rYkVoX2tScHpFYnBMaDR4bEhNUk52S2U0M2U3ZGF4VUR5Y1JZdW51SjliUnVpU2FfUUVpMFFENkFZdnRBNlUzTDdaRWNuUUNiMmprZV9aMG01VDR1WjBHdlp4b0s5Q0NPOFA2aVpkUlNDZDVnanNKbjBjclQ3LXEzTlhISGNHTVJLdXo3a3FsZw?oc=5)**
+  - *Source: Bloomberg.com | Date: 2026-12-31 14:50*
+- **[Copper Spikes After US Announces Tariffs on Imports of the Metal - Bloomberg.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxNZDBESm80ZFRNWFc0N0hhLXI0ck5IeHV0OXBnQzYtSnVDNGQ2UDgyYXRGYm1TRko4M2Y4N3EzNHZmNkkxeVIzblRNUWhmVm10eXpGYXh0OTJGMzlVaHVwV2RlaGJHaUh2SnZJZHlvVHVCcTh4TTZDU05sMGJBTEZraHZDcXZyaWJUZlZoS05NVVRkYl80S3pYUThRRnl1U3ZPZmk2dWViMWczOXhEREpUTDNIVkU0dw?oc=5)**
+  - *Source: Bloomberg.com | Date: 2026-12-31 03:10*
+- **[Watch Mining Veteran Discusses Fallout From Trump's Copper Tariffs - Bloomberg](https://news.google.com/rss/articles/CBMirAFBVV95cUxPenZ6b0J5RmlvZ1I3S21RTkxVaVVkcU9fekpPOE1MSHZvSHh5TG5CU3hvanNnV09Xay1sNUdyTmFhbjRDTnlPSU5UUHhlWFpPMV9DWDRwRVBNTm53QkVHbjh6cHl0VWtEclhFZHl5U2VXeDNMTmQwbGlxTTdHUktEcGl2d2VRcllKeU12aWZVSkJKa1d4MFZwY2gxUThEMk1lZTZLVEtJX1BNbkJf?oc=5)**
+  - *Source: Bloomberg | Date: 2026-12-31 00:00*
+- **[Watch Trump Announces 15% Tariff on Refined Copper - Bloomberg.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbndUMWtKSEZNNmdtc0hwaTR5NHZ6U0xWWkNCUlg1VnF5VThPcUV0UG00eVUwamZ4MnRWS0dUQnNIaGV6X3J0TW1FODYtT1dkRVptd3hOc3hCZVRVUzFWNjRpc0s1alo3WmF6dm0yRzZFeU9PUmFVeUhlWXRPbGI5YTVlNU54dHFIeW5HRGRKWWtUX21BZ1paMzZDejdJLTg?oc=5)**
+  - *Source: Bloomberg.com | Date: 2026-12-31 00:00*
+
+---
+
+
 ## 🔄 Latest Updates (as of 2026-12-31 13:50)
 
 - **[Trump hits refined copper imports with 15% tariff - Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5)**
